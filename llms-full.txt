@@ -94,6 +94,12 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [How to Add an AI Chatbot Trained on Your Own Documents](https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/): How a business chatbot trained on your own PDFs, FAQs and price lists works (RAG), what it costs to run, how to stop wrong answers, and how to launch one.
 - [How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist](https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/): A practical checklist for hiring a full-stack developer in Pakistan: what to check, questions to ask, red flags, ownership of code, and remote work tips.
 - [How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console](https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/): How to fix Search Console's 'Duplicate, Google chose different canonical than user' and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.
+- [AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?](https://shamsullahbaig.valour.ai/blog/ai-agent-vs-chatbot/): AI agent vs chatbot explained: what each does, real examples, when a business needs one or the other, and how to move from a chatbot to an agent.
+- [How to Get Your Website Cited in Google AI Overviews](https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/): How Google AI Overviews choose sources, what Google says about optimizing for them, and a practical checklist to get your pages cited.
+- [Schema Markup for Small Businesses: Which Structured Data Should You Add?](https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/): Which schema markup a small business website should add (Organization, LocalBusiness, Service, FAQ, Breadcrumb), with JSON-LD examples and testing tips.
+- [How to Move Your Website to a New Domain Without Losing SEO](https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/): Step-by-step domain migration checklist: 301 redirects, canonicals, sitemaps, Search Console Change of Address, and what to expect in the weeks after.
+- [Next.js vs React for a Business Website: Which Should You Choose?](https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/): Next.js vs React for a business website or web app: SEO, speed, hosting and cost compared, with a simple rule for which to choose.
+- [How Tour Operators Can Use AI Agents to Answer Travellers 24/7](https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/): How tour operators can use AI agents on their website and WhatsApp to answer traveller questions, recommend trips and capture enquiries around the clock.
 
 ## Optional
 
@@ -1042,5 +1048,366 @@ A: It tells Cloudflare not to obfuscate email addresses in the HTML between <!--
 
 Q: Can you fix my Search Console errors?
 A: Yes. See my SEO and AEO service.
+
+## Article: AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?
+URL: https://shamsullahbaig.valour.ai/blog/ai-agent-vs-chatbot/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: A chatbot answers questions in a conversation. An AI agent also takes actions to reach a goal: it can check a calendar and book an appointment, qualify a lead and save it to a CRM, or look up an order and update it, deciding which tool to use at each step. If you only need customers' questions answered, a chatbot is enough. If you want work done without staff involvement, such as bookings, lead capture or follow-ups, you need an AI agent.
+
+### What is a chatbot?
+
+A chatbot is software that holds a conversation. Older chatbots followed fixed scripts and buttons. Modern AI chatbots use a large language model (LLM) such as GPT or Claude and can answer free-form questions, ideally from your own documents using RAG (retrieval-augmented generation). Their job ends when the answer is given.
+
+### What is an AI agent?
+
+An AI agent is an LLM connected to tools and given a goal. It decides what to do next, calls a tool (a calendar, a database, a CRM, an email or WhatsApp API), reads the result and continues until the job is done or it needs a human. The conversation is only the front door; the value is in the actions.
+
+### AI agent vs chatbot: side by side
+
+- Main job: a chatbot answers; an agent answers and acts.
+- Connections: a chatbot needs your content; an agent also needs access to your systems (calendar, CRM, booking or order system).
+- Example question: "What are your opening hours?" suits a chatbot. "Book me in for Thursday afternoon" needs an agent.
+- Risk: a chatbot's worst case is a wrong answer; an agent's worst case is a wrong action, so it needs clear limits and checks.
+- Build effort: a chatbot is quicker to build; an agent takes more work because each integration must be built and tested.
+
+### Real examples
+
+- Chatbot: a website widget that answers questions about services, prices and policies from your documents.
+- AI agent: Agentra by Valour AI, which I worked on, builds agents trained on a business's own documents that answer customers, qualify leads and book appointments straight into the calendar, 24/7.
+- AI inside a business system: in IMS for USS Group, AI data processing turns incoming information into structured records, which cut manual data entry by about 30%.
+
+### Which does your business need?
+
+- Choose a chatbot if most enquiries are repeated questions and your team handles the follow-up.
+- Choose an AI agent if you lose leads or bookings outside office hours, staff spend hours on repetitive steps, or customers expect instant confirmation.
+- Start small: many businesses launch a chatbot first, review real conversations, then add one action at a time, such as lead capture and then booking, turning it into an agent.
+
+### How do you keep an AI agent safe?
+
+- Give it only the tools and permissions it needs.
+- Require confirmation before irreversible actions such as payments or cancellations.
+- Log every action so you can review what it did.
+- Hand over to a human when the request is unclear or outside its scope.
+
+### FAQ
+Q: Is ChatGPT a chatbot or an AI agent?
+A: ChatGPT started as a chatbot. With tools such as web browsing and actions it can behave like an agent, but a business AI agent is usually a custom system connected to that business's own tools and data.
+
+Q: Can a chatbot be upgraded to an AI agent?
+A: Yes. A chatbot that already answers from your documents can be given tools one at a time, for example lead capture first, then calendar booking.
+
+Q: Do AI agents replace staff?
+A: They mainly take over repetitive steps such as answering common questions, collecting details and booking slots, so staff can focus on work that needs a person.
+
+Q: What tools do AI agents connect to?
+A: Common ones are calendars, CRMs, booking and order systems, databases, email and WhatsApp, usually through their APIs.
+
+Q: Can you build an AI agent for my business?
+A: Yes. See AI agent development, or start with an AI chatbot.
+
+## Article: How to Get Your Website Cited in Google AI Overviews
+URL: https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: Google says there is no special markup or file needed for AI Overviews: a page must be indexed and eligible to show a snippet in normal Search, and the usual SEO best practices apply. To improve your chances of being cited, make sure the page is crawlable and indexed, answer the question directly near the top, keep content accurate and specific, use clear headings and structured data, and build a strong, consistent reputation on other sites.
+
+### What are Google AI Overviews?
+
+AI Overviews are the AI-written summaries Google shows at the top of some search results, with links to the pages it used. Being one of those linked sources can bring visibility even when the searcher does not scroll to the regular results.
+
+### What does Google officially say?
+
+- Pages need to be indexed and eligible to be shown with a snippet in Google Search.
+- There are no extra technical requirements or special schema for AI Overviews.
+- The same fundamentals apply: helpful, reliable, people-first content; good page experience; and allowing Googlebot to crawl.
+- Google-Extended does not control AI Overviews. Blocking Google-Extended in robots.txt affects use of your content for Gemini models, not whether you appear in Search or AI Overviews.
+
+### Checklist: how to get cited in AI Overviews
+
+- Be indexed. Use URL Inspection in Google Search Console. Fix "Crawled, currently not indexed", wrong canonicals and 404s first.
+- Do not block snippets. Avoid nosnippet or a very small max-snippet on pages you want cited. Use data-nosnippet only for parts you want kept out.
+- Answer first. Put the question in a heading and a direct one or two sentence answer right under it, then the detail.
+- Cover the follow-up questions. AI Overviews often answer several related questions at once. A FAQ section covering those increases the number of passages that can be used.
+- Be specific and verifiable. Real numbers, named examples and first-hand experience beat generic text.
+- Show who wrote it. Author names, an about page, and Person or Organization structured data help Google connect content to a real expert or business.
+- Keep pages fast and mobile-friendly. Page experience still matters for which pages get surfaced.
+- Earn mentions elsewhere. Links and consistent mentions from trusted sites support your reputation for the topic.
+
+### How do you track AI Overview visibility?
+
+Search Console includes AI Overview appearances in the normal Performance report rather than as a separate filter. Watch impressions and clicks for the pages and queries you target, and manually check important queries in an incognito window, keeping in mind results vary by location and person.
+
+### Is optimizing for AI Overviews different from optimizing for ChatGPT?
+
+Mostly not. Both reward crawlable, clearly structured, answer-first content from a trustworthy source. The extra steps for ChatGPT, Perplexity and Claude are allowing their crawlers, being indexed in Bing as well, and optionally adding an llms.txt file. See what AEO is and how to get recommended by ChatGPT.
+
+### FAQ
+Q: Do I need special schema for Google AI Overviews?
+A: No. Google says no special markup is required. Structured data still helps Google understand your pages, so it is worth having.
+
+Q: Does blocking Google-Extended remove me from AI Overviews?
+A: No. Google-Extended controls use of your content for Gemini models. AI Overviews are part of Search and follow Googlebot and snippet controls.
+
+Q: Can I opt out of AI Overviews?
+A: You can limit how your content is shown with nosnippet, max-snippet or data-nosnippet, but these also limit normal search snippets.
+
+Q: Why is my page ranking but not cited in AI Overviews?
+A: The AI Overview may use passages that answer the question more directly. Add a clear direct answer near the top and cover related follow-up questions.
+
+Q: Can you help my site appear in AI Overviews?
+A: Yes. See my SEO and AEO service.
+
+## Article: Schema Markup for Small Businesses: Which Structured Data Should You Add?
+URL: https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: Most small business websites should add, in JSON-LD format: Organization or LocalBusiness on the homepage (name, logo, address, phone, opening hours, social profiles), WebSite, BreadcrumbList on inner pages, Service or Product on offer pages, Person for founders or authors, Article or BlogPosting on blog posts, and FAQPage where a page has a real FAQ. Structured data helps Google and AI tools understand exactly who you are and what you offer, and some types unlock rich results.
+
+### What is schema markup?
+
+Schema markup (structured data) is code that describes the facts on a page in a format machines read without guessing, using the shared vocabulary at schema.org. Google recommends the JSON-LD format: a script block in the page that does not change what visitors see.
+
+### Why does it matter for SEO and AEO?
+
+- Clarity: it states plainly that this is a business, this is its address, these are its services and this person wrote this article.
+- Rich results: some types can show extra information in Google, such as breadcrumbs, product details or business info.
+- AI understanding: AI systems that read your page get clean facts that match your visible content.
+
+### Which schema types should a small business add?
+
+- Organization or LocalBusiness (homepage): name, logo, URL, address, phone, opening hours, area served and sameAs links to your social profiles. Use a specific subtype if one fits, such as TravelAgency, Restaurant or Dentist.
+- WebSite (homepage): your site name, so Google shows it correctly.
+- BreadcrumbList (inner pages): the page's position in your site.
+- Service or Product (offer pages): what you sell, who provides it and where.
+- Person (about or author pages): for founders, freelancers and authors, with job title and profiles.
+- Article or BlogPosting (blog): headline, author, dates and image.
+- FAQPage (pages with a visible FAQ): question and answer pairs.
+
+### Example: LocalBusiness JSON-LD
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Example Tours",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "telephone": "+92-300-0000000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Islamabad",
+    "addressCountry": "PK"
+  },
+  "sameAs": ["https://www.facebook.com/example"]
+}
+</script>
+
+### Is FAQ schema still worth adding?
+
+Since 2023 Google shows FAQ rich results mainly for well-known government and health sites, so most businesses will not get the expandable FAQ in search results. The markup is still valid and still describes your questions and answers clearly to search engines and AI tools, so it is worth adding where the page has a genuine, visible FAQ.
+
+### Rules to follow
+
+- Mark up only what is visible on the page. Hidden or false information can lead to a manual action.
+- Use one consistent @id for your business or person across pages, so all pages point to the same entity.
+- Keep it updated when your address, phone or services change.
+
+### How to test schema markup
+
+- Google's Rich Results Test: checks eligibility for Google rich results.
+- Schema Markup Validator (validator.schema.org): checks general schema.org validity.
+- Search Console enhancements reports: show errors across your whole site after Google crawls it.
+
+This site uses Person, WebSite, ProfilePage, Service, CreativeWork, BlogPosting, FAQPage and BreadcrumbList, all linked to one Person ID.
+
+### FAQ
+Q: What is the best format for schema markup?
+A: JSON-LD. Google recommends it, and it keeps the structured data separate from the visible HTML.
+
+Q: Does schema markup improve rankings?
+A: Not directly. It helps search engines understand your content and can enable rich results, which can improve how your listing looks and how often it is clicked.
+
+Q: Can I add schema to WordPress?
+A: Yes. SEO plugins add basic schema, and you can add custom JSON-LD for types they do not cover.
+
+Q: How many schema types can one page have?
+A: Several. A page can include, for example, Service, FAQPage and BreadcrumbList together, ideally linked with @id references.
+
+Q: Can you add schema markup to my site?
+A: Yes. See my SEO and AEO service.
+
+## Article: How to Move Your Website to a New Domain Without Losing SEO
+URL: https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: To change domains without losing SEO, keep the same pages and URL paths where possible, 301-redirect every old URL to its exact new equivalent, update canonicals, internal links, sitemaps and structured data to the new domain, verify both domains in Google Search Console and use the Change of Address tool, then submit the new sitemap and monitor indexing. Keep the redirects in place for at least a year. Some short-term ranking movement is normal while Google processes the move.
+
+I moved this portfolio from shamsullah01.github.io to a custom domain. These are the steps, plus the Search Console issues that appeared afterwards and how I dealt with them.
+
+### Before the move
+
+- List every URL on the old domain: from your sitemap, a crawl and Search Console's top pages.
+- Map old to new. Ideally keep the same paths, so old.com/about/ becomes new.com/about/.
+- Verify the new domain in Google Search Console and Bing Webmaster Tools before switching.
+- Note your current traffic and top queries so you can compare afterwards.
+
+### During the move
+
+- 301 redirects, page to page. Every old URL should redirect permanently to its exact new URL, not all to the homepage.
+- Update canonicals on every page to the new domain.
+- Update internal links, Open Graph URLs, structured data @id and url values, hreflang and your robots.txt sitemap line.
+- Publish a new sitemap listing only new-domain URLs.
+- Check HTTPS: one final version only (https, with or without www), with no redirect chains.
+
+### After the move
+
+- In the old property in Search Console, use Change of Address to point to the new domain (it requires the redirects to be working).
+- Submit the new sitemap in the new property and request indexing for key pages.
+- Update links you control: social profiles, Google Business Profile, directories, email signatures and partner sites.
+- Keep the redirects for at least a year, and ideally permanently.
+
+### Issues you may see in Search Console, and what they mean
+
+- "Duplicate, Google chose different canonical than user": Google still prefers the old URLs it has known longer. It usually settles once it sees consistent redirects and canonicals. I wrote up how to fix this and Cloudflare 404s.
+- "Page with redirect": expected for the old URLs; not an error.
+- Sitemap "could not be read" or 404: check the exact sitemap URL you submitted is in the new property and loads with status 200.
+- Redirects going to http:// behind a CDN: if you use Cloudflare, set SSL mode to Full and turn on Always Use HTTPS.
+
+### How long until rankings recover?
+
+For a small, well-redirected site, Google often processes the move within a few weeks. Larger sites take longer. A temporary dip is common; a lasting drop usually points to missing or chained redirects, or pages that were not carried over.
+
+### FAQ
+Q: Will changing my domain hurt SEO?
+A: There is usually a short period of movement, but with page-to-page 301 redirects and updated canonicals and sitemaps, rankings normally carry over.
+
+Q: How long should I keep 301 redirects after a domain change?
+A: At least one year, and ideally permanently, so old links and bookmarks keep working.
+
+Q: What is Google's Change of Address tool?
+A: A Search Console tool that tells Google your site has moved to a new domain. It requires both properties to be verified and the old site to 301-redirect to the new one.
+
+Q: Should I redirect all old pages to the homepage?
+A: No. Redirect each old page to its closest new equivalent. Mass redirects to the homepage are often treated like missing pages.
+
+Q: Can you handle my website migration?
+A: Yes, including WordPress to custom-code moves. See my SEO and AEO service.
+
+## Article: Next.js vs React for a Business Website: Which Should You Choose?
+URL: https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: Next.js is a framework built on React, so the real choice is between React with Next.js and React on its own as a single-page app. For public business websites that need to rank on Google and be read by AI tools, such as marketing sites, tour catalogues, blogs and online stores, Next.js is usually the better choice because it sends ready-made HTML to browsers and crawlers. For apps behind a login, such as dashboards, admin panels and internal tools, plain React with a separate API works well.
+
+### What is the difference between React and Next.js?
+
+React is a library for building user interfaces. On its own it typically runs in the browser: the server sends a mostly empty page and JavaScript builds the content. Next.js is a framework around React that adds routing, server-side rendering, static generation, image optimization and API routes. The pages are still built with React components.
+The React team itself now recommends starting new projects with a framework such as Next.js, and Create React App was deprecated in 2025.
+
+### Next.js vs React: comparison
+
+- SEO and AI crawlers: Next.js sends full HTML for each page, which search engines and AI tools read immediately. A client-only React app depends on crawlers running JavaScript; Google can, many AI crawlers do not.
+- Speed: Next.js pages can be pre-built (static) or rendered on the server, which usually gives faster first loads and better Core Web Vitals.
+- Routing: Next.js has file-based routing built in; plain React needs a router library.
+- Hosting: plain React builds to static files you can host anywhere. Next.js can also export static sites, or run on Vercel, AWS or a Node.js server when it needs server features.
+- Complexity: Next.js adds concepts such as server and client components and caching; for a simple internal app that may be more than you need.
+
+### When to use Next.js
+
+- Business and marketing websites that must rank on Google.
+- Large catalogues, such as tours, products or listings, with a page per item.
+- Blogs and content sites.
+- Sites that need fast loads on mobile networks.
+
+Example: I rebuilt Exploria.pk, a tour operator with about 100 trips, from WordPress as a custom Next.js site.
+
+### When plain React is enough
+
+- Dashboards and admin panels behind a login, where SEO does not matter.
+- Internal business tools.
+- Apps that talk to a separate back end such as NestJS or Express.
+
+Examples: the React front ends I built for the DTS Gilgit-Baltistan portal and PROMIS work with NestJS APIs.
+
+### Simple rule
+
+If strangers need to find the page on Google or in AI answers, use Next.js. If users log in before they see anything, plain React with a good API is fine. Many products use both: a Next.js public site and a React app for logged-in users.
+
+### FAQ
+Q: Is Next.js better than React?
+A: Next.js is not a replacement for React; it is a framework built on React. It is usually better for public websites that need SEO and speed.
+
+Q: Is a React website bad for SEO?
+A: A client-rendered React site can be indexed by Google, but it is slower to be understood and many AI crawlers do not run JavaScript. Server or static rendering, as in Next.js, avoids this.
+
+Q: Can I move my React app to Next.js?
+A: Yes. React components can usually be reused; the main work is moving routing and data fetching to Next.js patterns.
+
+Q: Does Next.js need special hosting?
+A: Not always. Static Next.js sites can be hosted anywhere. Server features need a Node.js host or a platform such as Vercel or AWS.
+
+Q: Can I hire you for a React or Next.js project?
+A: Yes. See hire a React and Next.js developer.
+
+## Article: How Tour Operators Can Use AI Agents to Answer Travellers 24/7
+URL: https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: A tour operator can use an AI agent, trained on its own trips, prices, seasons, visa and safety information, to answer travellers' questions instantly on the website and WhatsApp, recommend suitable tours, and collect each traveller's dates, group size and contact details before handing a warm lead to the team. It works across time zones, so enquiries from Europe, the US or Australia that arrive at night in Pakistan are still answered right away.
+
+### Why do tour operators lose enquiries?
+
+- International travellers write in their own daytime, which is often night in Pakistan.
+- The same questions come in again and again: best season, visa, safety, prices, fitness level, what is included.
+- A traveller who waits a day for a reply has often already booked with someone else.
+
+### What can an AI agent do for a tour company?
+
+- Answer common questions from your own content: itineraries, inclusions, prices, seasons, altitude and fitness, visas and safety.
+- Recommend trips: ask a few questions (dates, interests, budget, fitness) and suggest matching tours or treks, with links.
+- Share group departures: list upcoming fixed-date departures and booking status.
+- Capture the lead: collect name, travel dates, group size, country and WhatsApp or email, and send it to your team or CRM.
+- Hand over to a human for custom quotes, payments and anything it is not sure about.
+
+### Website chat or WhatsApp?
+
+Ideally both, backed by the same knowledge. A website chat catches visitors while they are browsing a trip page. WhatsApp is where many travellers prefer to continue. Businesses connect bots to WhatsApp through Meta's WhatsApp Business Platform; replies to a customer's message are free-form within a 24-hour window, and messages started by the business outside that window need pre-approved templates. Plan your follow-up flow around that rule.
+
+### What does the agent need to be trained on?
+
+- Every trip: itinerary, duration, price range, inclusions and exclusions, difficulty.
+- Seasons per region, for example when to visit Hunza, Skardu or Swat.
+- Visa process, safety guidance, payment and cancellation policies.
+- Your tone of voice and the questions it must always hand over to a person.
+
+If your site already has well-structured trip pages and guides, as a custom site like Exploria.pk does, much of this content already exists.
+
+### How do you keep it accurate?
+
+- Answer only from your content (RAG) and say "let me connect you with our trip planner" when unsure.
+- Do not let it confirm availability or prices it cannot check live.
+- Review conversations weekly at first and improve weak answers.
+- Update the content whenever prices, dates or policies change.
+
+### Do I need a new website to add an AI agent?
+
+No. An agent can be added to an existing WordPress or custom site and to WhatsApp. A rebuild makes sense only if the site itself is slow or hard to maintain; see WordPress vs a custom website for tour operators.
+
+### FAQ
+Q: Can an AI agent book tours automatically?
+A: It can collect all booking details and, if connected to a booking or calendar system, reserve a slot. Most tour operators keep custom quotes and payments with a person.
+
+Q: Can the AI agent reply on WhatsApp?
+A: Yes, through Meta's WhatsApp Business Platform. Free-form replies are allowed within 24 hours of the traveller's last message; later follow-ups use approved templates.
+
+Q: Will the AI give travellers wrong information?
+A: Set up correctly, it answers only from your own content and hands over to a person when it is unsure. Regular reviews keep it accurate.
+
+Q: Which languages can a travel AI agent use?
+A: Modern language models handle English and many other languages, so an agent can reply in the traveller's language while using your English content.
+
+Q: Can you add an AI agent to my tour company?
+A: Yes. See tourism websites and AI agents for tour operators.
 
 Last updated: 2026-12-09

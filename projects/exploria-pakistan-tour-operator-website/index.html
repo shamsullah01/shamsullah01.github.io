@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,7 +70,7 @@
       },
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/",
       "sameAs": "https://www.exploria.pk/",
-      "dateModified": "2026-12-09T12:22:29+05:00"
+      "dateModified": "2026-12-09T12:41:25+05:00"
     },
     {
       "@type": "FAQPage",
@@ -147,10 +147,9 @@
 </head>
 <body>
 <!--email_off-->
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="brand" href="/"><img src="/assets/logo.png?v=2" alt="Shams Ullah Baig" width="36" height="36"><span>Shams Ullah Baig</span></a>
-    <ul class="topnav">
+<nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
       <li><a href="/about/">About</a></li>
       <li><a href="/#projects" class="active">Projects</a></li>
       <li><a href="/hire-full-stack-developer/">Full-Stack</a></li>
@@ -158,12 +157,13 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="/#contact">Contact</a></li>
     </ul>
-  </div>
-</header>
+</nav>
 
 <main>
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#projects">Projects</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">Exploria.pk</span></nav>
-  <section class="hero">
+  <section class="slide hero-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#projects">Projects</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">Exploria.pk</span></nav>
+    <div class="hero">
     <span class="eyebrow">Travel + AI · Case study</span>
     <h1 class="title-font metal">Exploria.pk</h1>
     <p class="lead">A Pakistan tour operator&#x27;s website rebuilt from WordPress as a fast, custom-coded site: about 100 tours, treks and day trips, group departures with dates and prices, and travel guides, with AI agents now being added to answer travellers.</p>
@@ -171,7 +171,10 @@
       <a class="btn primary" href="https://www.exploria.pk/" target="_blank" rel="noopener">Visit live site ↗</a>
       <a class="btn ghost" href="/#contact">Hire me for a similar project</a>
     </div>
+  </div>
   </section>
+  <section class="slide body-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
 
   <div class="shot" style="--c1:#164a6b;--c2:#041019"><img fetchpriority="high" src="/assets/shots/exploria.webp" alt="Screenshot of Exploria.pk, a Tour operator website with AI agents by Shams Ullah Baig" width="1280" height="860"></div>
 
@@ -216,6 +219,7 @@
     <h2>More projects</h2>
     <div class="cards"><a class="card" href="/projects/agentra-ai-agents/" style="--c1:#16365f;--c2:#05101d"><div class="thumb"><img loading="lazy" decoding="async" src="/assets/shots/agentra.webp" alt="Agentra by Valour AI screenshot" width="1280" height="860"></div><div class="body"><strong>Agentra by Valour AI</strong><small>AI agent platform</small></div></a><a class="card" href="/projects/dts-gilgit-baltistan-tourism-portal/" style="--c1:#1d4d2c;--c2:#04110a"><div class="thumb"><img loading="lazy" decoding="async" src="/assets/shots/dts.webp" alt="DTS Gilgit-Baltistan Tourism Portal screenshot" width="1280" height="860"></div><div class="body"><strong>DTS Gilgit-Baltistan Tourism Portal</strong><small>Government licensing portal</small></div></a><a class="card" href="/projects/promis-product-management-system/" style="--c1:#0f4c5c;--c2:#04121a"><div class="thumb"><img loading="lazy" decoding="async" src="/assets/shots/promis.webp" alt="PROMIS screenshot" width="1280" height="860"></div><div class="body"><strong>PROMIS</strong><small>Product management information system</small></div></a></div>
     <p><a href="/#projects">See all projects →</a></p>
+  </section>
   </section>
 </main>
 <footer>

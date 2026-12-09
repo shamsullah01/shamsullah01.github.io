@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,7 +75,7 @@
       "@id": "https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/#page",
       "url": "https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/",
       "name": "Hire a React & Next.js Developer (MERN) | Shams Ullah Baig",
-      "dateModified": "2026-12-09T12:22:29+05:00",
+      "dateModified": "2026-12-09T12:41:25+05:00",
       "about": {
         "@id": "https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/#service"
       },
@@ -151,10 +151,9 @@
 </head>
 <body>
 <!--email_off-->
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="brand" href="/"><img src="/assets/logo.png?v=2" alt="Shams Ullah Baig" width="36" height="36"><span>Shams Ullah Baig</span></a>
-    <ul class="topnav">
+<nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
       <li><a href="/about/">About</a></li>
       <li><a href="/#projects">Projects</a></li>
       <li><a href="/hire-full-stack-developer/">Full-Stack</a></li>
@@ -162,12 +161,13 @@
       <li><a href="/blog/">Blog</a></li>
       <li><a href="/#contact">Contact</a></li>
     </ul>
-  </div>
-</header>
+</nav>
 
 <main>
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">React, Next.js &amp; Node.js Development</span></nav>
-  <section class="hero">
+  <section class="slide hero-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">React, Next.js &amp; Node.js Development</span></nav>
+    <div class="hero">
     <span class="eyebrow">Service · React &amp; Node.js Developer</span>
     <h1 class="title-font metal">Hire a React &amp; Next.js Developer</h1>
     <p class="lead">I build fast, maintainable front ends in React, Next.js and TypeScript, backed by Node.js and NestJS APIs. 3+ years of production work on government, healthcare, SaaS and retail platforms.</p>
@@ -176,7 +176,10 @@
       <a class="btn ghost" href="https://wa.me/923179292371" target="_blank" rel="noopener">WhatsApp me</a>
       <a class="btn ghost" href="/assets/Shams_Ullah_Baig_CV.pdf" download>Download CV</a>
     </div>
+  </div>
   </section>
+  <section class="slide body-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
 
   <div class="grid">
     <article class="content">
@@ -194,7 +197,7 @@
         <h2>Tech I use</h2>
         <div class="chips"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Node.js</span><span>NestJS</span><span>Express</span><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>REST APIs</span><span>JWT</span><span>Git</span><span>AWS</span><span>Docker</span></div>
       </div>
-      
+      <div class="box"><h2>Related articles</h2><ul class="links"><li><a href="/blog/nextjs-vs-react-business-website/">Next.js vs React for a Business Website: Which Should You Choose?</a></li></ul></div>
       <div class="box">
         <h2>At a glance</h2>
         <dl class="facts">
@@ -211,8 +214,9 @@
       </div>
     </aside>
   </div>
-
-  <section class="band">
+  </section>
+  <section class="slide band">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
     <h2 class="title-font metal">Let's build it</h2>
     <p>Full-Stack Developer &amp; AI Engineer · Islamabad, Pakistan · Remote worldwide</p>
     <div class="cta-row">

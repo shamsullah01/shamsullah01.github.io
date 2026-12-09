@@ -388,4 +388,381 @@ POSTS = [
             ("Can you fix my Search Console errors?", 'Yes. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.'),
         ],
     },
+    {
+        "slug": "ai-agent-vs-chatbot",
+        "title": "AI Agent vs Chatbot: What Is the Difference?",
+        "desc": "AI agent vs chatbot explained: what each does, real examples, when a business needs one or the other, and how to move from a chatbot to an agent.",
+        "h1": "AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?",
+        "date": "2026-12-09",
+        "tags": ["AI agents", "AI chatbots", "Automation"],
+        "service": "ai-agent-development",
+        "answer": (
+            "A chatbot answers questions in a conversation. An AI agent also takes actions to reach a goal: it can "
+            "check a calendar and book an appointment, qualify a lead and save it to a CRM, or look up an order and "
+            "update it, deciding which tool to use at each step. If you only need customers' questions answered, a "
+            "chatbot is enough. If you want work done without staff involvement, such as bookings, lead capture or "
+            "follow-ups, you need an AI agent."
+        ),
+        "body": """
+<h2>What is a chatbot?</h2>
+<p>A chatbot is software that holds a conversation. Older chatbots followed fixed scripts and buttons. Modern AI chatbots use a large language model (LLM) such as GPT or Claude and can answer free-form questions, ideally from your own documents using RAG (retrieval-augmented generation). Their job ends when the answer is given.</p>
+
+<h2>What is an AI agent?</h2>
+<p>An AI agent is an LLM connected to tools and given a goal. It decides what to do next, calls a tool (a calendar, a database, a CRM, an email or WhatsApp API), reads the result and continues until the job is done or it needs a human. The conversation is only the front door; the value is in the actions.</p>
+
+<h2>AI agent vs chatbot: side by side</h2>
+<ul>
+<li><strong>Main job:</strong> a chatbot answers; an agent answers and acts.</li>
+<li><strong>Connections:</strong> a chatbot needs your content; an agent also needs access to your systems (calendar, CRM, booking or order system).</li>
+<li><strong>Example question:</strong> "What are your opening hours?" suits a chatbot. "Book me in for Thursday afternoon" needs an agent.</li>
+<li><strong>Risk:</strong> a chatbot's worst case is a wrong answer; an agent's worst case is a wrong action, so it needs clear limits and checks.</li>
+<li><strong>Build effort:</strong> a chatbot is quicker to build; an agent takes more work because each integration must be built and tested.</li>
+</ul>
+
+<h2>Real examples</h2>
+<ul>
+<li><strong>Chatbot:</strong> a website widget that answers questions about services, prices and policies from your documents.</li>
+<li><strong>AI agent:</strong> <a href="/projects/agentra-ai-agents/">Agentra by Valour AI</a>, which I worked on, builds agents trained on a business's own documents that answer customers, qualify leads and book appointments straight into the calendar, 24/7.</li>
+<li><strong>AI inside a business system:</strong> in <a href="/projects/ims-ai-enterprise-platform/">IMS for USS Group</a>, AI data processing turns incoming information into structured records, which cut manual data entry by about 30%.</li>
+</ul>
+
+<h2>Which does your business need?</h2>
+<ul>
+<li><strong>Choose a chatbot if</strong> most enquiries are repeated questions and your team handles the follow-up.</li>
+<li><strong>Choose an AI agent if</strong> you lose leads or bookings outside office hours, staff spend hours on repetitive steps, or customers expect instant confirmation.</li>
+<li><strong>Start small:</strong> many businesses launch a chatbot first, review real conversations, then add one action at a time, such as lead capture and then booking, turning it into an agent.</li>
+</ul>
+
+<h2>How do you keep an AI agent safe?</h2>
+<ul>
+<li>Give it only the tools and permissions it needs.</li>
+<li>Require confirmation before irreversible actions such as payments or cancellations.</li>
+<li>Log every action so you can review what it did.</li>
+<li>Hand over to a human when the request is unclear or outside its scope.</li>
+</ul>
+""",
+        "faq": [
+            ("Is ChatGPT a chatbot or an AI agent?", "ChatGPT started as a chatbot. With tools such as web browsing and actions it can behave like an agent, but a business AI agent is usually a custom system connected to that business's own tools and data."),
+            ("Can a chatbot be upgraded to an AI agent?", "Yes. A chatbot that already answers from your documents can be given tools one at a time, for example lead capture first, then calendar booking."),
+            ("Do AI agents replace staff?", "They mainly take over repetitive steps such as answering common questions, collecting details and booking slots, so staff can focus on work that needs a person."),
+            ("What tools do AI agents connect to?", "Common ones are calendars, CRMs, booking and order systems, databases, email and WhatsApp, usually through their APIs."),
+            ("Can you build an AI agent for my business?", 'Yes. See <a href="/ai-agent-development/">AI agent development</a>, or start with an <a href="/ai-chatbot-development/">AI chatbot</a>.'),
+        ],
+    },
+    {
+        "slug": "how-to-show-up-in-google-ai-overviews",
+        "title": "How to Show Up in Google AI Overviews",
+        "desc": "How Google AI Overviews choose sources, what Google says about optimizing for them, and a practical checklist to get your pages cited.",
+        "h1": "How to Get Your Website Cited in Google AI Overviews",
+        "date": "2026-12-09",
+        "tags": ["AEO", "Google", "AI search"],
+        "service": "seo-aeo-services",
+        "answer": (
+            "Google says there is no special markup or file needed for AI Overviews: a page must be indexed and "
+            "eligible to show a snippet in normal Search, and the usual SEO best practices apply. To improve your "
+            "chances of being cited, make sure the page is crawlable and indexed, answer the question directly near "
+            "the top, keep content accurate and specific, use clear headings and structured data, and build a strong, "
+            "consistent reputation on other sites."
+        ),
+        "body": """
+<h2>What are Google AI Overviews?</h2>
+<p>AI Overviews are the AI-written summaries Google shows at the top of some search results, with links to the pages it used. Being one of those linked sources can bring visibility even when the searcher does not scroll to the regular results.</p>
+
+<h2>What does Google officially say?</h2>
+<ul>
+<li>Pages need to be indexed and eligible to be shown with a snippet in Google Search.</li>
+<li>There are no extra technical requirements or special schema for AI Overviews.</li>
+<li>The same fundamentals apply: helpful, reliable, people-first content; good page experience; and allowing Googlebot to crawl.</li>
+<li><strong>Google-Extended does not control AI Overviews.</strong> Blocking Google-Extended in robots.txt affects use of your content for Gemini models, not whether you appear in Search or AI Overviews.</li>
+</ul>
+
+<h2>Checklist: how to get cited in AI Overviews</h2>
+<ol>
+<li><strong>Be indexed.</strong> Use URL Inspection in Google Search Console. Fix "Crawled, currently not indexed", wrong canonicals and 404s first.</li>
+<li><strong>Do not block snippets.</strong> Avoid <code>nosnippet</code> or a very small <code>max-snippet</code> on pages you want cited. Use <code>data-nosnippet</code> only for parts you want kept out.</li>
+<li><strong>Answer first.</strong> Put the question in a heading and a direct one or two sentence answer right under it, then the detail.</li>
+<li><strong>Cover the follow-up questions.</strong> AI Overviews often answer several related questions at once. A FAQ section covering those increases the number of passages that can be used.</li>
+<li><strong>Be specific and verifiable.</strong> Real numbers, named examples and first-hand experience beat generic text.</li>
+<li><strong>Show who wrote it.</strong> Author names, an about page, and Person or Organization structured data help Google connect content to a real expert or business.</li>
+<li><strong>Keep pages fast and mobile-friendly.</strong> Page experience still matters for which pages get surfaced.</li>
+<li><strong>Earn mentions elsewhere.</strong> Links and consistent mentions from trusted sites support your reputation for the topic.</li>
+</ol>
+
+<h2>How do you track AI Overview visibility?</h2>
+<p>Search Console includes AI Overview appearances in the normal Performance report rather than as a separate filter. Watch impressions and clicks for the pages and queries you target, and manually check important queries in an incognito window, keeping in mind results vary by location and person.</p>
+
+<h2>Is optimizing for AI Overviews different from optimizing for ChatGPT?</h2>
+<p>Mostly not. Both reward crawlable, clearly structured, answer-first content from a trustworthy source. The extra steps for ChatGPT, Perplexity and Claude are allowing their crawlers, being indexed in Bing as well, and optionally adding an llms.txt file. See <a href="/blog/what-is-aeo-answer-engine-optimization/">what AEO is and how to get recommended by ChatGPT</a>.</p>
+""",
+        "faq": [
+            ("Do I need special schema for Google AI Overviews?", "No. Google says no special markup is required. Structured data still helps Google understand your pages, so it is worth having."),
+            ("Does blocking Google-Extended remove me from AI Overviews?", "No. Google-Extended controls use of your content for Gemini models. AI Overviews are part of Search and follow Googlebot and snippet controls."),
+            ("Can I opt out of AI Overviews?", "You can limit how your content is shown with nosnippet, max-snippet or data-nosnippet, but these also limit normal search snippets."),
+            ("Why is my page ranking but not cited in AI Overviews?", "The AI Overview may use passages that answer the question more directly. Add a clear direct answer near the top and cover related follow-up questions."),
+            ("Can you help my site appear in AI Overviews?", 'Yes. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.'),
+        ],
+    },
+    {
+        "slug": "schema-markup-for-small-businesses",
+        "title": "Schema Markup for Small Businesses: What to Add",
+        "desc": "Which schema markup a small business website should add (Organization, LocalBusiness, Service, FAQ, Breadcrumb), with JSON-LD examples and testing tips.",
+        "h1": "Schema Markup for Small Businesses: Which Structured Data Should You Add?",
+        "date": "2026-12-09",
+        "tags": ["Technical SEO", "Schema", "AEO"],
+        "service": "seo-aeo-services",
+        "answer": (
+            "Most small business websites should add, in JSON-LD format: Organization or LocalBusiness on the homepage "
+            "(name, logo, address, phone, opening hours, social profiles), WebSite, BreadcrumbList on inner pages, "
+            "Service or Product on offer pages, Person for founders or authors, Article or BlogPosting on blog posts, "
+            "and FAQPage where a page has a real FAQ. Structured data helps Google and AI tools understand exactly who "
+            "you are and what you offer, and some types unlock rich results."
+        ),
+        "body": """
+<h2>What is schema markup?</h2>
+<p>Schema markup (structured data) is code that describes the facts on a page in a format machines read without guessing, using the shared vocabulary at schema.org. Google recommends the JSON-LD format: a script block in the page that does not change what visitors see.</p>
+
+<h2>Why does it matter for SEO and AEO?</h2>
+<ul>
+<li><strong>Clarity:</strong> it states plainly that this is a business, this is its address, these are its services and this person wrote this article.</li>
+<li><strong>Rich results:</strong> some types can show extra information in Google, such as breadcrumbs, product details or business info.</li>
+<li><strong>AI understanding:</strong> AI systems that read your page get clean facts that match your visible content.</li>
+</ul>
+
+<h2>Which schema types should a small business add?</h2>
+<ol>
+<li><strong>Organization or LocalBusiness</strong> (homepage): name, logo, URL, address, phone, opening hours, area served and <code>sameAs</code> links to your social profiles. Use a specific subtype if one fits, such as TravelAgency, Restaurant or Dentist.</li>
+<li><strong>WebSite</strong> (homepage): your site name, so Google shows it correctly.</li>
+<li><strong>BreadcrumbList</strong> (inner pages): the page's position in your site.</li>
+<li><strong>Service or Product</strong> (offer pages): what you sell, who provides it and where.</li>
+<li><strong>Person</strong> (about or author pages): for founders, freelancers and authors, with job title and profiles.</li>
+<li><strong>Article or BlogPosting</strong> (blog): headline, author, dates and image.</li>
+<li><strong>FAQPage</strong> (pages with a visible FAQ): question and answer pairs.</li>
+</ol>
+
+<h2>Example: LocalBusiness JSON-LD</h2>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Example Tours",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "telephone": "+92-300-0000000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Islamabad",
+    "addressCountry": "PK"
+  },
+  "sameAs": ["https://www.facebook.com/example"]
+}
+&lt;/script&gt;</code></pre>
+
+<h2>Is FAQ schema still worth adding?</h2>
+<p>Since 2023 Google shows FAQ rich results mainly for well-known government and health sites, so most businesses will not get the expandable FAQ in search results. The markup is still valid and still describes your questions and answers clearly to search engines and AI tools, so it is worth adding where the page has a genuine, visible FAQ.</p>
+
+<h2>Rules to follow</h2>
+<ul>
+<li>Mark up only what is visible on the page. Hidden or false information can lead to a manual action.</li>
+<li>Use one consistent <code>@id</code> for your business or person across pages, so all pages point to the same entity.</li>
+<li>Keep it updated when your address, phone or services change.</li>
+</ul>
+
+<h2>How to test schema markup</h2>
+<ul>
+<li>Google's Rich Results Test: checks eligibility for Google rich results.</li>
+<li>Schema Markup Validator (validator.schema.org): checks general schema.org validity.</li>
+<li>Search Console enhancements reports: show errors across your whole site after Google crawls it.</li>
+</ul>
+<p>This site uses Person, WebSite, ProfilePage, Service, CreativeWork, BlogPosting, FAQPage and BreadcrumbList, all linked to one Person ID.</p>
+""",
+        "faq": [
+            ("What is the best format for schema markup?", "JSON-LD. Google recommends it, and it keeps the structured data separate from the visible HTML."),
+            ("Does schema markup improve rankings?", "Not directly. It helps search engines understand your content and can enable rich results, which can improve how your listing looks and how often it is clicked."),
+            ("Can I add schema to WordPress?", "Yes. SEO plugins add basic schema, and you can add custom JSON-LD for types they do not cover."),
+            ("How many schema types can one page have?", "Several. A page can include, for example, Service, FAQPage and BreadcrumbList together, ideally linked with @id references."),
+            ("Can you add schema markup to my site?", 'Yes. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.'),
+        ],
+    },
+    {
+        "slug": "change-domain-without-losing-seo",
+        "title": "How to Move a Website to a New Domain Without Losing SEO",
+        "desc": "Step-by-step domain migration checklist: 301 redirects, canonicals, sitemaps, Search Console Change of Address, and what to expect in the weeks after.",
+        "h1": "How to Move Your Website to a New Domain Without Losing SEO",
+        "date": "2026-12-09",
+        "tags": ["Technical SEO", "Migration", "Search Console"],
+        "service": "seo-aeo-services",
+        "answer": (
+            "To change domains without losing SEO, keep the same pages and URL paths where possible, 301-redirect "
+            "every old URL to its exact new equivalent, update canonicals, internal links, sitemaps and structured "
+            "data to the new domain, verify both domains in Google Search Console and use the Change of Address tool, "
+            "then submit the new sitemap and monitor indexing. Keep the redirects in place for at least a year. Some "
+            "short-term ranking movement is normal while Google processes the move."
+        ),
+        "body": """
+<p>I moved this portfolio from <code>shamsullah01.github.io</code> to a custom domain. These are the steps, plus the Search Console issues that appeared afterwards and how I dealt with them.</p>
+
+<h2>Before the move</h2>
+<ol>
+<li><strong>List every URL</strong> on the old domain: from your sitemap, a crawl and Search Console's top pages.</li>
+<li><strong>Map old to new.</strong> Ideally keep the same paths, so <code>old.com/about/</code> becomes <code>new.com/about/</code>.</li>
+<li><strong>Verify the new domain</strong> in Google Search Console and Bing Webmaster Tools before switching.</li>
+<li><strong>Note your current traffic</strong> and top queries so you can compare afterwards.</li>
+</ol>
+
+<h2>During the move</h2>
+<ol>
+<li><strong>301 redirects, page to page.</strong> Every old URL should redirect permanently to its exact new URL, not all to the homepage.</li>
+<li><strong>Update canonicals</strong> on every page to the new domain.</li>
+<li><strong>Update internal links</strong>, Open Graph URLs, structured data <code>@id</code> and <code>url</code> values, hreflang and your robots.txt sitemap line.</li>
+<li><strong>Publish a new sitemap</strong> listing only new-domain URLs.</li>
+<li><strong>Check HTTPS:</strong> one final version only (https, with or without www), with no redirect chains.</li>
+</ol>
+
+<h2>After the move</h2>
+<ol>
+<li>In the old property in Search Console, use <strong>Change of Address</strong> to point to the new domain (it requires the redirects to be working).</li>
+<li>Submit the new sitemap in the new property and request indexing for key pages.</li>
+<li>Update links you control: social profiles, Google Business Profile, directories, email signatures and partner sites.</li>
+<li>Keep the redirects for at least a year, and ideally permanently.</li>
+</ol>
+
+<h2>Issues you may see in Search Console, and what they mean</h2>
+<ul>
+<li><strong>"Duplicate, Google chose different canonical than user":</strong> Google still prefers the old URLs it has known longer. It usually settles once it sees consistent redirects and canonicals. I wrote up <a href="/blog/fix-search-console-canonical-cloudflare-404/">how to fix this and Cloudflare 404s</a>.</li>
+<li><strong>"Page with redirect":</strong> expected for the old URLs; not an error.</li>
+<li><strong>Sitemap "could not be read" or 404:</strong> check the exact sitemap URL you submitted is in the new property and loads with status 200.</li>
+<li><strong>Redirects going to http:// behind a CDN:</strong> if you use Cloudflare, set SSL mode to Full and turn on Always Use HTTPS.</li>
+</ul>
+
+<h2>How long until rankings recover?</h2>
+<p>For a small, well-redirected site, Google often processes the move within a few weeks. Larger sites take longer. A temporary dip is common; a lasting drop usually points to missing or chained redirects, or pages that were not carried over.</p>
+""",
+        "faq": [
+            ("Will changing my domain hurt SEO?", "There is usually a short period of movement, but with page-to-page 301 redirects and updated canonicals and sitemaps, rankings normally carry over."),
+            ("How long should I keep 301 redirects after a domain change?", "At least one year, and ideally permanently, so old links and bookmarks keep working."),
+            ("What is Google's Change of Address tool?", "A Search Console tool that tells Google your site has moved to a new domain. It requires both properties to be verified and the old site to 301-redirect to the new one."),
+            ("Should I redirect all old pages to the homepage?", "No. Redirect each old page to its closest new equivalent. Mass redirects to the homepage are often treated like missing pages."),
+            ("Can you handle my website migration?", 'Yes, including WordPress to custom-code moves. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.'),
+        ],
+    },
+    {
+        "slug": "nextjs-vs-react-business-website",
+        "title": "Next.js vs React for a Business Website: Which to Choose?",
+        "desc": "Next.js vs React for a business website or web app: SEO, speed, hosting and cost compared, with a simple rule for which to choose.",
+        "h1": "Next.js vs React for a Business Website: Which Should You Choose?",
+        "date": "2026-12-09",
+        "tags": ["Next.js", "React", "Web development"],
+        "service": "hire-react-nextjs-developer",
+        "answer": (
+            "Next.js is a framework built on React, so the real choice is between React with Next.js and React on "
+            "its own as a single-page app. For public business websites that need to rank on Google and be read by "
+            "AI tools, such as marketing sites, tour catalogues, blogs and online stores, Next.js is usually the better "
+            "choice because it sends ready-made HTML to browsers and crawlers. For apps behind a login, such as "
+            "dashboards, admin panels and internal tools, plain React with a separate API works well."
+        ),
+        "body": """
+<h2>What is the difference between React and Next.js?</h2>
+<p>React is a library for building user interfaces. On its own it typically runs in the browser: the server sends a mostly empty page and JavaScript builds the content. Next.js is a framework around React that adds routing, server-side rendering, static generation, image optimization and API routes. The pages are still built with React components.</p>
+<p>The React team itself now recommends starting new projects with a framework such as Next.js, and Create React App was deprecated in 2025.</p>
+
+<h2>Next.js vs React: comparison</h2>
+<ul>
+<li><strong>SEO and AI crawlers:</strong> Next.js sends full HTML for each page, which search engines and AI tools read immediately. A client-only React app depends on crawlers running JavaScript; Google can, many AI crawlers do not.</li>
+<li><strong>Speed:</strong> Next.js pages can be pre-built (static) or rendered on the server, which usually gives faster first loads and better Core Web Vitals.</li>
+<li><strong>Routing:</strong> Next.js has file-based routing built in; plain React needs a router library.</li>
+<li><strong>Hosting:</strong> plain React builds to static files you can host anywhere. Next.js can also export static sites, or run on Vercel, AWS or a Node.js server when it needs server features.</li>
+<li><strong>Complexity:</strong> Next.js adds concepts such as server and client components and caching; for a simple internal app that may be more than you need.</li>
+</ul>
+
+<h2>When to use Next.js</h2>
+<ul>
+<li>Business and marketing websites that must rank on Google.</li>
+<li>Large catalogues, such as tours, products or listings, with a page per item.</li>
+<li>Blogs and content sites.</li>
+<li>Sites that need fast loads on mobile networks.</li>
+</ul>
+<p>Example: I rebuilt <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>, a tour operator with about 100 trips, from WordPress as a custom Next.js site.</p>
+
+<h2>When plain React is enough</h2>
+<ul>
+<li>Dashboards and admin panels behind a login, where SEO does not matter.</li>
+<li>Internal business tools.</li>
+<li>Apps that talk to a separate back end such as NestJS or Express.</li>
+</ul>
+<p>Examples: the React front ends I built for the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS Gilgit-Baltistan portal</a> and <a href="/projects/promis-product-management-system/">PROMIS</a> work with NestJS APIs.</p>
+
+<h2>Simple rule</h2>
+<p>If strangers need to find the page on Google or in AI answers, use Next.js. If users log in before they see anything, plain React with a good API is fine. Many products use both: a Next.js public site and a React app for logged-in users.</p>
+""",
+        "faq": [
+            ("Is Next.js better than React?", "Next.js is not a replacement for React; it is a framework built on React. It is usually better for public websites that need SEO and speed."),
+            ("Is a React website bad for SEO?", "A client-rendered React site can be indexed by Google, but it is slower to be understood and many AI crawlers do not run JavaScript. Server or static rendering, as in Next.js, avoids this."),
+            ("Can I move my React app to Next.js?", "Yes. React components can usually be reused; the main work is moving routing and data fetching to Next.js patterns."),
+            ("Does Next.js need special hosting?", "Not always. Static Next.js sites can be hosted anywhere. Server features need a Node.js host or a platform such as Vercel or AWS."),
+            ("Can I hire you for a React or Next.js project?", 'Yes. See <a href="/hire-react-nextjs-developer/">hire a React and Next.js developer</a>.'),
+        ],
+    },
+    {
+        "slug": "ai-agents-for-tour-operators",
+        "title": "AI Agents for Tour Operators: Answer Travellers 24/7",
+        "desc": "How tour operators can use AI agents on their website and WhatsApp to answer traveller questions, recommend trips and capture enquiries around the clock.",
+        "h1": "How Tour Operators Can Use AI Agents to Answer Travellers 24/7",
+        "date": "2026-12-09",
+        "tags": ["Tourism", "AI agents", "WhatsApp"],
+        "service": "tourism-website-development",
+        "answer": (
+            "A tour operator can use an AI agent, trained on its own trips, prices, seasons, visa and safety "
+            "information, to answer travellers' questions instantly on the website and WhatsApp, recommend suitable "
+            "tours, and collect each traveller's dates, group size and contact details before handing a warm lead to "
+            "the team. It works across time zones, so enquiries from Europe, the US or Australia that arrive at "
+            "night in Pakistan are still answered right away."
+        ),
+        "body": """
+<h2>Why do tour operators lose enquiries?</h2>
+<ul>
+<li>International travellers write in their own daytime, which is often night in Pakistan.</li>
+<li>The same questions come in again and again: best season, visa, safety, prices, fitness level, what is included.</li>
+<li>A traveller who waits a day for a reply has often already booked with someone else.</li>
+</ul>
+
+<h2>What can an AI agent do for a tour company?</h2>
+<ol>
+<li><strong>Answer common questions</strong> from your own content: itineraries, inclusions, prices, seasons, altitude and fitness, visas and safety.</li>
+<li><strong>Recommend trips:</strong> ask a few questions (dates, interests, budget, fitness) and suggest matching tours or treks, with links.</li>
+<li><strong>Share group departures:</strong> list upcoming fixed-date departures and booking status.</li>
+<li><strong>Capture the lead:</strong> collect name, travel dates, group size, country and WhatsApp or email, and send it to your team or CRM.</li>
+<li><strong>Hand over to a human</strong> for custom quotes, payments and anything it is not sure about.</li>
+</ol>
+
+<h2>Website chat or WhatsApp?</h2>
+<p>Ideally both, backed by the same knowledge. A website chat catches visitors while they are browsing a trip page. WhatsApp is where many travellers prefer to continue. Businesses connect bots to WhatsApp through Meta's WhatsApp Business Platform; replies to a customer's message are free-form within a 24-hour window, and messages started by the business outside that window need pre-approved templates. Plan your follow-up flow around that rule.</p>
+
+<h2>What does the agent need to be trained on?</h2>
+<ul>
+<li>Every trip: itinerary, duration, price range, inclusions and exclusions, difficulty.</li>
+<li>Seasons per region, for example when to visit Hunza, Skardu or Swat.</li>
+<li>Visa process, safety guidance, payment and cancellation policies.</li>
+<li>Your tone of voice and the questions it must always hand over to a person.</li>
+</ul>
+<p>If your site already has well-structured trip pages and guides, as a custom site like <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a> does, much of this content already exists.</p>
+
+<h2>How do you keep it accurate?</h2>
+<ul>
+<li>Answer only from your content (RAG) and say "let me connect you with our trip planner" when unsure.</li>
+<li>Do not let it confirm availability or prices it cannot check live.</li>
+<li>Review conversations weekly at first and improve weak answers.</li>
+<li>Update the content whenever prices, dates or policies change.</li>
+</ul>
+
+<h2>Do I need a new website to add an AI agent?</h2>
+<p>No. An agent can be added to an existing WordPress or custom site and to WhatsApp. A rebuild makes sense only if the site itself is slow or hard to maintain; see <a href="/blog/wordpress-vs-custom-website-tour-operators/">WordPress vs a custom website for tour operators</a>.</p>
+""",
+        "faq": [
+            ("Can an AI agent book tours automatically?", "It can collect all booking details and, if connected to a booking or calendar system, reserve a slot. Most tour operators keep custom quotes and payments with a person."),
+            ("Can the AI agent reply on WhatsApp?", "Yes, through Meta's WhatsApp Business Platform. Free-form replies are allowed within 24 hours of the traveller's last message; later follow-ups use approved templates."),
+            ("Will the AI give travellers wrong information?", "Set up correctly, it answers only from your own content and hands over to a person when it is unsure. Regular reviews keep it accurate."),
+            ("Which languages can a travel AI agent use?", "Modern language models handle English and many other languages, so an agent can reply in the traveller's language while using your English content."),
+            ("Can you add an AI agent to my tour company?", 'Yes. See <a href="/tourism-website-development/">tourism websites and AI agents for tour operators</a>.'),
+        ],
+    },
 ]

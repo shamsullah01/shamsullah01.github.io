@@ -642,7 +642,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 <script type="application/ld+json">
 {ld_json}
 </script>
@@ -656,10 +656,9 @@ def topbar(active=""):
     def link(href, label, key):
         cls = ' class="active"' if key == active else ""
         return f'<li><a href="{href}"{cls}>{label}</a></li>'
-    return f"""<header class="topbar">
-  <div class="topbar-in">
-    <a class="brand" href="/"><img src="/assets/logo.png?v=2" alt="Shams Ullah Baig" width="36" height="36"><span>Shams Ullah Baig</span></a>
-    <ul class="topnav">
+    return f"""<nav class="nav" aria-label="Main">
+    <ul>
+      {link("/", "Home", "home")}
       {link("/about/", "About", "about")}
       {link("/#projects", "Projects", "projects")}
       {link("/hire-full-stack-developer/", "Full-Stack", "hire-full-stack-developer")}
@@ -667,8 +666,7 @@ def topbar(active=""):
       {link("/blog/", "Blog", "blog")}
       {link("/#contact", "Contact", "contact")}
     </ul>
-  </div>
-</header>
+</nav>
 """
 
 
@@ -766,9 +764,35 @@ def modified(path):
     return m.group(0).split('"')[3] if m else None
 
 
+LOGO = ('<a class="logo" href="/" aria-label="Shams Ullah Baig, home">'
+        '<img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>')
+
+
+def frame(html):
+    """Lay out <main> like the homepage: a hero slide, a content slide and a call-to-action slide."""
+    m = re.search(r"<main>(.*?)</main>", html, re.S)
+    if not m:
+        return html
+    inner = m.group(1)
+    crumbs_m = re.search(r'\s*(<nav class="crumbs".*?</nav>)', inner, re.S)
+    hero_m = re.search(r'<section class="hero">(.*?)</section>', inner, re.S)
+    assert crumbs_m and hero_m, "page needs crumbs and a hero section"
+    rest = inner[hero_m.end():]
+    band = ""
+    band_m = re.search(r'<section class="band">(.*?)</section>', rest, re.S)
+    if band_m:
+        band = f'\n  <section class="slide band">\n    {LOGO}{band_m.group(1)}</section>'
+        rest = rest[:band_m.start()] + rest[band_m.end():]
+    out = (f'\n  <section class="slide hero-slide">\n    {LOGO}\n    {crumbs_m.group(1)}\n'
+           f'    <div class="hero">{hero_m.group(1)}</div>\n  </section>'
+           f'\n  <section class="slide body-slide">\n    {LOGO}{rest.rstrip()}\n  </section>{band}\n')
+    return html[:m.start()] + "<main>" + out + "</main>" + html[m.end():]
+
+
 def write(path, html):
     """Write a page, but keep the old file (and its dateModified) when nothing but the timestamp changed,
     so sitemap lastmod and schema dates only move when content does."""
+    html = frame(html)
     full = page_file(path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     if os.path.exists(full):
@@ -1340,6 +1364,18 @@ def homepage_faq():
     return out
 
 
+def sync_llms_blog():
+    """Rewrite the '## Blog' section of the hand-written llms.txt from POSTS (newest first)."""
+    path = os.path.join(ROOT, "llms.txt")
+    txt = open(path, encoding="utf-8").read()
+    block = "## Blog (answers by Shams Ullah Baig)\n\n" + "".join(
+        f"- [{x['h1']}]({SITE}/blog/{x['slug']}/): {x['desc']}\n"
+        for x in sorted(POSTS, key=lambda x: x["date"], reverse=True)) + "\n"
+    txt = re.sub(r"## Blog \(answers by Shams Ullah Baig\)\n.*?(?=## Optional\n)", lambda m: block, txt, flags=re.S)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(txt)
+
+
 def llms_full():
     """Plain-text dump of the whole site for AI crawlers, kept in sync with the pages."""
     with open(os.path.join(ROOT, "llms.txt"), encoding="utf-8") as f:
@@ -1402,6 +1438,7 @@ if __name__ == "__main__":
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
                + [blog_index()] + [post_page(x) for x in POSTS])
     sitemap(written)
+    sync_llms_blog()
     llms_full()
     for w in written:
         print("wrote", w)

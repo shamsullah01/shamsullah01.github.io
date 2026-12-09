@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schema Markup for Small Businesses: What to Add</title>
+<meta name="description" content="Which schema markup a small business website should add (Organization, LocalBusiness, Service, FAQ, Breadcrumb), with JSON-LD examples and testing tips.">
+<meta name="author" content="Shams Ullah Baig">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#03070d">
+<link rel="canonical" href="https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/">
+<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="https://shamsullahbaig.valour.ai/llms.txt">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Shams Ullah Baig">
+<meta property="og:title" content="Schema Markup for Small Businesses: What to Add">
+<meta property="og:description" content="Which schema markup a small business website should add (Organization, LocalBusiness, Service, FAQ, Breadcrumb), with JSON-LD examples and testing tips.">
+<meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
+<meta property="og:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Schema Markup for Small Businesses: What to Add">
+<meta name="twitter:description" content="Which schema markup a small business website should add (Organization, LocalBusiness, Service, FAQ, Breadcrumb), with JSON-LD examples and testing tips.">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
+<meta name="twitter:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:site" content="@Shamsullah999">
+<meta name="twitter:creator" content="@Shamsullah999">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/#post",
+      "headline": "Schema Markup for Small Businesses: Which Structured Data Should You Add?",
+      "name": "Schema Markup for Small Businesses: What to Add",
+      "description": "Which schema markup a small business website should add (Organization, LocalBusiness, Service, FAQ, Breadcrumb), with JSON-LD examples and testing tips.",
+      "abstract": "Most small business websites should add, in JSON-LD format: Organization or LocalBusiness on the homepage (name, logo, address, phone, opening hours, social profiles), WebSite, BreadcrumbList on inner pages, Service or Product on offer pages, Person for founders or authors, Article or BlogPosting on blog posts, and FAQPage where a page has a real FAQ. Structured data helps Google and AI tools understand exactly who you are and what you offer, and some types unlock rich results.",
+      "url": "https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/",
+      "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/",
+      "image": "https://shamsullahbaig.valour.ai/assets/og.jpg",
+      "datePublished": "2026-12-09T09:00:00+05:00",
+      "dateModified": "2026-12-09T12:41:25+05:00",
+      "inLanguage": "en",
+      "keywords": "Technical SEO, Schema, AEO",
+      "wordCount": 498,
+      "author": {
+        "@id": "https://shamsullahbaig.valour.ai/#person",
+        "@type": "Person",
+        "name": "Shams Ullah Baig",
+        "url": "https://shamsullahbaig.valour.ai/about/"
+      },
+      "publisher": {
+        "@id": "https://shamsullahbaig.valour.ai/#person"
+      },
+      "isPartOf": {
+        "@id": "https://shamsullahbaig.valour.ai/blog/#blog"
+      },
+      "about": {
+        "@id": "https://shamsullahbaig.valour.ai/seo-aeo-services/#service"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best format for schema markup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JSON-LD. Google recommends it, and it keeps the structured data separate from the visible HTML."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does schema markup improve rankings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not directly. It helps search engines understand your content and can enable rich results, which can improve how your listing looks and how often it is clicked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add schema to WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SEO plugins add basic schema, and you can add custom JSON-LD for types they do not cover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many schema types can one page have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Several. A page can include, for example, Service, FAQPage and BreadcrumbList together, ideally linked with @id references."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you add schema markup to my site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. See my SEO and AEO service."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shamsullahbaig.valour.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shamsullahbaig.valour.ai/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Schema Markup for Small Businesses: Which Structured Data Should You Add?",
+          "item": "https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta property="article:published_time" content="2026-12-09T09:00:00+05:00">
+<meta property="article:author" content="https://shamsullahbaig.valour.ai/about/">
+</head>
+<body>
+<!--email_off-->
+<nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/hire-full-stack-developer/">Full-Stack</a></li>
+      <li><a href="/ai-agent-development/">AI Agents</a></li>
+      <li><a href="/blog/" class="active">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+  <section class="slide hero-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">Schema Markup for Small Businesses: Which Structured Data Should You Add?</span></nav>
+    <div class="hero">
+    <span class="eyebrow">Technical SEO · Schema · AEO</span>
+    <h1 class="title-font metal post-title">Schema Markup for Small Businesses: Which Structured Data Should You Add?</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="2026-12-09">9 December 2026</time> · 2 min read</p>
+  </div>
+  </section>
+  <section class="slide body-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
+
+  <div class="grid">
+    <article class="content">
+      <p class="summary"><strong>Short answer:</strong> Most small business websites should add, in JSON-LD format: Organization or LocalBusiness on the homepage (name, logo, address, phone, opening hours, social profiles), WebSite, BreadcrumbList on inner pages, Service or Product on offer pages, Person for founders or authors, Article or BlogPosting on blog posts, and FAQPage where a page has a real FAQ. Structured data helps Google and AI tools understand exactly who you are and what you offer, and some types unlock rich results.</p>
+      <h2>What is schema markup?</h2>
+<p>Schema markup (structured data) is code that describes the facts on a page in a format machines read without guessing, using the shared vocabulary at schema.org. Google recommends the JSON-LD format: a script block in the page that does not change what visitors see.</p>
+
+<h2>Why does it matter for SEO and AEO?</h2>
+<ul>
+<li><strong>Clarity:</strong> it states plainly that this is a business, this is its address, these are its services and this person wrote this article.</li>
+<li><strong>Rich results:</strong> some types can show extra information in Google, such as breadcrumbs, product details or business info.</li>
+<li><strong>AI understanding:</strong> AI systems that read your page get clean facts that match your visible content.</li>
+</ul>
+
+<h2>Which schema types should a small business add?</h2>
+<ol>
+<li><strong>Organization or LocalBusiness</strong> (homepage): name, logo, URL, address, phone, opening hours, area served and <code>sameAs</code> links to your social profiles. Use a specific subtype if one fits, such as TravelAgency, Restaurant or Dentist.</li>
+<li><strong>WebSite</strong> (homepage): your site name, so Google shows it correctly.</li>
+<li><strong>BreadcrumbList</strong> (inner pages): the page's position in your site.</li>
+<li><strong>Service or Product</strong> (offer pages): what you sell, who provides it and where.</li>
+<li><strong>Person</strong> (about or author pages): for founders, freelancers and authors, with job title and profiles.</li>
+<li><strong>Article or BlogPosting</strong> (blog): headline, author, dates and image.</li>
+<li><strong>FAQPage</strong> (pages with a visible FAQ): question and answer pairs.</li>
+</ol>
+
+<h2>Example: LocalBusiness JSON-LD</h2>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Example Tours",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "telephone": "+92-300-0000000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Islamabad",
+    "addressCountry": "PK"
+  },
+  "sameAs": ["https://www.facebook.com/example"]
+}
+&lt;/script&gt;</code></pre>
+
+<h2>Is FAQ schema still worth adding?</h2>
+<p>Since 2023 Google shows FAQ rich results mainly for well-known government and health sites, so most businesses will not get the expandable FAQ in search results. The markup is still valid and still describes your questions and answers clearly to search engines and AI tools, so it is worth adding where the page has a genuine, visible FAQ.</p>
+
+<h2>Rules to follow</h2>
+<ul>
+<li>Mark up only what is visible on the page. Hidden or false information can lead to a manual action.</li>
+<li>Use one consistent <code>@id</code> for your business or person across pages, so all pages point to the same entity.</li>
+<li>Keep it updated when your address, phone or services change.</li>
+</ul>
+
+<h2>How to test schema markup</h2>
+<ul>
+<li>Google's Rich Results Test: checks eligibility for Google rich results.</li>
+<li>Schema Markup Validator (validator.schema.org): checks general schema.org validity.</li>
+<li>Search Console enhancements reports: show errors across your whole site after Google crawls it.</li>
+</ul>
+<p>This site uses Person, WebSite, ProfilePage, Service, CreativeWork, BlogPosting, FAQPage and BreadcrumbList, all linked to one Person ID.</p>
+      <h2>FAQ</h2>
+      <details class="faq" open><summary><h3>What is the best format for schema markup?</h3></summary><p>JSON-LD. Google recommends it, and it keeps the structured data separate from the visible HTML.</p></details><details class="faq"><summary><h3>Does schema markup improve rankings?</h3></summary><p>Not directly. It helps search engines understand your content and can enable rich results, which can improve how your listing looks and how often it is clicked.</p></details><details class="faq"><summary><h3>Can I add schema to WordPress?</h3></summary><p>Yes. SEO plugins add basic schema, and you can add custom JSON-LD for types they do not cover.</p></details><details class="faq"><summary><h3>How many schema types can one page have?</h3></summary><p>Several. A page can include, for example, Service, FAQPage and BreadcrumbList together, ideally linked with @id references.</p></details><details class="faq"><summary><h3>Can you add schema markup to my site?</h3></summary><p>Yes. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.</p></details>
+      <p>Need help with this? See my <a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a> service, or <a href="/#contact">get in touch</a>.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>About the author</h2>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Email me</a>
+      </div>
+      <div class="box">
+        <h2>Related service</h2>
+        <p><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></p>
+      </div>
+      <div class="box">
+        <h2>More articles</h2>
+        <ul class="links"><li><a href="/blog/what-is-aeo-answer-engine-optimization/">What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?</a></li><li><a href="/blog/what-is-llms-txt/">What Is llms.txt, and Does Your Website Need One?</a></li><li><a href="/blog/wordpress-vs-custom-website-tour-operators/">WordPress vs a Custom Website for Tour Operators: Which Is Better?</a></li></ul>
+      </div>
+    </aside>
+  </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div>
+      <h2>Shams Ullah Baig</h2>
+      <p>Full-Stack Developer &amp; AI Engineer in Islamabad, Pakistan. Available for remote, freelance and full-time work.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+<li><a href="/hire-full-stack-developer/">Full-Stack Web Development</a></li><li><a href="/web-developer-islamabad/">Web Developer in Islamabad &amp; Rawalpindi</a></li><li><a href="/hire-react-nextjs-developer/">React, Next.js &amp; Node.js Development</a></li><li><a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a></li><li><a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a></li><li><a href="/tourism-website-development/">Tourism Websites &amp; AI Agents for Tour Operators</a></li><li><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></li>
+        <li><a href="/about/">About Shams Ullah Baig</a></li>
+        <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Projects</h2>
+      <ul><li><a href="/projects/exploria-pakistan-tour-operator-website/">Exploria</a></li><li><a href="/projects/agentra-ai-agents/">Agentra</a></li><li><a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a></li><li><a href="/projects/promis-product-management-system/">PROMIS</a></li><li><a href="/projects/ims-ai-enterprise-platform/">IMS</a></li><li><a href="/projects/uxl-pos-point-of-sale/">UXL POS</a></li><li><a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a></li><li><a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></li></ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:shamsullahbaig999@gmail.com">shamsullahbaig999@gmail.com</a></li>
+        <li><a href="https://wa.me/923179292371" target="_blank" rel="noopener">WhatsApp +92 317 929 2371</a></li>
+        <li><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/shamsullah01" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/Shamsullah999" target="_blank" rel="noopener">X (Twitter)</a></li>
+        <li><a href="https://www.instagram.com/shams_ullah01/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</p>
+</footer>
+<script src="/assets/mail.js?v=1" defer></script>
+<!--/email_off-->
+</body>
+</html>
