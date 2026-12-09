@@ -59,7 +59,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
 - [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
-- [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store
+- [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store (via uExel Foundation)
 - [Ismaili Books](https://ismailibooks.org/): free multilingual digital library of 314 books in 9 languages, with right-to-left scripts, search and Q&A
 - [Exploria.pk](https://www.exploria.pk/): Pakistan tour operator website moved from WordPress to custom Next.js (about 100 tours, treks and group departures), with AI agents being added for traveller enquiries
 - [Elham Asia](https://www.elhamasia.com/): website for a licensed Islamabad tour operator offering K2 Base Camp treks and expeditions
@@ -532,13 +532,13 @@ A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your website
 ## Project: LevelUpSkills.io
 Case study: https://shamsullahbaig.valour.ai/projects/levelupskills-ai-learning-platform/
 Live site: https://levelupskills.io/
-Type: AI-powered learning platform with Android & iOS apps · Client: LevelUpSkills.io · Role: Developer: web platform and Android & iOS apps · Industry: Education / EdTech
+Type: AI-powered learning platform with Android & iOS apps · Client: LevelUpSkills.io (via uExel Foundation) · Role: Developer: web platform and Android & iOS apps · Industry: Education / EdTech
 Tech: React, Android app, iOS app, AI personalization, REST APIs, LMS
 
 An AI-powered learning platform that maps learners' skills to real industry roles using SFIA, the global framework for IT skills, with skill tracks, roadmaps and bootcamps, an LMS for training institutes, and apps for Android and iOS.
 
 LevelUpSkills.io prepares learners for real jobs. It is built on SFIA (Skills Framework for the Information Age), so a learner's skills are assessed, placed at a level and matched to industry roles, and the platform suggests AI-personalized learning paths, skill tracks, roadmaps, bootcamps and sponsored courses.
-For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform and launched its Android and iOS apps.
+For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform as part of the uExel Foundation team and launched its Android and iOS apps.
 
 What he built:
 - Work on the React web platform at levelupskills.io

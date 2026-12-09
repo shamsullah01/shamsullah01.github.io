@@ -41,13 +41,13 @@ PROJECTS = [
         "title": "LevelUpSkills.io: AI Learning Platform + Mobile Apps | Case Study",
         "desc": "Case study: LevelUpSkills.io, an AI-powered, SFIA-aligned skills platform and LMS for training institutes, with Android and iOS apps live in the stores.",
         "lead": "An AI-powered learning platform that maps learners' skills to real industry roles using SFIA, the global framework for IT skills, with skill tracks, roadmaps and bootcamps, an LMS for training institutes, and apps for Android and iOS.",
-        "client": "LevelUpSkills.io",
+        "client": "LevelUpSkills.io (via uExel Foundation)",
         "role": "Developer: web platform and Android & iOS apps",
         "industry": "Education / EdTech",
         "stack": ["React", "Android app", "iOS app", "AI personalization", "REST APIs", "LMS"],
         "overview": [
             "LevelUpSkills.io prepares learners for real jobs. It is built on SFIA (Skills Framework for the Information Age), so a learner's skills are assessed, placed at a level and matched to industry roles, and the platform suggests AI-personalized learning paths, skill tracks, roadmaps, bootcamps and sponsored courses.",
-            "For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform and launched its Android and iOS apps.",
+            "For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform as part of the uExel Foundation team and launched its Android and iOS apps.",
         ],
         "built": [
             "Work on the React web platform at levelupskills.io",
