@@ -30,7 +30,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - Android and iOS mobile apps, with the back end and web platform behind them, published to Google Play and the App Store
 - Tourism websites for tour operators: moving from WordPress to fast custom Next.js sites, trip catalogues, group departures, and AI travel agents that answer travellers 24/7
 - Full-stack web applications: database design, REST APIs, authentication, admin dashboards, responsive React front ends
-- SaaS and multi-tenant platforms, including point-of-sale and inventory systems
+- Custom web applications and SaaS development: multi-tenant platforms, portals, dashboards and business software, including point-of-sale and inventory systems
 - Payment-gateway and third-party API integration
 - Cloud deployment and hosting on AWS (EC2, S3)
 - Performance and security optimization of existing web apps
@@ -75,7 +75,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [About Shams Ullah Baig](https://shamsullahbaig.valour.ai/about/): who he is, experience, skills, education and FAQ
 - [Hire a Full-Stack Developer in Pakistan](https://shamsullahbaig.valour.ai/hire-full-stack-developer/): full-stack web development service
 - [AI Agents & Chatbots](https://shamsullahbaig.valour.ai/ai-agent-development/): AI engineering service
-- [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
+- [AI Chatbot Development Services & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
+- [Custom Web Application & SaaS Development](https://shamsullahbaig.valour.ai/custom-web-application-development/): custom web apps, SaaS products, portals, dashboards and APIs
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
@@ -113,6 +114,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [What Is an SEO Audit? A Free 25-Point Checklist](https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/): What an SEO audit is, what it checks, how long it takes and what it costs, plus a free 25-point checklist you can run on your site with free tools.
 - [Google Search Console vs Google Analytics: What Is the Difference?](https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/): Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.
 - [Types of AI Agents, Explained with Business Examples](https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/): The 5 classic types of AI agents, how modern LLM agents work, agentic AI vs AI agents, and which agents businesses actually use, with examples.
+- [How to Structure a Website for AEO: H1, FAQ and Page Strategy](https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/): How to structure a website for AEO: one-H1 rules, question H2s, answer-first paragraphs, FAQ blocks, schema and the page types AI assistants quote.
+- [Should a SaaS Startup Hire, Outsource or Build with AI?](https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/): Should a SaaS startup hire developers, outsource to a freelancer or agency, or build with AI coding tools? Costs, risks and the setup that works best.
 
 ## Optional
 

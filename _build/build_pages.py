@@ -443,6 +443,7 @@ SERVICES = [
             ("How much experience do you have as a full-stack developer?", "Over 3 years of professional full-stack work: at uExel Foundation (DTS, PROMIS, IMS and UXL POS), at ValourAI for an international client, and at Execudea. I hold a B.S. in Computer Science from SZABIST University, Islamabad."),
             ("Which stack do you use?", "Mainly React and TypeScript on the front end, Node.js with NestJS or Express on the back end, MongoDB or MySQL for data, and AWS for hosting. I pick what fits the project rather than forcing one stack."),
             ("Do you work remotely with clients outside Pakistan?", "Yes. I have worked remotely with an international client across time zones, using code reviews, async standups and agile sprints. I'm available for remote, freelance and full-time roles."),
+            ("Can I hire you as a dedicated developer?", "Yes. I work as a dedicated remote developer on a monthly basis, joining your sprints, code reviews and standups, or on a fixed-scope project. See <a href=\"/custom-web-application-development/\">custom web application and SaaS development</a>."),
             ("Can you take over or improve an existing app?", "Yes. I regularly debug, refactor and speed up existing React and Node.js codebases, fix cross-browser issues and harden security."),
             ("Can you also add AI features?", f"Yes. I'm also an AI engineer and can add AI agents, chatbots or AI data processing to the same product. See <a href=\"/ai-agent-development/\">AI agent development</a>."),
             ("How much does it cost to hire a full-stack developer?", "It depends on the size of the project. After a short free call I give you a fixed quote for a defined scope, or a monthly or hourly rate for ongoing work, so you know the cost before any code is written."),
@@ -489,6 +490,46 @@ SERVICES = [
         "service_type": "Website and web application development",
     },
     {
+        "slug": "custom-web-application-development",
+        "nav": "Web Apps",
+        "name": "Custom Web Application & SaaS Development",
+        "title": "Custom Web Application & SaaS Development | Shams Ullah Baig",
+        "desc": "Custom web application and SaaS development services: dashboards, portals, multi-tenant SaaS and APIs in React, Next.js, Node.js and NestJS.",
+        "eyebrow": "Service · Web Apps & SaaS",
+        "h1": "Custom Web Application & SaaS Development Services",
+        "lead": "I design and build custom web applications and SaaS products end to end: the database, the Node.js or NestJS API, the React or Next.js front end and the cloud deployment. I have shipped a multi-tenant POS SaaS, an AI-integrated enterprise platform, a product management system for a diagnostics company and a government licensing portal.",
+        "offer_title": "What I build",
+        "offer": [
+            ("SaaS products", "Multi-tenant platforms with sign-up, subscriptions, roles and separate data per customer, like UXL POS."),
+            ("Custom business software", "Internal systems built around how your team works: orders, inventory, approvals and reporting, like PROMIS and IMS."),
+            ("Customer & partner portals", "Secure portals where customers apply, pay, upload documents and track status, like the DTS Gilgit-Baltistan portal."),
+            ("Dashboards & admin panels", "Real-time dashboards, data tables, exports and role-based admin tools."),
+            ("APIs & integrations", "Node.js and NestJS REST APIs, payment gateways, third-party APIs and webhooks."),
+            ("AI inside your app", "AI data processing, search, summaries and agents added to the same product. See AI agent development."),
+            ("Rescue & modernize", "Taking over, fixing and speeding up an existing web app, or moving it off an old stack."),
+        ],
+        "stack": ["React", "Next.js", "TypeScript", "Node.js", "NestJS", "Express", "PostgreSQL", "MySQL", "MongoDB", "REST APIs", "JWT", "Stripe & payment gateways", "AWS", "Azure", "Docker", "Git & CI/CD"],
+        "process": [
+            ("Scope", "A short call, then a written scope: users, core features, data and integrations, with a fixed quote."),
+            ("Design the system", "Data model, API plan and key screens agreed before code, so the product can grow without a rewrite."),
+            ("Build in sprints", "Working software every week or two that you can log into and test, with code in your own GitHub."),
+            ("Launch & grow", "Deployment on AWS or your cloud, monitoring, handover docs and ongoing features after launch."),
+        ],
+        "projects": ["uxl-pos-point-of-sale", "ims-ai-enterprise-platform", "promis-product-management-system", "dts-gilgit-baltistan-tourism-portal"],
+        "faq": [
+            ("What is custom web application development?", "Building web software designed around your business, such as a portal, dashboard, booking system or SaaS product, instead of adapting an off-the-shelf tool. You own the code and it does exactly what your workflow needs."),
+            ("Do you offer SaaS development services?", "Yes. I build SaaS products end to end, including multi-tenant data, sign-up and roles, subscriptions and payments, admin dashboards and cloud deployment. UXL POS is a multi-tenant SaaS I built with React and NestJS."),
+            ("Custom software or an off-the-shelf tool: which should I choose?", "Use an off-the-shelf tool when it fits your process with small changes. Build custom software when your process is your advantage, when you are paying for many tools that do not talk to each other, or when you are building a product to sell."),
+            ("Which industries have you built web apps for?", "Diagnostics and healthcare (PROMIS for Precipio Diagnostics), enterprise operations (IMS for USS Group), retail (UXL POS), government (the DTS tourism licensing portal), tourism, education and AI products."),
+            ("How much does a custom web application cost?", "It depends on the number of user types, features and integrations. After a short free call I give a fixed quote for a defined first version, so you know the cost before any code is written."),
+            ("How long does it take to build a web app or SaaS MVP?", "A focused first version (MVP) usually takes six to twelve weeks. It is delivered in working pieces every week or two, so you can show it to users early."),
+            ("Who owns the code?", "You do. The code lives in your GitHub, and the hosting, domain and third-party accounts are in your name."),
+            ("Can I hire you as a dedicated developer for my product?", "Yes. Besides fixed-scope projects, I work as a dedicated remote developer on a monthly basis, joining your sprints, code reviews and standups."),
+            ("How do I start?", f"Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> or message me on <a href=\"{WHATSAPP}\">WhatsApp</a> with what your app should do, and I'll reply with next steps."),
+        ],
+        "service_type": "Custom web application and SaaS development",
+    },
+    {
         "slug": "hire-react-nextjs-developer",
         "nav": "React",
         "name": "React, Next.js & Node.js Development",
@@ -517,6 +558,7 @@ SERVICES = [
         "faq": [
             ("How many years of React experience do you have?", "I have used React professionally for over 3 years, at Execudea, at ValourAI with an international client, and at uExel Foundation on the DTS, PROMIS, IMS and UXL POS platforms."),
             ("Are you a MERN stack developer?", "Yes. I work across the MERN stack (MongoDB, Express, React, Node.js), and I also use NestJS, Next.js, TypeScript, MySQL and PostgreSQL."),
+            ("Do you offer Node.js development services?", "Yes. I build Node.js back ends with NestJS or Express: REST APIs, authentication, payments, real-time features and integrations, deployed on AWS or Azure."),
             ("Can you join our team remotely?", "Yes. I have worked in a remote team across time zones, using code reviews, async standups and agile sprints. I'm open to freelance, contract and full-time remote roles."),
             ("Do you write TypeScript?", "Yes. My recent React and NestJS work is written in TypeScript."),
             ("How do I hire you?", f"Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> or message me on <a href=\"{WHATSAPP}\">WhatsApp</a>. You can also <a href=\"/assets/Shams_Ullah_Baig_CV.pdf\">download my CV</a>."),
@@ -569,10 +611,10 @@ SERVICES = [
         "slug": "ai-chatbot-development",
         "nav": "Chatbots",
         "name": "AI Chatbot Development & ChatGPT Integration",
-        "title": "AI Chatbot Development & ChatGPT Integration | Shams Ullah Baig",
-        "desc": "AI chatbots trained on your own documents, plus ChatGPT, OpenAI and Claude integration for your existing software. By AI engineer Shams Ullah Baig.",
+        "title": "AI Chatbot Development Services | Shams Ullah Baig",
+        "desc": "AI chatbot development services: chatbots trained on your own documents, plus ChatGPT, OpenAI and Claude integration for your website or app.",
         "eyebrow": "Service · AI Chatbots",
-        "h1": "AI Chatbots & ChatGPT Integration",
+        "h1": "AI Chatbot Development Services & ChatGPT Integration",
         "lead": "I build AI chatbots that answer your customers from your own documents, and I add ChatGPT-style features (OpenAI or Claude) to websites and apps you already have.",
         "offer_title": "What I build",
         "offer": [
@@ -644,7 +686,7 @@ SERVICES = [
         "nav": "Mobile Apps",
         "name": "Android & iOS App Development",
         "title": "Custom Android & iOS App Development | Shams Ullah Baig",
-        "desc": "Custom iOS and Android app development services: cross-platform mobile apps with their back end, APIs and AI features, published to both app stores.",
+        "desc": "iOS and Android app development services: custom cross-platform mobile apps with their back end, APIs and AI features, published to both app stores.",
         "eyebrow": "Service · Mobile Apps",
         "h1": "Android & iOS App Development",
         "lead": "I build mobile apps for Android and iOS together with the back end, APIs and web platform behind them, and take them all the way to Google Play and the App Store. I launched the LevelUp Android and iOS apps for LevelUpSkills.io, an AI-powered learning platform.",
@@ -669,6 +711,7 @@ SERVICES = [
             ("Do you build apps for both Android and iOS?", "Yes. I build apps for both platforms and publish them to Google Play and the App Store, as I did for LevelUpSkills.io."),
             ("Do you offer custom iOS app development services?", "Yes. I build custom iOS apps together with the Android version, the back end and the App Store listing, from first version to updates after launch."),
             ("Are you a mobile app development company?", "I'm an independent full-stack developer, so you work directly with the person building your app, its back end and its web platform, without agency layers. For larger projects I can bring in designers and testers."),
+            ("Do you offer cross-platform app development services?", "Yes. I build cross-platform apps that share one codebase across Android and iOS, together with the APIs and web platform behind them."),
             ("Do I need separate Android and iOS apps?", "Usually not. A cross-platform app shares most of its code between Android and iOS, which saves time and cost and keeps both versions in step."),
             ("Can you build the back end and website too?", "Yes. As a full-stack developer I build the APIs, database, admin panel and web platform the app connects to, so one developer handles the whole product."),
             ("Can you add AI to a mobile app?", 'Yes: AI chat, recommendations, search and personalized learning or content. See <a href="/ai-agent-development/">AI agent development</a>.'),
@@ -947,6 +990,8 @@ def project_service(p):
         return "mobile-app-development", "Android and iOS app development"
     if p["tag"] in ("AI", "AI + ERP"):
         return "ai-agent-development", "AI agent development"
+    if p["tag"] in ("SaaS", "HealthTech"):
+        return "custom-web-application-development", "custom web application and SaaS development"
     return "hire-full-stack-developer", "full-stack development"
 
 

@@ -1213,4 +1213,145 @@ POSTS = [
             ("Can you build an AI agent for my business?", 'Yes. See my <a href="/ai-agent-development/">AI agent development services</a>.'),
         ],
     },
+    {
+        "slug": "website-structure-for-aeo",
+        "title": "How to Structure a Website for AEO: H1, FAQ and Page Strategy",
+        "desc": "How to structure a website for AEO: one-H1 rules, question H2s, answer-first paragraphs, FAQ blocks, schema and the page types AI assistants quote.",
+        "h1": "How to Structure a Website for AEO: H1, FAQ and Page Strategy",
+        "date": "2026-12-09",
+        "tags": ["AEO", "Website structure", "SEO"],
+        "service": "seo-aeo-services",
+        "answer": (
+            "Structure a website for AEO by giving every page one clear H1 that names its topic, using real customer "
+            "questions as H2s, answering each question in the first one or two sentences below it, ending key pages with "
+            "an FAQ, marking the page up with matching schema, and organizing the site into clear page types: home, about, "
+            "one page per service, case studies and answer-focused articles, all linked to each other."
+        ),
+        "body": """
+<h2>Why does structure matter for AEO?</h2>
+<p>AI assistants and Google's AI Overviews do not quote whole pages. They lift a passage that answers the question. A page where each heading is a question and the answer sits right under it gives them clean, quotable passages. A page where the answer is buried in the fourth paragraph of a story usually loses to one that gets to the point.</p>
+
+<h2>H1 rules</h2>
+<ul>
+<li>Exactly one H1 per page.</li>
+<li>It names the page's main topic in the words people search: "Custom Web Application Development Services", not "Welcome".</li>
+<li>Logos, taglines and decorative big text are not H1s. Use styled paragraphs for those.</li>
+<li>On the homepage, the H1 should say who you are and what you do, for example your name and role.</li>
+</ul>
+
+<h2>H2 and H3: questions as headings</h2>
+<p>Use the questions customers really ask as H2s: "How much does a tour operator website cost?", "What is the difference between AEO and SEO?". Use H3s for steps or sub-points under them. Keep the outline logical so it reads like a table of contents.</p>
+
+<h2>Answer-first paragraphs</h2>
+<ul>
+<li>Answer the heading's question in the first one or two sentences, in about 40 to 60 words.</li>
+<li>Make that passage stand alone: name the subject instead of writing "it" or "this".</li>
+<li>Then add detail, examples, numbers and caveats.</li>
+<li>Use numbered lists for steps and bullet lists for options and comparisons.</li>
+</ul>
+
+<h2>FAQ blocks</h2>
+<p>End important pages with four to eight FAQs that cover the follow-up questions: cost, time, how it works, who it is for, how to start. Mark them up with FAQPage schema that matches the visible text exactly. Google now shows FAQ rich results only for a narrow set of sites, but the structured questions and answers still help search engines and AI tools understand the page.</p>
+
+<h2>Schema that matches the structure</h2>
+<ul>
+<li>Organization or Person on the homepage and about page, with official profile links.</li>
+<li>Service on each service page, CreativeWork or Article on case studies, BlogPosting on articles.</li>
+<li>FAQPage for FAQ blocks and BreadcrumbList on every inner page.</li>
+</ul>
+<p>See <a href="/blog/schema-markup-for-small-businesses/">schema markup for small businesses</a> for examples.</p>
+
+<h2>Which pages should an AEO-ready site have?</h2>
+<ol>
+<li><strong>Homepage:</strong> who you are, what you do, where, and proof, in plain text.</li>
+<li><strong>About page:</strong> the facts AI tools need to identify you: name variants, location, experience, credentials and profiles.</li>
+<li><strong>One page per service:</strong> each with a direct answer, process, pricing approach and FAQ. Do not cram every service onto one page.</li>
+<li><strong>Case studies:</strong> specific projects with client, problem, what was built and results. Original facts are what AI cannot find elsewhere.</li>
+<li><strong>Articles:</strong> each answering one real question completely, linking to the matching service page.</li>
+<li><strong>llms.txt:</strong> a plain summary of all of the above. See <a href="/blog/what-is-llms-txt/">what llms.txt is</a>.</li>
+</ol>
+
+<h2>How should B2B SaaS sites structure content for AEO?</h2>
+<p>SaaS buyers ask assistants comparison and fit questions. Give them pages to quote: a clear "what it is and who it is for" product page, one page per use case and industry, honest comparison pages against alternatives, a pricing page in plain HTML rather than only images or calculators, and public documentation. Each should open with a direct answer.</p>
+
+<h2>Internal links</h2>
+<p>Link articles to the service they relate to, services to their case studies, and case studies back to the service. Link the newest articles from the homepage. This tells crawlers which pages matter and how topics connect.</p>
+
+<h2>Example</h2>
+<p>This site follows the structure: one H1 per page, answer-first service pages with FAQs and Service and FAQPage schema, case studies with "at a glance" summaries, and articles like this one linked from the homepage. To plan the content that fills the structure, see the <a href="/blog/aeo-strategy-step-by-step/">AEO strategy guide</a>.</p>
+""",
+        "faq": [
+            ("How many H1 tags should a page have for AEO?", "One. It should name the page's main topic in the words people search."),
+            ("Should headings be written as questions for AEO?", "For pages that answer customer questions, yes. A question heading with the answer directly beneath it is the easiest passage for AI tools and Google to quote."),
+            ("How long should an answer paragraph be?", "About 40 to 60 words for the direct answer, followed by as much detail as the topic needs."),
+            ("Do FAQ sections still help if Google rarely shows FAQ rich results?", "Yes. FAQs capture follow-up questions in a clear question-and-answer format that search engines and AI assistants can read and quote, even without the rich result."),
+            ("Can you restructure my website for AEO?", 'Yes. See my <a href="/seo-aeo-services/">SEO and AEO services</a>.'),
+        ],
+    },
+    {
+        "slug": "saas-startup-hire-outsource-or-ai",
+        "title": "SaaS Startup: Hire, Outsource or Build with AI?",
+        "desc": "Should a SaaS startup hire developers, outsource to a freelancer or agency, or build with AI coding tools? Costs, risks and the setup that works best.",
+        "h1": "Should a SaaS Startup Hire, Outsource or Build with AI?",
+        "date": "2026-12-09",
+        "tags": ["SaaS", "Hiring", "AI coding"],
+        "service": "custom-web-application-development",
+        "answer": (
+            "Most early SaaS startups do best with a hybrid: one experienced full-stack developer, freelance or "
+            "dedicated, who uses AI coding tools to move fast and owns the architecture, rather than a full in-house team "
+            "too early or a no-code or AI-only build. Hire in-house once the product has paying customers and a steady "
+            "roadmap; outsource larger fixed scopes; use AI to speed up developers, not to replace them."
+        ),
+        "body": """
+<h2>Option 1: Hire in-house developers</h2>
+<ul>
+<li><strong>Best for:</strong> funded startups with product-market fit and a long roadmap.</li>
+<li><strong>Pros:</strong> full-time focus, deep product knowledge, long-term ownership.</li>
+<li><strong>Cons:</strong> slow and expensive to hire, salaries and benefits continue even when work is uneven, and one wrong early hire is costly.</li>
+</ul>
+
+<h2>Option 2: Outsource to a freelancer or agency</h2>
+<ul>
+<li><strong>Best for:</strong> building an MVP or a defined feature set quickly.</li>
+<li><strong>Pros:</strong> start in days, pay for a defined scope, access experience you do not have yet.</li>
+<li><strong>Cons:</strong> quality varies widely, knowledge can leave with the vendor, and communication across time zones needs discipline.</li>
+<li><strong>Protect yourself:</strong> keep code in your own GitHub, accounts in your name, written scope and weekly demos. See the <a href="/blog/hire-full-stack-developer-pakistan-checklist/">checklist for hiring a full-stack developer</a>.</li>
+</ul>
+
+<h2>Option 3: Build with AI coding tools or no-code</h2>
+<ul>
+<li><strong>Best for:</strong> prototypes, demos and validating an idea before spending on development.</li>
+<li><strong>Pros:</strong> very fast and cheap for a first clickable version.</li>
+<li><strong>Cons:</strong> AI-generated code without an experienced engineer often has security gaps, weak data models and no tests. Multi-tenant data, payments and permissions are exactly where SaaS products cannot afford mistakes.</li>
+</ul>
+
+<h2>Option 4: The hybrid that works</h2>
+<p>An experienced full-stack developer who uses AI coding assistants daily gets much of AI's speed while keeping the architecture, security and code quality under control. They decide the data model and tenant isolation, review every AI suggestion, write tests, and keep the code in a state a future team can take over.</p>
+
+<h2>How to decide</h2>
+<ol>
+<li><strong>Idea stage:</strong> AI or no-code prototype to test demand.</li>
+<li><strong>MVP:</strong> one senior freelance or dedicated full-stack developer, with AI tools, for a fixed first version.</li>
+<li><strong>Early revenue:</strong> keep that developer and add one or two more, dedicated or in-house.</li>
+<li><strong>Scaling:</strong> build the in-house team, with the first developer handing over a clean codebase.</li>
+</ol>
+
+<h2>What should a SaaS MVP include?</h2>
+<ul>
+<li>Sign-up, login and roles.</li>
+<li>Tenant isolation, so each customer sees only their data.</li>
+<li>The one core workflow customers pay for, done well.</li>
+<li>Billing or at least a payment path.</li>
+<li>An admin view, basic analytics and error monitoring.</li>
+</ul>
+<p>Everything else can wait for customer feedback. When I built <a href="/projects/uxl-pos-point-of-sale/">UXL POS</a>, a multi-tenant point-of-sale SaaS, multi-tenancy, real-time sales and payments came first.</p>
+""",
+        "faq": [
+            ("Should a startup outsource SaaS development?", "Outsourcing the MVP to an experienced developer is often the fastest and cheapest path, provided you keep code and accounts in your name and get weekly working demos."),
+            ("Can AI build my SaaS product?", "AI coding tools can build prototypes quickly, but a production SaaS needs an engineer to design the data model, tenant isolation, security, payments and tests, and to review what the AI writes."),
+            ("When should a SaaS startup hire in-house developers?", "Usually after the product has paying customers and a steady roadmap, so there is consistent work and the cost of a full-time team is justified."),
+            ("What is a dedicated developer?", "A developer who works only on your product for an agreed period, usually monthly, joining your sprints and tools like a team member without a permanent hire."),
+            ("Can you build my SaaS MVP?", 'Yes. See <a href="/custom-web-application-development/">custom web application and SaaS development</a>.'),
+        ],
+    },
 ]
