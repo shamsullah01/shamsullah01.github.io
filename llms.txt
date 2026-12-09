@@ -86,6 +86,15 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Elham Asia case study](https://shamsullahbaig.valour.ai/projects/elham-asia-tour-operator-website/)
 - [EVRAAH case study](https://shamsullahbaig.valour.ai/projects/evraah-ev-charger-locator/)
 
+## Blog (answers by Shams Ullah Baig)
+
+- [What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?](https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/): AEO (answer engine optimization) explained: how ChatGPT, Perplexity and Google AI Overviews pick sources, and 8 steps to get your business cited.
+- [What Is llms.txt, and Does Your Website Need One?](https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/): llms.txt is a Markdown file that summarizes your site for AI assistants. What it is, what it is not, an example, and whether it is worth adding.
+- [WordPress vs a Custom Website for Tour Operators: Which Is Better?](https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/): Should a tour company stay on WordPress or move to a custom-coded website? Speed, cost, SEO, bookings and AI compared, from the Exploria.pk rebuild.
+- [How to Add an AI Chatbot Trained on Your Own Documents](https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/): How a business chatbot trained on your own PDFs, FAQs and price lists works (RAG), what it costs to run, how to stop wrong answers, and how to launch one.
+- [How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist](https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/): A practical checklist for hiring a full-stack developer in Pakistan: what to check, questions to ask, red flags, ownership of code, and remote work tips.
+- [How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console](https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/): How to fix Search Console's 'Duplicate, Google chose different canonical than user' and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.
+
 ## Optional
 
 - [Full site content for LLMs](https://shamsullahbaig.valour.ai/llms-full.txt)

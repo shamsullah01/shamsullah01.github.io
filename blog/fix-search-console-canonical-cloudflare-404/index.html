@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix “Google Chose Different Canonical” &amp; Cloudflare 404s</title>
+<meta name="description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
+<meta name="author" content="Shams Ullah Baig">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#03070d">
+<link rel="canonical" href="https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/">
+<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="https://shamsullahbaig.valour.ai/llms.txt">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Shams Ullah Baig">
+<meta property="og:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
+<meta property="og:description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
+<meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
+<meta property="og:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
+<meta name="twitter:description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
+<meta name="twitter:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:site" content="@Shamsullah999">
+<meta name="twitter:creator" content="@Shamsullah999">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/#post",
+      "headline": "How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console",
+      "name": "Fix “Google Chose Different Canonical” & Cloudflare 404s",
+      "description": "How to fix Search Console's 'Duplicate, Google chose different canonical than user' and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.",
+      "abstract": "“Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare's Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in \u003c!--email_off--> comments.",
+      "url": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
+      "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
+      "image": "https://shamsullahbaig.valour.ai/assets/og.jpg",
+      "datePublished": "2026-12-09T09:00:00+05:00",
+      "dateModified": "2026-12-09T12:22:58+05:00",
+      "inLanguage": "en",
+      "keywords": "Technical SEO, Search Console, Cloudflare",
+      "wordCount": 520,
+      "author": {
+        "@id": "https://shamsullahbaig.valour.ai/#person",
+        "@type": "Person",
+        "name": "Shams Ullah Baig",
+        "url": "https://shamsullahbaig.valour.ai/about/"
+      },
+      "publisher": {
+        "@id": "https://shamsullahbaig.valour.ai/#person"
+      },
+      "isPartOf": {
+        "@id": "https://shamsullahbaig.valour.ai/blog/#blog"
+      },
+      "about": {
+        "@id": "https://shamsullahbaig.valour.ai/seo-aeo-services/#service"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is 'Google chose different canonical' an error?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a status rather than an error, but it means the page you want indexed is not the one Google shows. It is worth fixing for important pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take Google to accept my canonical?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After fixing redirects and signals, it usually takes from a few days to a few weeks, depending on how often Google crawls your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cloudflare email obfuscation hurt SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It creates 404 URLs that Search Console reports and hides your email from crawlers that do not run JavaScript. Most sites are better off turning it off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \u003c!--email_off--> do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It tells Cloudflare not to obfuscate email addresses in the HTML between \u003c!--email_off--> and \u003c!--/email_off-->."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you fix my Search Console errors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. See my SEO and AEO service."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shamsullahbaig.valour.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shamsullahbaig.valour.ai/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console",
+          "item": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta property="article:published_time" content="2026-12-09T09:00:00+05:00">
+<meta property="article:author" content="https://shamsullahbaig.valour.ai/about/">
+</head>
+<body>
+<!--email_off-->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/"><img src="/assets/logo.png?v=2" alt="Shams Ullah Baig" width="36" height="36"><span>Shams Ullah Baig</span></a>
+    <ul class="topnav">
+      <li><a href="/about/">About</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/hire-full-stack-developer/">Full-Stack</a></li>
+      <li><a href="/ai-agent-development/">AI Agents</a></li>
+      <li><a href="/blog/" class="active">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console</span></nav>
+  <section class="hero">
+    <span class="eyebrow">Technical SEO · Search Console · Cloudflare</span>
+    <h1 class="title-font metal post-title">How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="2026-12-09">9 December 2026</time> · 2 min read</p>
+  </section>
+
+  <div class="grid">
+    <article class="content">
+      <p class="summary"><strong>Short answer:</strong> “Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare&#x27;s Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in &lt;!--email_off--&gt; comments.</p>
+      <p>I hit both of these on this portfolio after moving it from <code>shamsullah01.github.io</code> to a custom domain behind Cloudflare. Here is what caused them and how I fixed them.</p>
+
+<h2>What does "Duplicate, Google chose different canonical than user" mean?</h2>
+<p>Your page says, through <code>&lt;link rel="canonical"&gt;</code>, "this URL is the original". Google looked at the signals (redirects, internal links, sitemaps, which version it saw first, content similarity) and decided another URL is the original instead. Google then indexes its choice and leaves yours out.</p>
+
+<h2>Common causes</h2>
+<ul>
+<li><strong>A recent domain or HTTPS move.</strong> Google still trusts the old URLs it has known for longer.</li>
+<li><strong>Both versions resolve.</strong> http and https, www and non-www, or the old domain still serving pages instead of redirecting.</li>
+<li><strong>Mixed signals.</strong> The sitemap, internal links or hreflang point to a different version than the canonical tag.</li>
+<li><strong>Near-duplicate content.</strong> Several pages built from the same template with only a few words changed.</li>
+</ul>
+
+<h2>How to fix it</h2>
+<ol>
+<li>Use URL Inspection on an affected page and read "Google-selected canonical". That tells you which URL Google prefers.</li>
+<li>Make every alternative version (old domain, http, www) 301-redirect to the exact canonical URL, including the trailing slash.</li>
+<li>Check that the canonical tag, sitemap, internal links, Open Graph URL and structured data all use the same URL.</li>
+<li>Make sure the pages are genuinely different, with unique titles, descriptions, headings and content.</li>
+<li>Request indexing for the affected pages, resubmit the sitemap, then click "Validate fix". After a domain move it can take a few weeks to settle.</li>
+</ol>
+
+<h2>Why does Search Console show 404s on /cdn-cgi/l/email-protection?</h2>
+<p>If your site runs through Cloudflare with Email Address Obfuscation turned on (under Scrape Shield), Cloudflare rewrites every email address and <code>mailto:</code> link in your HTML into a link like <code>/cdn-cgi/l/email-protection#…</code> and decodes it with JavaScript in the browser. Googlebot follows the rewritten link, gets a 404, and reports it. It also hides your email from AI tools that read your page without running JavaScript.</p>
+
+<h2>How to fix the Cloudflare email-protection 404</h2>
+<ul>
+<li><strong>Option 1:</strong> in the Cloudflare dashboard, go to Scrape Shield and turn off Email Address Obfuscation.</li>
+<li><strong>Option 2:</strong> wrap the HTML where emails appear (or the whole body) in <code>&lt;!--email_off--&gt;</code> and <code>&lt;!--/email_off--&gt;</code> comments. Cloudflare skips those areas.</li>
+</ul>
+<p>Then click "Validate fix" on the 404 report. The old URLs drop out as Google re-crawls.</p>
+
+<h2>Bonus: redirects going to http:// behind Cloudflare</h2>
+<p>If redirects on your site point to <code>http://</code> even though you use HTTPS, your Cloudflare SSL mode is probably "Flexible", so the origin (for example GitHub Pages) thinks the visitor is on http. Set SSL/TLS mode to "Full" and turn on "Always Use HTTPS".</p>
+      <h2>FAQ</h2>
+      <details class="faq" open><summary><h3>Is &#x27;Google chose different canonical&#x27; an error?</h3></summary><p>It is a status rather than an error, but it means the page you want indexed is not the one Google shows. It is worth fixing for important pages.</p></details><details class="faq"><summary><h3>How long does it take Google to accept my canonical?</h3></summary><p>After fixing redirects and signals, it usually takes from a few days to a few weeks, depending on how often Google crawls your site.</p></details><details class="faq"><summary><h3>Does Cloudflare email obfuscation hurt SEO?</h3></summary><p>It creates 404 URLs that Search Console reports and hides your email from crawlers that do not run JavaScript. Most sites are better off turning it off.</p></details><details class="faq"><summary><h3>What does &lt;!--email_off--&gt; do?</h3></summary><p>It tells Cloudflare not to obfuscate email addresses in the HTML between &lt;!--email_off--&gt; and &lt;!--/email_off--&gt;.</p></details><details class="faq"><summary><h3>Can you fix my Search Console errors?</h3></summary><p>Yes. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.</p></details>
+      <p>Need help with this? See my <a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a> service, or <a href="/#contact">get in touch</a>.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>About the author</h2>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Email me</a>
+      </div>
+      <div class="box">
+        <h2>Related service</h2>
+        <p><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></p>
+      </div>
+      <div class="box">
+        <h2>More articles</h2>
+        <ul class="links"><li><a href="/blog/what-is-aeo-answer-engine-optimization/">What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?</a></li><li><a href="/blog/what-is-llms-txt/">What Is llms.txt, and Does Your Website Need One?</a></li><li><a href="/blog/wordpress-vs-custom-website-tour-operators/">WordPress vs a Custom Website for Tour Operators: Which Is Better?</a></li></ul>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer>
+  <div class="foot">
+    <div>
+      <h2>Shams Ullah Baig</h2>
+      <p>Full-Stack Developer &amp; AI Engineer in Islamabad, Pakistan. Available for remote, freelance and full-time work.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+<li><a href="/hire-full-stack-developer/">Full-Stack Web Development</a></li><li><a href="/web-developer-islamabad/">Web Developer in Islamabad &amp; Rawalpindi</a></li><li><a href="/hire-react-nextjs-developer/">React, Next.js &amp; Node.js Development</a></li><li><a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a></li><li><a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a></li><li><a href="/tourism-website-development/">Tourism Websites &amp; AI Agents for Tour Operators</a></li><li><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></li>
+        <li><a href="/about/">About Shams Ullah Baig</a></li>
+        <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Projects</h2>
+      <ul><li><a href="/projects/exploria-pakistan-tour-operator-website/">Exploria</a></li><li><a href="/projects/agentra-ai-agents/">Agentra</a></li><li><a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a></li><li><a href="/projects/promis-product-management-system/">PROMIS</a></li><li><a href="/projects/ims-ai-enterprise-platform/">IMS</a></li><li><a href="/projects/uxl-pos-point-of-sale/">UXL POS</a></li><li><a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a></li><li><a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></li></ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:shamsullahbaig999@gmail.com">shamsullahbaig999@gmail.com</a></li>
+        <li><a href="https://wa.me/923179292371" target="_blank" rel="noopener">WhatsApp +92 317 929 2371</a></li>
+        <li><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/shamsullah01" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/Shamsullah999" target="_blank" rel="noopener">X (Twitter)</a></li>
+        <li><a href="https://www.instagram.com/shams_ullah01/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</p>
+</footer>
+<script src="/assets/mail.js?v=1" defer></script>
+<!--/email_off-->
+</body>
+</html>

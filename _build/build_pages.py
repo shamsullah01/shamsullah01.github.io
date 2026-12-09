@@ -7,6 +7,7 @@ GitHub Pages (Jekyll) ignores folders starting with "_", so this script is not p
 import json
 import os
 import re
+import sys
 from datetime import date, datetime, timedelta, timezone
 from html import escape, unescape
 
@@ -15,6 +16,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = date.today().isoformat()
 NOW = datetime.now(timezone(timedelta(hours=5))).replace(microsecond=0).isoformat()  # Google wants full datetime with timezone (PKT)
 PERSON_ID = f"{SITE}/#person"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from blog_posts import POSTS  # noqa: E402
 EMAIL = "shamsullahbaig999@gmail.com"
 WHATSAPP = "https://wa.me/923179292371"
 LINKEDIN = "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/"
@@ -603,6 +606,7 @@ PROJ = {p["slug"]: p for p in PROJECTS}
 # --------------------------------------------------------------------------------------
 def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah Baig, Full-Stack Developer and AI Engineer"):
     url = f"{SITE}{path}"
+    ld_json = json.dumps(ld, indent=2, ensure_ascii=False).replace("<", "\\u003c")  # no raw "<" inside <script>
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -638,9 +642,9 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script type="application/ld+json">
-{json.dumps(ld, indent=2, ensure_ascii=False)}
+{ld_json}
 </script>
 </head>
 <body>
@@ -660,6 +664,7 @@ def topbar(active=""):
       {link("/#projects", "Projects", "projects")}
       {link("/hire-full-stack-developer/", "Full-Stack", "hire-full-stack-developer")}
       {link("/ai-agent-development/", "AI Agents", "ai-agent-development")}
+      {link("/blog/", "Blog", "blog")}
       {link("/#contact", "Contact", "contact")}
     </ul>
   </div>
@@ -681,6 +686,7 @@ def footer():
       <ul>
 {services}
         <li><a href="/about/">About Shams Ullah Baig</a></li>
+        <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
       </ul>
     </div>
     <div>
@@ -989,6 +995,7 @@ def service_page(s):
         <h2>Tech I use</h2>
         <div class="chips">{"".join(f"<span>{escape(t)}</span>" for t in s["stack"])}</div>
       </div>
+      {related_posts_box(s["slug"])}
       <div class="box">
         <h2>At a glance</h2>
         <dl class="facts">
@@ -1165,6 +1172,162 @@ def about_page():
     return write(path, head(title, desc, path, f"{SITE}/assets/og.jpg", ld) + body + footer())
 
 
+# --------------------------------------------------------------------------------------
+# Blog
+# --------------------------------------------------------------------------------------
+SERVICE = {x["slug"]: x for x in SERVICES}
+
+
+def reading_minutes(html):
+    return max(1, round(len(strip_tags(html).split()) / 220))
+
+
+def nice_date(iso):
+    return datetime.strptime(iso, "%Y-%m-%d").strftime("%-d %B %Y")
+
+
+def related_posts_box(service_slug):
+    posts = [x for x in POSTS if x["service"] == service_slug]
+    if not posts:
+        return ""
+    items = "".join(f'<li><a href="/blog/{x["slug"]}/">{escape(x["h1"])}</a></li>' for x in posts)
+    return f'<div class="box"><h2>Related articles</h2><ul class="links">{items}</ul></div>'
+
+
+def post_card(x):
+    return (f'<a class="post" href="/blog/{x["slug"]}/"><small>{nice_date(x["date"])} · {" · ".join(escape(t) for t in x["tags"])}</small>'
+            f'<strong>{escape(x["h1"])}</strong><span>{escape(x["desc"])}</span></a>')
+
+
+def post_page(x):
+    path = f"/blog/{x['slug']}/"
+    trail = [("Home", "/"), ("Blog", "/blog/"), (x["h1"], path)]
+    svc = SERVICE[x["service"]]
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BlogPosting",
+                "@id": f"{SITE}{path}#post",
+                "headline": x["h1"],
+                "name": x["title"],
+                "description": x["desc"],
+                "abstract": x["answer"],
+                "url": f"{SITE}{path}",
+                "mainEntityOfPage": f"{SITE}{path}",
+                "image": f"{SITE}/assets/og.jpg",
+                "datePublished": f"{x['date']}T09:00:00+05:00",
+                "dateModified": NOW,
+                "inLanguage": "en",
+                "keywords": ", ".join(x["tags"]),
+                "wordCount": len(strip_tags(x["answer"] + x["body"]).split()),
+                "author": {"@id": PERSON_ID, "@type": "Person", "name": "Shams Ullah Baig", "url": f"{SITE}/about/"},
+                "publisher": {"@id": PERSON_ID},
+                "isPartOf": {"@id": f"{SITE}/blog/#blog"},
+                "about": {"@id": f"{SITE}/{svc['slug']}/#service"},
+            },
+            {
+                "@type": "FAQPage",
+                "@id": f"{SITE}{path}#faq",
+                "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": unescape(strip_tags(a))}}
+                    for q, a in x["faq"]
+                ],
+            },
+            breadcrumb_ld(trail),
+        ],
+    }
+    faqs = "".join(
+        f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>'
+        for i, (q, a) in enumerate(x["faq"]))
+    others = [o for o in POSTS if o["slug"] != x["slug"]][:3]
+    body = f"""{topbar("blog")}
+<main>
+  {crumbs(trail)}
+  <section class="hero">
+    <span class="eyebrow">{" · ".join(escape(t) for t in x["tags"])}</span>
+    <h1 class="title-font metal post-title">{escape(x["h1"])}</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="{x["date"]}">{nice_date(x["date"])}</time> · {reading_minutes(x["body"])} min read</p>
+  </section>
+
+  <div class="grid">
+    <article class="content">
+      <p class="summary"><strong>Short answer:</strong> {escape(x["answer"])}</p>
+      {x["body"].strip()}
+      <h2>FAQ</h2>
+      {faqs}
+      <p>Need help with this? See my <a href="/{svc["slug"]}/">{escape(svc["name"])}</a> service, or <a href="/#contact">get in touch</a>.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>About the author</h2>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <a class="btn primary" href="mailto:{EMAIL}">Email me</a>
+      </div>
+      <div class="box">
+        <h2>Related service</h2>
+        <p><a href="/{svc["slug"]}/">{escape(svc["name"])}</a></p>
+      </div>
+      <div class="box">
+        <h2>More articles</h2>
+        <ul class="links">{"".join(f'<li><a href="/blog/{o["slug"]}/">{escape(o["h1"])}</a></li>' for o in others)}</ul>
+      </div>
+    </aside>
+  </div>
+</main>
+"""
+    return write(path, head(x["title"], x["desc"], path, f"{SITE}/assets/og.jpg", ld, og_type="article")
+                 .replace("</head>", f'<meta property="article:published_time" content="{x["date"]}T09:00:00+05:00">\n'
+                                     f'<meta property="article:author" content="{SITE}/about/">\n</head>', 1)
+                 + body + footer())
+
+
+def blog_index():
+    path = "/blog/"
+    trail = [("Home", "/"), ("Blog", path)]
+    posts = sorted(POSTS, key=lambda x: x["date"], reverse=True)
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Blog",
+                "@id": f"{SITE}/blog/#blog",
+                "name": "Shams Ullah Baig's Blog",
+                "description": "Answers on SEO, AEO, AI agents and chatbots, and web development from Shams Ullah Baig.",
+                "url": f"{SITE}{path}",
+                "inLanguage": "en",
+                "author": {"@id": PERSON_ID},
+                "publisher": {"@id": PERSON_ID},
+                "isPartOf": {"@id": f"{SITE}/#website"},
+                "dateModified": NOW,
+                "blogPost": [{"@id": f"{SITE}/blog/{x['slug']}/#post"} for x in posts],
+            },
+            {
+                "@type": "ItemList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/blog/{x['slug']}/", "name": x["h1"]}
+                    for i, x in enumerate(posts)
+                ],
+            },
+            breadcrumb_ld(trail),
+        ],
+    }
+    body = f"""{topbar("blog")}
+<main>
+  {crumbs(trail)}
+  <section class="hero">
+    <span class="eyebrow">Blog · Shams Ullah Baig</span>
+    <h1 class="title-font metal">SEO, AEO, AI &amp; Web Development Answers</h1>
+    <p class="lead">Straight answers to the questions businesses ask about ranking on Google and in AI answers, adding AI chatbots and agents, and building or hiring for web projects.</p>
+  </section>
+  <div class="posts">{"".join(post_card(x) for x in posts)}</div>
+</main>
+"""
+    return write(path, head("Blog: SEO, AEO, AI & Web Development | Shams Ullah Baig",
+                            "Answers on SEO, AEO, AI chatbots and agents, WordPress vs custom sites and hiring developers, from Shams Ullah Baig in Islamabad.",
+                            path, f"{SITE}/assets/og.jpg", ld) + body + footer())
+
+
 def homepage_faq():
     import re
     with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
@@ -1209,6 +1372,14 @@ def llms_full():
         parts += ["What he built:"] + [f"- {x}" for x in p["built"]]
         parts += ["Key features:"] + [f"- {x}" for x in p["features"]]
         parts += ["Results:"] + [f"- {x}" for x in p["results"]] + [""]
+    for x in sorted(POSTS, key=lambda x: x["date"], reverse=True):
+        parts += [f"## Article: {x['h1']}", f"URL: {SITE}/blog/{x['slug']}/", f"By Shams Ullah Baig · {x['date']}", "",
+                  f"Short answer: {x['answer']}", ""]
+        body = re.sub(r"<h2>(.*?)</h2>", lambda m: "\n### " + m.group(1) + "\n", x["body"])
+        body = re.sub(r"<li>", "- ", body)
+        parts += [re.sub(r"\n{3,}", "\n\n", t(body)).strip(), "", "### FAQ"]
+        for q, a in x["faq"]:
+            parts += [f"Q: {q}", f"A: {t(a)}", ""]
     parts.append(f"Last updated: {TODAY}")
     with open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(parts) + "\n")
@@ -1228,7 +1399,8 @@ def sitemap(paths):
 
 
 if __name__ == "__main__":
-    written = [about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
+    written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
+               + [blog_index()] + [post_page(x) for x in POSTS])
     sitemap(written)
     llms_full()
     for w in written:
