@@ -15,7 +15,7 @@ from html import escape
 USER = "shamsullah01"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, "index.html")
-COLORS = ["rgba(255,255,255,.07)", "#0d3a66", "#1f6fb8", "#2a8cff", "#bfe0ff"]  # level 0..4
+COLORS = ["rgba(255,255,255,.07)", "#0e4429", "#006d32", "#26a641", "#39d353"]  # level 0..4, GitHub green
 CELL, GAP = 11, 3
 
 
