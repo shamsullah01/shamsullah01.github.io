@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Shams Ullah Baig: SEO, AEO, AI &amp; Web Development Answers</title>
+    <link>https://shamsullahbaig.valour.ai/blog/</link>
+    <atom:link href="https://shamsullahbaig.valour.ai/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Straight answers on ranking on Google and in AI answers, AI chatbots and agents, and building web and mobile apps, by Shams Ullah Baig, Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <image><url>https://shamsullahbaig.valour.ai/assets/og.jpg</url><title>Shams Ullah Baig</title><link>https://shamsullahbaig.valour.ai/blog/</link></image>
+    <item>
+      <title>Should a SaaS Startup Hire, Outsource or Build with AI?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>SaaS</category>
+      <category>Hiring</category>
+      <category>AI coding</category>
+      <description>Most early SaaS startups do best with a hybrid: one experienced full-stack developer, freelance or dedicated, who uses AI coding tools to move fast and owns the architecture, rather than a full in-house team too early or a no-code or AI-only build. Hire in-house once the product has paying customers and a steady roadmap; outsource larger fixed scopes; use AI to speed up developers, not to replace them.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/saas-startup-hire-outsource-or-ai.jpg" type="image/jpeg" length="56882"/>
+    </item>
+    <item>
+      <title>How to Structure a Website for AEO: H1, FAQ and Page Strategy</title>
+      <link>https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>Website structure</category>
+      <category>SEO</category>
+      <description>Structure a website for AEO by giving every page one clear H1 that names its topic, using real customer questions as H2s, answering each question in the first one or two sentences below it, ending key pages with an FAQ, marking the page up with matching schema, and organizing the site into clear page types: home, about, one page per service, case studies and answer-focused articles, all linked to each other.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/website-structure-for-aeo.jpg" type="image/jpeg" length="62130"/>
+    </item>
+    <item>
+      <title>Types of AI Agents, Explained with Business Examples</title>
+      <link>https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI agents</category>
+      <category>Agentic AI</category>
+      <category>AI</category>
+      <description>The five classic types of AI agents are simple reflex agents, model-based reflex agents, goal-based agents, utility-based agents and learning agents, with multi-agent systems combining several. Modern business agents are built on large language models that can use tools; the most common are customer-service agents, lead-qualification and booking agents, research agents, data-processing agents and workflow-automation agents.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/types-of-ai-agents.jpg" type="image/jpeg" length="41149"/>
+    </item>
+    <item>
+      <title>Google Search Console vs Google Analytics: What Is the Difference?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>SEO</category>
+      <category>Search Console</category>
+      <category>Analytics</category>
+      <description>Google Search Console shows how your site performs in Google Search before anyone clicks: which queries show your pages, impressions, clicks, average position, and indexing or technical problems. Google Analytics (GA4) shows what people do after they arrive from any source: pages viewed, engagement, conversions and where they came from. You need both, and you can link them.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/google-search-console-vs-google-analytics.jpg" type="image/jpeg" length="27113"/>
+    </item>
+    <item>
+      <title>What Is an SEO Audit? A Free 25-Point Checklist</title>
+      <link>https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>SEO</category>
+      <category>Technical SEO</category>
+      <category>SEO audit</category>
+      <description>An SEO audit is a structured check of a website to find everything that stops it from ranking on Google and being used by AI answer engines. It covers crawling and indexing, technical health and speed, on-page content and headings, structured data, internal links, backlinks and local presence, and ends with a list of fixes ordered by impact.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/what-is-an-seo-audit.jpg" type="image/jpeg" length="82504"/>
+    </item>
+    <item>
+      <title>How to Measure AEO and GEO Success: 6 Metrics That Matter</title>
+      <link>https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>GEO</category>
+      <category>Analytics</category>
+      <description>Measure AEO and GEO with six signals: 1) referral visits from AI assistants such as chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com in your analytics, 2) how often you are cited for a fixed list of target questions, 3) your share of voice against competitors in those answers, 4) growth in branded searches, 5) Search Console impressions and clicks for question queries, and 6) the leads that mention finding you through AI.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/how-to-measure-aeo-geo-success.jpg" type="image/jpeg" length="56640"/>
+    </item>
+    <item>
+      <title>Keyword Research for AEO: How to Find the Questions AI Answers</title>
+      <link>https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>Keyword research</category>
+      <category>SEO</category>
+      <description>Keyword research for AEO starts from questions, not single keywords. Collect the questions customers ask you, use a keyword tool&#x27;s Questions filter and the AI Overview and People Also Ask SERP-feature filters, keep the ones with low keyword difficulty and clear intent, ask ChatGPT and Perplexity the same questions to see who they cite, then map each question cluster to one page you can answer it on better than anyone else.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/keyword-research-for-aeo.jpg" type="image/jpeg" length="76890"/>
+    </item>
+    <item>
+      <title>AEO Strategy: A Step-by-Step Plan and Best Practices</title>
+      <link>https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>GEO</category>
+      <category>Content marketing</category>
+      <description>A good AEO strategy has seven steps: 1) make sure AI crawlers and search engines can reach and index your site, 2) find the real questions your customers ask, 3) map each question to one page, 4) rewrite those pages answer-first with question headings and FAQs, 5) add structured data and an llms.txt file, 6) earn consistent mentions on other trusted sites, and 7) measure AI citations and referral traffic, then repeat.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/aeo-strategy-step-by-step.jpg" type="image/jpeg" length="91377"/>
+    </item>
+    <item>
+      <title>GEO vs AEO vs SEO (and AIO): What Is the Difference?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/geo-vs-aeo-vs-seo/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/geo-vs-aeo-vs-seo/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>GEO</category>
+      <category>SEO</category>
+      <category>AI search</category>
+      <description>SEO (search engine optimization) gets your pages ranked in Google&#x27;s and Bing&#x27;s list of results. AEO (answer engine optimization) gets your content used as the direct answer, in featured snippets, voice assistants and now AI assistants. GEO (generative engine optimization) is the newer name for getting cited inside answers written by generative AI such as ChatGPT, Perplexity, Gemini and Google AI Overviews. AIO (AI optimization) is a loose umbrella term for the same idea. In practice AEO and GEO are nearly the same work, and both sit on top of good SEO.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/geo-vs-aeo-vs-seo.jpg" type="image/jpeg" length="108251"/>
+    </item>
+    <item>
+      <title>How Tour Operators Can Use AI Agents to Answer Travellers 24/7</title>
+      <link>https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Tourism</category>
+      <category>AI agents</category>
+      <category>WhatsApp</category>
+      <description>A tour operator can use an AI agent, trained on its own trips, prices, seasons, visa and safety information, to answer travellers&#x27; questions instantly on the website and WhatsApp, recommend suitable tours, and collect each traveller&#x27;s dates, group size and contact details before handing a warm lead to the team. It works across time zones, so enquiries from Europe, the US or Australia that arrive at night in Pakistan are still answered right away.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/ai-agents-for-tour-operators.jpg" type="image/jpeg" length="107328"/>
+    </item>
+    <item>
+      <title>Next.js vs React for a Business Website: Which Should You Choose?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Next.js</category>
+      <category>React</category>
+      <category>Web development</category>
+      <description>Next.js is a framework built on React, so the real choice is between React with Next.js and React on its own as a single-page app. For public business websites that need to rank on Google and be read by AI tools, such as marketing sites, tour catalogues, blogs and online stores, Next.js is usually the better choice because it sends ready-made HTML to browsers and crawlers. For apps behind a login, such as dashboards, admin panels and internal tools, plain React with a separate API works well.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/nextjs-vs-react-business-website.jpg" type="image/jpeg" length="47416"/>
+    </item>
+    <item>
+      <title>How to Move Your Website to a New Domain Without Losing SEO</title>
+      <link>https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Technical SEO</category>
+      <category>Migration</category>
+      <category>Search Console</category>
+      <description>To change domains without losing SEO, keep the same pages and URL paths where possible, 301-redirect every old URL to its exact new equivalent, update canonicals, internal links, sitemaps and structured data to the new domain, verify both domains in Google Search Console and use the Change of Address tool, then submit the new sitemap and monitor indexing. Keep the redirects in place for at least a year. Some short-term ranking movement is normal while Google processes the move.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/change-domain-without-losing-seo.jpg" type="image/jpeg" length="61423"/>
+    </item>
+    <item>
+      <title>Schema Markup for Small Businesses: Which Structured Data Should You Add?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Technical SEO</category>
+      <category>Schema</category>
+      <category>AEO</category>
+      <description>Most small business websites should add, in JSON-LD format: Organization or LocalBusiness on the homepage (name, logo, address, phone, opening hours, social profiles), WebSite, BreadcrumbList on inner pages, Service or Product on offer pages, Person for founders or authors, Article or BlogPosting on blog posts, and FAQPage where a page has a real FAQ. Structured data helps Google and AI tools understand exactly who you are and what you offer, and some types unlock rich results.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/schema-markup-for-small-businesses.jpg" type="image/jpeg" length="55133"/>
+    </item>
+    <item>
+      <title>How to Get Your Website Cited in Google AI Overviews</title>
+      <link>https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>Google</category>
+      <category>AI search</category>
+      <description>Google says there is no special markup or file needed for AI Overviews: a page must be indexed and eligible to show a snippet in normal Search, and the usual SEO best practices apply. To improve your chances of being cited, make sure the page is crawlable and indexed, answer the question directly near the top, keep content accurate and specific, use clear headings and structured data, and build a strong, consistent reputation on other sites.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/how-to-show-up-in-google-ai-overviews.jpg" type="image/jpeg" length="104021"/>
+    </item>
+    <item>
+      <title>AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/ai-agent-vs-chatbot/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/ai-agent-vs-chatbot/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI agents</category>
+      <category>AI chatbots</category>
+      <category>Automation</category>
+      <description>A chatbot answers questions in a conversation. An AI agent also takes actions to reach a goal: it can check a calendar and book an appointment, qualify a lead and save it to a CRM, or look up an order and update it, deciding which tool to use at each step. If you only need customers&#x27; questions answered, a chatbot is enough. If you want work done without staff involvement, such as bookings, lead capture or follow-ups, you need an AI agent.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/ai-agent-vs-chatbot.jpg" type="image/jpeg" length="41064"/>
+    </item>
+    <item>
+      <title>How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console</title>
+      <link>https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Technical SEO</category>
+      <category>Search Console</category>
+      <category>Cloudflare</category>
+      <description>“Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare&#x27;s Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in &lt;!--email_off--&gt; comments.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg" type="image/jpeg" length="31506"/>
+    </item>
+    <item>
+      <title>How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist</title>
+      <link>https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Hiring</category>
+      <category>Full-stack</category>
+      <category>Pakistan</category>
+      <description>To hire a good full-stack developer in Pakistan, check live projects they actually built and ask what their exact role was, confirm the stack matches yours (for example React, Node.js or NestJS, and a SQL or MongoDB database), agree scope, price and milestones in writing, make sure you own the code repository and hosting accounts from day one, and start with a small paid milestone before committing to a large project.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/hire-full-stack-developer-pakistan-checklist.jpg" type="image/jpeg" length="81721"/>
+    </item>
+    <item>
+      <title>How to Add an AI Chatbot Trained on Your Own Documents</title>
+      <link>https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI chatbots</category>
+      <category>RAG</category>
+      <category>AI agents</category>
+      <description>To add an AI chatbot that answers from your own documents, you collect your content (FAQs, price lists, policies, PDFs), split it into chunks and store it in a searchable index, then connect a language model such as OpenAI&#x27;s GPT or Anthropic&#x27;s Claude so that every answer is based only on the most relevant chunks. This method is called RAG (retrieval-augmented generation). You then add a chat widget to your site, a hand-off to a human, and test it on real customer questions before launch.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg" type="image/jpeg" length="71344"/>
+    </item>
+    <item>
+      <title>WordPress vs a Custom Website for Tour Operators: Which Is Better?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Tourism</category>
+      <category>WordPress</category>
+      <category>Next.js</category>
+      <description>WordPress is fine for a small tour company that needs a few pages quickly and cheaply. Once you have a large trip catalogue, group departures, many destination guides, and you want speed, strong SEO and AI features, a custom-coded website (for example in Next.js) usually works better: it is faster, needs no plugin updates, and is built around how travellers search and enquire. The move can be done without losing Google rankings if URLs and redirects are planned.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/wordpress-vs-custom-website-tour-operators.jpg" type="image/jpeg" length="40409"/>
+    </item>
+    <item>
+      <title>What Is llms.txt, and Does Your Website Need One?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>llms.txt</category>
+      <category>AI search</category>
+      <description>llms.txt is a plain Markdown file placed at the root of a website (yoursite.com/llms.txt) that gives AI tools a short, clean summary of who you are and links to your most important pages. It was proposed in 2024 as a convention, not an official standard, and Google has said it does not need it for search. It is still worth adding for most business sites because it takes minutes, costs nothing and gives AI agents a reliable summary to read.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/what-is-llms-txt.jpg" type="image/jpeg" length="81124"/>
+    </item>
+    <item>
+      <title>What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?</title>
+      <link>https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>SEO</category>
+      <category>AI search</category>
+      <description>AEO (answer engine optimization) is the work of making your website easy for AI assistants such as ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews to find, understand and quote. In practice it means letting AI crawlers in, stating clearly who you are, what you do and where, answering real customer questions in short self-contained paragraphs, adding structured data and an llms.txt file, and being mentioned consistently on other trusted sites.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/what-is-aeo-answer-engine-optimization.jpg" type="image/jpeg" length="30233"/>
+    </item>
+  </channel>
+</rss>

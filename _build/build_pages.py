@@ -788,6 +788,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <meta name="theme-color" content="#03070d">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="text/plain" title="LLM-friendly summary" href="{SITE}/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Shams Ullah Baig blog" href="{SITE}/feed.xml">
 <meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Shams Ullah Baig">
@@ -1564,6 +1565,7 @@ def blog_index():
     <span class="eyebrow">Blog · Shams Ullah Baig</span>
     <h1 class="title-font metal">SEO, AEO, AI &amp; Web Development Answers</h1>
     <p class="lead">Straight answers to the questions businesses ask about ranking on Google and in AI answers, adding AI chatbots and agents, and building or hiring for web projects.</p>
+    <p class="byline">New posts by RSS: <a href="/feed.xml">subscribe to the feed</a></p>
   </section>
   <div class="posts">{"".join(post_card(x) for x in posts)}</div>
 </main>
@@ -1610,6 +1612,45 @@ def sync_home_posts():
         with open(path, "w", encoding="utf-8", newline="\n") as f:
             f.write(new)
         print("homepage: latest articles updated")
+
+
+def rss_feed():
+    """RSS 2.0 feed of all posts at /feed.xml (newest first). Rewritten only when it changes;
+    lastBuildDate is the newest post date, so the file stays stable between builds."""
+    from email.utils import format_datetime
+    pkt = timezone(timedelta(hours=5))
+
+    def when(iso):
+        return format_datetime(datetime.strptime(iso, "%Y-%m-%d").replace(hour=9, tzinfo=pkt))
+
+    posts = latest_posts(len(POSTS))
+    items = ""
+    for x in posts:
+        url = f"{SITE}/blog/{x['slug']}/"
+        img = ""
+        if x["slug"] in PHOTOS:
+            img = (f'\n      <enclosure url="{SITE}/assets/blog/{x["slug"]}.jpg" type="image/jpeg" '
+                   f'length="{os.path.getsize(os.path.join(ROOT, "assets", "blog", x["slug"] + ".jpg"))}"/>')
+        items += (f"\n    <item>\n      <title>{escape(x['h1'])}</title>\n      <link>{url}</link>\n"
+                  f'      <guid isPermaLink="true">{url}</guid>\n      <pubDate>{when(x["date"])}</pubDate>\n'
+                  f"      <dc:creator>Shams Ullah Baig</dc:creator>\n"
+                  + "".join(f"      <category>{escape(t)}</category>\n" for t in x["tags"])
+                  + f"      <description>{escape(x['answer'])}</description>{img}\n    </item>")
+    xml = (f'<?xml version="1.0" encoding="UTF-8"?>\n'
+           f'<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">\n'
+           f"  <channel>\n    <title>Shams Ullah Baig: SEO, AEO, AI &amp; Web Development Answers</title>\n"
+           f"    <link>{SITE}/blog/</link>\n"
+           f'    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+           f"    <description>Straight answers on ranking on Google and in AI answers, AI chatbots and agents, and building web and mobile apps, by Shams Ullah Baig, Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</description>\n"
+           f"    <language>en</language>\n    <lastBuildDate>{when(posts[0]['date'])}</lastBuildDate>\n"
+           f"    <image><url>{SITE}/assets/og.jpg</url><title>Shams Ullah Baig</title><link>{SITE}/blog/</link></image>"
+           f"{items}\n  </channel>\n</rss>\n")
+    path = os.path.join(ROOT, "feed.xml")
+    old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+    if xml != old:
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(xml)
+        print("feed.xml:", len(posts), "posts")
 
 
 def sync_llms_blog():
@@ -1687,6 +1728,7 @@ if __name__ == "__main__":
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
                + [blog_index()] + [post_page(x) for x in POSTS])
     sync_home_posts()
+    rss_feed()
     sitemap(written)
     sync_llms_blog()
     llms_full()
