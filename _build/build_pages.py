@@ -1490,6 +1490,33 @@ def homepage_faq():
     return out
 
 
+def latest_posts(n=3):
+    """Newest posts first; posts sharing a date keep their order in POSTS, later ones counted as newer."""
+    order = {x["slug"]: i for i, x in enumerate(POSTS)}
+    return sorted(POSTS, key=lambda x: (x["date"], order[x["slug"]]), reverse=True)[:n]
+
+
+def sync_home_posts():
+    """Fill the homepage block between <!-- BLOG:START --> and <!-- BLOG:END --> with the latest posts.
+    The homepage dateModified is bumped only when the block actually changes."""
+    path = os.path.join(ROOT, "index.html")
+    html = open(path, encoding="utf-8").read()
+    cards = "".join(
+        f'\n      <a href="/blog/{x["slug"]}/"><small>{escape(x["tags"][0])} · {reading_minutes(x["body"])} min read</small>'
+        f'<h3>{escape(x["h1"])}</h3><span>{escape(x["desc"])}</span></a>'
+        for x in latest_posts())
+    block = (
+        '<!-- BLOG:START -->\n  <div class="home-posts reveal">\n'
+        '    <div class="home-posts-head"><h3>Latest Articles</h3><a href="/blog/">All articles &rarr;</a></div>\n'
+        f'    <div class="home-posts-grid">{cards}\n    </div>\n  </div>\n  <!-- BLOG:END -->')
+    new = re.sub(r"<!-- BLOG:START -->.*?<!-- BLOG:END -->", lambda m: block, html, flags=re.S)
+    if new != html:
+        new = STAMP.sub(f'"dateModified": "{NOW}"', new, count=1)
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(new)
+        print("homepage: latest articles updated")
+
+
 def sync_llms_blog():
     """Rewrite the '## Blog' section of the hand-written llms.txt from POSTS (newest first)."""
     path = os.path.join(ROOT, "llms.txt")
@@ -1563,6 +1590,7 @@ def sitemap(paths):
 if __name__ == "__main__":
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
                + [blog_index()] + [post_page(x) for x in POSTS])
+    sync_home_posts()
     sitemap(written)
     sync_llms_blog()
     llms_full()

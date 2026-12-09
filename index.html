@@ -185,7 +185,7 @@
         "@id": "https://shamsullahbaig.valour.ai/#person"
       },
       "@id": "https://shamsullahbaig.valour.ai/#page",
-      "dateModified": "2026-12-09T12:47:16+05:00",
+      "dateModified": "2026-12-09T14:57:45+05:00",
       "isPartOf": {
         "@id": "https://shamsullahbaig.valour.ai/#website"
       }
@@ -549,6 +549,17 @@
   .svc span{font-size:12px;color:#9fc9f5}
   @media (max-width:900px){.svc{grid-template-columns:1fr 1fr}.svc a:last-child{grid-column:1/-1}}
   @media (max-width:640px){.svc{grid-template-columns:1fr}}
+  .home-posts{margin-top:14px;padding:18px 20px;border-radius:6px;background:rgba(11,22,38,.75);box-shadow:inset 0 0 0 1px var(--line)}
+  .home-posts-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .home-posts-head h3{font-family:Oswald,sans-serif;font-weight:500;font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:#cfd8e3}
+  .home-posts-head a{font-size:12px;color:#9fc9f5}
+  .home-posts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .home-posts-grid a{display:block;padding:16px 18px;border-radius:6px;background:rgba(255,255,255,.03);box-shadow:inset 0 0 0 1px var(--line);transition:.2s}
+  .home-posts-grid a:hover{box-shadow:inset 0 0 0 1px rgba(42,140,255,.55);transform:translateY(-2px)}
+  .home-posts-grid small{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .home-posts-grid h3{font-family:Oswald,sans-serif;font-weight:500;font-size:17px;line-height:1.3;letter-spacing:.02em;color:#fff;margin:6px 0}
+  .home-posts-grid span{display:block;font-size:12px;line-height:1.55;color:#9fb0c3}
+  @media (max-width:900px){.home-posts-grid{grid-template-columns:1fr}}
 
   /* ---------- FAQ ---------- */
   #faq{padding:90px clamp(16px,4vw,56px) 56px;min-height:auto}
@@ -863,6 +874,16 @@
     <a href="/web-developer-islamabad/"><small>Local</small><strong>Web Developer in Islamabad</strong><span>Websites · web apps · POS · Islamabad &amp; Rawalpindi</span></a>
     <a href="/about/"><small>Profile</small><strong>About Shams Ullah Baig</strong><span>Experience · skills · education · FAQ</span></a>
   </div>
+  <!-- BLOG:START -->
+  <div class="home-posts reveal">
+    <div class="home-posts-head"><h3>Latest Articles</h3><a href="/blog/">All articles &rarr;</a></div>
+    <div class="home-posts-grid">
+      <a href="/blog/types-of-ai-agents/"><small>AI agents · 2 min read</small><h3>Types of AI Agents, Explained with Business Examples</h3><span>The 5 classic types of AI agents, how modern LLM agents work, agentic AI vs AI agents, and which agents businesses actually use, with examples.</span></a>
+      <a href="/blog/google-search-console-vs-google-analytics/"><small>SEO · 2 min read</small><h3>Google Search Console vs Google Analytics: What Is the Difference?</h3><span>Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.</span></a>
+      <a href="/blog/what-is-an-seo-audit/"><small>SEO · 3 min read</small><h3>What Is an SEO Audit? A Free 25-Point Checklist</h3><span>What an SEO audit is, what it checks, how long it takes and what it costs, plus a free 25-point checklist you can run on your site with free tools.</span></a>
+    </div>
+  </div>
+  <!-- BLOG:END -->
 </section>
 
 
