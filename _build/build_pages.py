@@ -27,6 +27,47 @@ INSTAGRAM = "https://www.instagram.com/shams_ullah01/"
 # --------------------------------------------------------------------------------------
 PROJECTS = [
     {
+        "slug": "exploria-pakistan-tour-operator-website",
+        "name": "Exploria.pk",
+        "short": "Exploria",
+        "kind": "Tour operator website with AI agents",
+        "tag": "Travel + AI",
+        "shot": "exploria",
+        "url": "https://www.exploria.pk/",
+        "c": ("#164a6b", "#041019"),
+        "title": "Exploria.pk: WordPress to Custom Next.js + AI | Case Study",
+        "desc": "Case study: Exploria.pk, a Pakistan tour operator moved from WordPress to a fast custom Next.js website, with AI agents being added for traveller enquiries.",
+        "lead": "A Pakistan tour operator's website rebuilt from WordPress as a fast, custom-coded site: about 100 tours, treks and day trips, group departures with dates and prices, and travel guides, with AI agents now being added to answer travellers.",
+        "client": "Exploria.pk (Islamabad and Hunza tour operator)",
+        "role": "Full-stack developer: WordPress-to-custom rebuild and AI agents",
+        "industry": "Travel / Tourism",
+        "stack": ["Next.js", "React", "Custom code (no WordPress)", "Technical SEO", "AI Agents", "LLMs"],
+        "overview": [
+            "Exploria.pk is a locally owned tour operator, running since 2016 with offices in Islamabad and Hunza. It runs private tours, treks, pilgrimages and fixed-date group departures across Gilgit-Baltistan, Khyber Pakhtunkhwa, Punjab and Kashmir.",
+            "The old WordPress site was replaced with a custom-coded Next.js website that I built and took live. It has no theme or plugin stack to maintain, loads fast and is easy for search engines and AI assistants to read. I am now adding AI agents so travellers get answers about trips, seasons and visas at any hour.",
+        ],
+        "built": [
+            "A custom Next.js website replacing the old WordPress site, launched live at exploria.pk",
+            "A trip catalogue of about 100 journeys across treks and hiking, mountain valleys, culture and heritage, pilgrimage and day tours",
+            "A trip finder that filters journeys by style, season and length",
+            "A group departures calendar with dates, durations, prices and booking status",
+            "Destination pages and travel guides, such as when to visit Hunza and Pakistan tourist visas",
+            "WhatsApp and contact enquiry paths on every page, plus an llms.txt guide for AI assistants",
+            "AI agents (in progress) to answer traveller questions and capture trip enquiries around the clock",
+        ],
+        "features": [
+            "About 100 tours, treks and day trips in one browsable catalogue",
+            "Group departures by month with prices and booking status",
+            "Seasonal destination guides for Gilgit-Baltistan, KPK, Punjab and Kashmir",
+            "One-tap WhatsApp enquiries to a local trip planner",
+            "SEO-ready structure that search engines and AI assistants can read",
+        ],
+        "results": [
+            "Moved off WordPress onto custom code, now live at exploria.pk",
+            "AI agents being added so traveller questions are answered 24/7",
+        ],
+    },
+    {
         "slug": "agentra-ai-agents",
         "name": "Agentra by Valour AI",
         "short": "Agentra",
@@ -305,7 +346,7 @@ SERVICES = [
             ("Business systems & dashboards", "Admin panels, internal tools and data-heavy dashboards, like PROMIS and IMS."),
             ("Government & enterprise portals", "Secure portals with applications, approvals and payments, like the DTS Gilgit-Baltistan portal."),
             ("REST APIs & integrations", "NestJS/Express APIs, JWT authentication, third-party APIs and payment gateways."),
-            ("Websites that convert", "Fast, responsive, SEO-ready sites, like Elham Asia."),
+            ("Websites that convert", "Fast, responsive, SEO-ready sites, like Exploria.pk (moved from WordPress to custom Next.js) and Elham Asia."),
             ("Performance & security fixes", "Speeding up and hardening existing React/Node apps."),
         ],
         "stack": ["React", "Next.js", "TypeScript", "JavaScript", "Node.js", "NestJS", "Express", "Python", "MongoDB", "PostgreSQL", "MySQL", "REST APIs", "JWT", "AWS (EC2, S3)", "Azure", "Docker", "Git & CI/CD"],
@@ -354,7 +395,7 @@ SERVICES = [
             ("Build", "Regular demos so you can see and test the site as it is built."),
             ("Launch", "Hosting, domain and Google setup, plus support after launch."),
         ],
-        "projects": ["elham-asia-tour-operator-website", "uxl-pos-point-of-sale", "dts-gilgit-baltistan-tourism-portal", "evraah-ev-charger-locator"],
+        "projects": ["exploria-pakistan-tour-operator-website", "elham-asia-tour-operator-website", "uxl-pos-point-of-sale", "dts-gilgit-baltistan-tourism-portal"],
         "faq": [
             ("Are you based in Islamabad?", "Yes. I live and work in Islamabad, Pakistan, and work with businesses across Islamabad and Rawalpindi. I can meet in person when it helps."),
             ("How much does a website cost in Islamabad?", "It depends on what the site needs to do. A simple business website costs much less than a custom web app with logins and payments. Tell me what you need and I'll give you a fixed quote after a short free call."),
@@ -474,6 +515,45 @@ SERVICES = [
             ("How do I get started?", f"Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> or message me on <a href=\"{WHATSAPP}\">WhatsApp</a> with what you want the chatbot to do."),
         ],
         "service_type": "AI chatbot development",
+    },
+    {
+        "slug": "tourism-website-development",
+        "nav": "Tourism",
+        "name": "Tourism Websites & AI Agents for Tour Operators",
+        "title": "Tourism Website Development & AI Agents | Shams Ullah Baig",
+        "desc": "Move your tour company off WordPress to a fast custom website, and add AI agents that answer travellers and capture bookings 24/7. Built Exploria.pk.",
+        "eyebrow": "Service · Tourism & Travel",
+        "h1": "Tourism Websites & AI Agents for Tour Operators",
+        "lead": "Running a tour company on WordPress? I rebuild tourism websites as fast, custom-coded sites that rank on Google and turn visitors into enquiries, and I add AI agents that answer travellers' questions day and night. I did this for Exploria.pk, and I have built tourism sites and portals for Elham Asia and the Gilgit-Baltistan tourism department.",
+        "offer_title": "What I build for tour operators",
+        "offer": [
+            ("WordPress to custom code", "Your site rebuilt in Next.js with no theme or plugin stack to update, patch or slow it down. Your pages, URLs and Google rankings are carried over."),
+            ("Trip catalogue & trip finder", "Tours, treks and day trips with itineraries, prices and filters by style, season and length."),
+            ("Group departures & enquiries", "Fixed-date departures with prices and booking status, plus WhatsApp and enquiry forms on every page."),
+            ("AI travel agent", "An AI agent trained on your trips, prices, seasons and visa info that answers travellers 24/7 and passes warm leads to your team."),
+            ("SEO & AI search", "Fast pages, structured data and llms.txt, so you show up on Google and in ChatGPT, Perplexity and Google's AI answers."),
+            ("Travel guides & content", "Destination and season guides that bring in travellers searching what to do and when to go."),
+        ],
+        "stack": ["Next.js", "React", "Node.js", "NestJS", "TypeScript", "Technical SEO", "Schema.org", "AI Agents", "OpenAI", "Claude", "RAG", "WhatsApp", "AWS", "Vercel"],
+        "process": [
+            ("Audit your current site", "I review your WordPress site, its pages, rankings and enquiries, and list what to keep, fix and add."),
+            ("Plan the new site", "Trip structure, pages and enquiry flow agreed first, with a redirect plan so no ranking or link is lost."),
+            ("Build & move content", "The custom site is built and your trips, guides and images moved over, with demos as it takes shape."),
+            ("Launch, then add AI", "Go live with redirects and Search Console checks, then add an AI agent trained on your trips."),
+        ],
+        "projects": ["exploria-pakistan-tour-operator-website", "elham-asia-tour-operator-website", "dts-gilgit-baltistan-tourism-portal", "agentra-ai-agents"],
+        "faq": [
+            ("Why move a tourism website from WordPress to custom code?", "WordPress tour sites usually depend on a heavy theme and many plugins that need constant updates, slow the site down and break. A custom-coded site loads faster, is more secure, has no plugin bills and is built around how your travellers actually search and book. Faster pages also help Google rankings and enquiries."),
+            ("Will I lose my Google rankings if I leave WordPress?", "Not if the move is planned. I keep your best URLs, set 301 redirects for any that change, carry over titles and content, and check everything in Google Search Console after launch."),
+            ("Can my team still add tours and change prices?", "Yes. I can add a simple admin panel or headless CMS so your team edits trips, dates, prices and guides without touching code."),
+            ("What can an AI agent do for a tour company?", "It answers travellers' common questions about trips, prices, best seasons, visas and safety at any hour, recommends suitable tours, and collects names, dates and WhatsApp numbers so your team follows up with warm leads instead of missed messages."),
+            ("Can you add an AI agent without rebuilding my whole site?", f"Yes. An AI agent or chatbot can be added to an existing WordPress or custom site. See <a href=\"/ai-chatbot-development/\">AI chatbot development</a>."),
+            ("Which tourism projects have you built?", "Exploria.pk (WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, and the React front end of the Gilgit-Baltistan government tourism licensing portal (DTS)."),
+            ("How much does a tour operator website cost?", "It depends on the number of trips, languages and features such as group departures, online payments or an AI agent. After a short free call I give you a fixed quote for a defined scope."),
+            ("How long does a WordPress to custom migration take?", "A typical tour operator site takes about three to six weeks, depending on how many trips and guides need moving. Adding an AI agent usually takes one to two weeks more."),
+            ("How do I start?", f"Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> or message me on <a href=\"{WHATSAPP}\">WhatsApp</a> with your current website link and I'll reply with what I'd change."),
+        ],
+        "service_type": "Tourism website development",
     },
 ]
 
@@ -666,6 +746,14 @@ def join_and(items):
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 
+def project_service(p):
+    if p["tag"] in ("Travel", "Travel + AI"):
+        return "tourism-website-development", "tourism website and AI agent"
+    if p["tag"] in ("AI", "AI + ERP"):
+        return "ai-agent-development", "AI agent development"
+    return "hire-full-stack-developer", "full-stack development"
+
+
 def project_summary(p):
     """One self-contained, quotable sentence pair: what it is, who for, Shams's role, stack, where it lives."""
     kind = p["kind"] if p["kind"][:2].isupper() else p["kind"][0].lower() + p["kind"][1:]
@@ -675,8 +763,7 @@ def project_summary(p):
 
 def project_faq(p):
     """FAQ built only from the facts already stated for the project (no new claims)."""
-    service = "ai-agent-development" if p["tag"] in ("AI", "AI + ERP") else "hire-full-stack-developer"
-    label = "AI agent development" if service == "ai-agent-development" else "full-stack development"
+    service, label = project_service(p)
     return [
         (f"What is {p['name']}?", escape(p["lead"])),
         (f"What did Shams Ullah Baig do on {p['short']}?",
@@ -728,8 +815,7 @@ def project_page(p):
         ],
     }
     others = [q for q in PROJECTS if q["slug"] != p["slug"]][:3]
-    service = "ai-agent-development" if p["tag"] in ("AI", "AI + ERP") else "hire-full-stack-developer"
-    service_label = "AI agent development" if service == "ai-agent-development" else "full-stack development"
+    service, service_label = project_service(p)
     shot = (f'<img fetchpriority="high" src="/assets/shots/{p["shot"]}.webp" alt="Screenshot of {escape(p["name"])}, a {escape(p["kind"])} by Shams Ullah Baig" width="1280" height="860">'
             if p["shot"] else f'<div class="ph">{escape(p["short"])}</div>')
     body = f"""{topbar("projects")}
@@ -867,7 +953,7 @@ def service_page(s):
         <h2>At a glance</h2>
         <dl class="facts">
           <div><dt>Experience</dt><dd>3+ years</dd></div>
-          <div><dt>Live platforms</dt><dd>7</dd></div>
+          <div><dt>Live platforms</dt><dd>{len(PROJECTS)}</dd></div>
           <div><dt>Based in</dt><dd>Islamabad, PK</dd></div>
           <div><dt>Work</dt><dd>Remote · Freelance · Full-time</dd></div>
         </dl>

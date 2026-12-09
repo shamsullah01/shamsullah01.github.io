@@ -27,6 +27,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 ## Services
 
 - AI agents and chatbots trained on a business's own documents: answering customers, qualifying leads, booking appointments
+- Tourism websites for tour operators: moving from WordPress to fast custom Next.js sites, trip catalogues, group departures, and AI travel agents that answer travellers 24/7
 - Full-stack web applications: database design, REST APIs, authentication, admin dashboards, responsive React front ends
 - SaaS and multi-tenant platforms, including point-of-sale and inventory systems
 - Payment-gateway and third-party API integration
@@ -56,6 +57,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
 - [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
+- [Exploria.pk](https://www.exploria.pk/): Pakistan tour operator website moved from WordPress to custom Next.js (about 100 tours, treks and group departures), with AI agents being added for traveller enquiries
 - [Elham Asia](https://www.elhamasia.com/): website for a licensed Islamabad tour operator offering K2 Base Camp treks and expeditions
 - [EVRAAH](https://evraah.com/): his own EV charger locator and route planner for Pakistan
 
@@ -71,12 +73,14 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [AI Agents & Chatbots](https://shamsullahbaig.valour.ai/ai-agent-development/): AI engineering service
 - [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
+- [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
 - [PROMIS case study](https://shamsullahbaig.valour.ai/projects/promis-product-management-system/)
 - [IMS case study](https://shamsullahbaig.valour.ai/projects/ims-ai-enterprise-platform/)
 - [UXL POS case study](https://shamsullahbaig.valour.ai/projects/uxl-pos-point-of-sale/)
+- [Exploria.pk case study](https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/)
 - [Elham Asia case study](https://shamsullahbaig.valour.ai/projects/elham-asia-tour-operator-website/)
 - [EVRAAH case study](https://shamsullahbaig.valour.ai/projects/evraah-ev-charger-locator/)
 

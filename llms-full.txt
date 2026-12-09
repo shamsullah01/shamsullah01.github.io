@@ -27,6 +27,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 ## Services
 
 - AI agents and chatbots trained on a business's own documents: answering customers, qualifying leads, booking appointments
+- Tourism websites for tour operators: moving from WordPress to fast custom Next.js sites, trip catalogues, group departures, and AI travel agents that answer travellers 24/7
 - Full-stack web applications: database design, REST APIs, authentication, admin dashboards, responsive React front ends
 - SaaS and multi-tenant platforms, including point-of-sale and inventory systems
 - Payment-gateway and third-party API integration
@@ -56,6 +57,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
 - [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
+- [Exploria.pk](https://www.exploria.pk/): Pakistan tour operator website moved from WordPress to custom Next.js (about 100 tours, treks and group departures), with AI agents being added for traveller enquiries
 - [Elham Asia](https://www.elhamasia.com/): website for a licensed Islamabad tour operator offering K2 Base Camp treks and expeditions
 - [EVRAAH](https://evraah.com/): his own EV charger locator and route planner for Pakistan
 
@@ -71,12 +73,14 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [AI Agents & Chatbots](https://shamsullahbaig.valour.ai/ai-agent-development/): AI engineering service
 - [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
+- [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
 - [PROMIS case study](https://shamsullahbaig.valour.ai/projects/promis-product-management-system/)
 - [IMS case study](https://shamsullahbaig.valour.ai/projects/ims-ai-enterprise-platform/)
 - [UXL POS case study](https://shamsullahbaig.valour.ai/projects/uxl-pos-point-of-sale/)
+- [Exploria.pk case study](https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/)
 - [Elham Asia case study](https://shamsullahbaig.valour.ai/projects/elham-asia-tour-operator-website/)
 - [EVRAAH case study](https://shamsullahbaig.valour.ai/projects/evraah-ev-charger-locator/)
 
@@ -138,7 +142,7 @@ AI / LLM: OpenAI, Claude, LangChain, LlamaIndex, RAG (retrieval-augmented genera
 Yes. He worked on Agentra by Valour AI, which builds AI agents trained on a business's own documents (price lists, hours and policies). The agents work 24/7, answer customers, screen prospects and schedule appointments directly into the calendar.
 
 ### What projects has he delivered?
-Live projects include the DTS Gilgit-Baltistan government tourism licensing portal, PROMIS (a product management information system for a diagnostics company), IMS for USS Group, the multi-tenant UXL POS system, the Elham Asia tour operator website, the Agentra AI agent platform and EVRAAH, his own EV charger locator and route planner for Pakistan.
+Live projects include the DTS Gilgit-Baltistan government tourism licensing portal, PROMIS (a product management information system for a diagnostics company), IMS for USS Group, the multi-tenant UXL POS system, the Exploria.pk tour operator website (moved from WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, the Agentra AI agent platform and EVRAAH, his own EV charger locator and route planner for Pakistan.
 
 ### Does he work remotely with international clients?
 Yes. He worked remotely with an international client at ValourAI, collaborating across time zones through code reviews, async standups and agile sprints. He is open to remote, freelance and full-time roles.
@@ -156,7 +160,7 @@ I build complete web applications end to end, from database and API to a fast Re
 - Business systems & dashboards: Admin panels, internal tools and data-heavy dashboards, like PROMIS and IMS.
 - Government & enterprise portals: Secure portals with applications, approvals and payments, like the DTS Gilgit-Baltistan portal.
 - REST APIs & integrations: NestJS/Express APIs, JWT authentication, third-party APIs and payment gateways.
-- Websites that convert: Fast, responsive, SEO-ready sites, like Elham Asia.
+- Websites that convert: Fast, responsive, SEO-ready sites, like Exploria.pk (moved from WordPress to custom Next.js) and Elham Asia.
 - Performance & security fixes: Speeding up and hardening existing React/Node apps.
 
 ### How we'll work
@@ -360,6 +364,84 @@ A: Your documents are used only to answer questions for your business. I use the
 
 Q: How do I get started?
 A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with what you want the chatbot to do.
+
+## Service: Tourism Websites & AI Agents for Tour Operators
+URL: https://shamsullahbaig.valour.ai/tourism-website-development/
+
+Running a tour company on WordPress? I rebuild tourism websites as fast, custom-coded sites that rank on Google and turn visitors into enquiries, and I add AI agents that answer travellers' questions day and night. I did this for Exploria.pk, and I have built tourism sites and portals for Elham Asia and the Gilgit-Baltistan tourism department.
+
+### What I build for tour operators
+- WordPress to custom code: Your site rebuilt in Next.js with no theme or plugin stack to update, patch or slow it down. Your pages, URLs and Google rankings are carried over.
+- Trip catalogue & trip finder: Tours, treks and day trips with itineraries, prices and filters by style, season and length.
+- Group departures & enquiries: Fixed-date departures with prices and booking status, plus WhatsApp and enquiry forms on every page.
+- AI travel agent: An AI agent trained on your trips, prices, seasons and visa info that answers travellers 24/7 and passes warm leads to your team.
+- SEO & AI search: Fast pages, structured data and llms.txt, so you show up on Google and in ChatGPT, Perplexity and Google's AI answers.
+- Travel guides & content: Destination and season guides that bring in travellers searching what to do and when to go.
+
+### How we'll work
+- Audit your current site: I review your WordPress site, its pages, rankings and enquiries, and list what to keep, fix and add.
+- Plan the new site: Trip structure, pages and enquiry flow agreed first, with a redirect plan so no ranking or link is lost.
+- Build & move content: The custom site is built and your trips, guides and images moved over, with demos as it takes shape.
+- Launch, then add AI: Go live with redirects and Search Console checks, then add an AI agent trained on your trips.
+
+Tech: Next.js, React, Node.js, NestJS, TypeScript, Technical SEO, Schema.org, AI Agents, OpenAI, Claude, RAG, WhatsApp, AWS, Vercel
+
+### FAQ
+Q: Why move a tourism website from WordPress to custom code?
+A: WordPress tour sites usually depend on a heavy theme and many plugins that need constant updates, slow the site down and break. A custom-coded site loads faster, is more secure, has no plugin bills and is built around how your travellers actually search and book. Faster pages also help Google rankings and enquiries.
+
+Q: Will I lose my Google rankings if I leave WordPress?
+A: Not if the move is planned. I keep your best URLs, set 301 redirects for any that change, carry over titles and content, and check everything in Google Search Console after launch.
+
+Q: Can my team still add tours and change prices?
+A: Yes. I can add a simple admin panel or headless CMS so your team edits trips, dates, prices and guides without touching code.
+
+Q: What can an AI agent do for a tour company?
+A: It answers travellers' common questions about trips, prices, best seasons, visas and safety at any hour, recommends suitable tours, and collects names, dates and WhatsApp numbers so your team follows up with warm leads instead of missed messages.
+
+Q: Can you add an AI agent without rebuilding my whole site?
+A: Yes. An AI agent or chatbot can be added to an existing WordPress or custom site. See AI chatbot development.
+
+Q: Which tourism projects have you built?
+A: Exploria.pk (WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, and the React front end of the Gilgit-Baltistan government tourism licensing portal (DTS).
+
+Q: How much does a tour operator website cost?
+A: It depends on the number of trips, languages and features such as group departures, online payments or an AI agent. After a short free call I give you a fixed quote for a defined scope.
+
+Q: How long does a WordPress to custom migration take?
+A: A typical tour operator site takes about three to six weeks, depending on how many trips and guides need moving. Adding an AI agent usually takes one to two weeks more.
+
+Q: How do I start?
+A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your current website link and I'll reply with what I'd change.
+
+## Project: Exploria.pk
+Case study: https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/
+Live site: https://www.exploria.pk/
+Type: Tour operator website with AI agents · Client: Exploria.pk (Islamabad and Hunza tour operator) · Role: Full-stack developer: WordPress-to-custom rebuild and AI agents · Industry: Travel / Tourism
+Tech: Next.js, React, Custom code (no WordPress), Technical SEO, AI Agents, LLMs
+
+A Pakistan tour operator's website rebuilt from WordPress as a fast, custom-coded site: about 100 tours, treks and day trips, group departures with dates and prices, and travel guides, with AI agents now being added to answer travellers.
+
+Exploria.pk is a locally owned tour operator, running since 2016 with offices in Islamabad and Hunza. It runs private tours, treks, pilgrimages and fixed-date group departures across Gilgit-Baltistan, Khyber Pakhtunkhwa, Punjab and Kashmir.
+The old WordPress site was replaced with a custom-coded Next.js website that I built and took live. It has no theme or plugin stack to maintain, loads fast and is easy for search engines and AI assistants to read. I am now adding AI agents so travellers get answers about trips, seasons and visas at any hour.
+
+What he built:
+- A custom Next.js website replacing the old WordPress site, launched live at exploria.pk
+- A trip catalogue of about 100 journeys across treks and hiking, mountain valleys, culture and heritage, pilgrimage and day tours
+- A trip finder that filters journeys by style, season and length
+- A group departures calendar with dates, durations, prices and booking status
+- Destination pages and travel guides, such as when to visit Hunza and Pakistan tourist visas
+- WhatsApp and contact enquiry paths on every page, plus an llms.txt guide for AI assistants
+- AI agents (in progress) to answer traveller questions and capture trip enquiries around the clock
+Key features:
+- About 100 tours, treks and day trips in one browsable catalogue
+- Group departures by month with prices and booking status
+- Seasonal destination guides for Gilgit-Baltistan, KPK, Punjab and Kashmir
+- One-tap WhatsApp enquiries to a local trip planner
+- SEO-ready structure that search engines and AI assistants can read
+Results:
+- Moved off WordPress onto custom code, now live at exploria.pk
+- AI agents being added so traveller questions are answered 24/7
 
 ## Project: Agentra by Valour AI
 Case study: https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/
