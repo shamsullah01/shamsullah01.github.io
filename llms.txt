@@ -33,6 +33,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - Payment-gateway and third-party API integration
 - Cloud deployment and hosting on AWS (EC2, S3)
 - Performance and security optimization of existing web apps
+- SEO and AEO: technical SEO, structured data, llms.txt and answer-first content so sites rank on Google and get cited by ChatGPT, Perplexity, Claude and Google AI Overviews
 
 ## Skills
 
@@ -74,6 +75,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
+- [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)

@@ -98,6 +98,10 @@
         "REST APIs",
         "React",
         "Retrieval-Augmented Generation",
+        "Search Engine Optimization",
+        "Answer Engine Optimization",
+        "Technical SEO",
+        "Structured Data",
         "TypeScript",
         "Vector Databases"
       ],
@@ -178,7 +182,7 @@
         "@id": "https://shamsullahbaig.valour.ai/#person"
       },
       "@id": "https://shamsullahbaig.valour.ai/#page",
-      "dateModified": "2026-12-09T11:55:43+05:00",
+      "dateModified": "2026-12-09T12:14:58+05:00",
       "isPartOf": {
         "@id": "https://shamsullahbaig.valour.ai/#website"
       }
@@ -436,7 +440,7 @@
   .profile-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:start}
   .hello{text-align:center}
   .hello p{font-size:14px;letter-spacing:.14em;color:#cfd8e3;text-transform:uppercase}
-  .hello h2{font-size:clamp(26px,3.2vw,36px);margin-top:2px}
+  .hello .name{font-size:clamp(26px,3.2vw,36px);margin-top:2px;letter-spacing:.02em;color:inherit}
   .portrait{
     position:relative;margin:24px auto 0;width:min(340px,100%);aspect-ratio:3/4;
   }
@@ -454,7 +458,7 @@
   }
   #embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 
-  .about h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}
+  .about h2,.about h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}
   .about h3.small{font-size:clamp(18px,2vw,22px);margin-bottom:8px}
   .about p.lead{font-size:13px;line-height:1.75;color:#c3cdd9;text-transform:uppercase;letter-spacing:.02em}
   .skills{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 26px}
@@ -523,13 +527,13 @@
   .card .info .go{display:inline-block;margin-top:9px;font-size:11px;font-weight:700;letter-spacing:.14em;color:#fff}
 
   .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
-  .svc a:last-child{grid-column:1/-1}
+  .svc a:last-child{grid-column:span 2}
   .svc a{display:block;padding:18px 20px;border-radius:6px;background:rgba(11,22,38,.75);box-shadow:inset 0 0 0 1px var(--line);transition:.2s}
   .svc a:hover{box-shadow:inset 0 0 0 1px rgba(42,140,255,.55);transform:translateY(-2px)}
   .svc small{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
   .svc strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22px;letter-spacing:.03em;text-transform:uppercase;margin:2px 0}
   .svc span{font-size:12px;color:#9fc9f5}
-  @media (max-width:900px){.svc{grid-template-columns:1fr 1fr}}
+  @media (max-width:900px){.svc{grid-template-columns:1fr 1fr}.svc a:last-child{grid-column:auto}}
   @media (max-width:640px){.svc{grid-template-columns:1fr}}
 
   /* ---------- FAQ ---------- */
@@ -549,7 +553,7 @@
   #contact{padding:90px clamp(20px,4vw,56px) 40px;display:flex;flex-direction:column}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;flex:1}
   .contact-card{display:flex;align-items:center;gap:26px;justify-content:center}
-  .contact-card h3{font-size:26px;margin-bottom:14px}
+  .contact-card h2{font-size:26px;margin-bottom:14px}
   .avatar{width:clamp(150px,18vw,210px);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 4px rgba(255,255,255,.08),0 20px 60px rgba(42,140,255,.25);flex:0 0 auto}
   .avatar img{width:100%;height:100%;object-fit:cover}
   .avatar-cap{text-align:center;margin-top:10px;font-family:Oswald;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
@@ -560,7 +564,7 @@
   .socials .ic{width:40px;height:40px;border-radius:50%;background:#fff;color:#06111f;display:grid;place-items:center;flex:0 0 auto}
   .socials .ic svg{width:20px;height:20px}
   .thanks{text-align:center}
-  .thanks h2{font-size:clamp(54px,8vw,96px);line-height:1.08}
+  .thanks .big{font-size:clamp(54px,8vw,96px);line-height:1.08;margin-top:0;letter-spacing:.02em;color:transparent}
   .thanks p{margin-top:14px;font-size:13px;color:var(--muted);letter-spacing:.06em}
   .cta{display:inline-flex;gap:10px;margin-top:22px;flex-wrap:wrap;justify-content:center}
   .btn{padding:11px 20px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:.2s}
@@ -614,6 +618,7 @@
 </style>
 </head>
 <body>
+<!--email_off-->
 
 <nav class="nav" aria-label="Sections">
   <ul>
@@ -656,7 +661,7 @@
   <div class="profile-grid">
     <div class="hello reveal">
       <p>Hello, I am</p>
-      <h2 class="title-font">Shams Ullah Baig</h2>
+      <p class="title-font name">Shams Ullah Baig</p>
       <div class="portrait">
         <img src="assets/shams.webp" alt="Portrait of Shams Ullah Baig" width="896" height="1195" loading="lazy" decoding="async">
         <canvas id="embers"></canvas>
@@ -664,7 +669,7 @@
     </div>
 
     <div class="about reveal">
-      <h3 class="title-font">About Me</h3>
+      <h2 class="title-font">About Shams Ullah</h2>
       <p class="lead">I'm Shams Ullah Baig, an AI Engineer &amp; Full-Stack Developer with 3+ years of building scalable web apps for clients in fintech, healthcare IT, tourism and government. I work across the whole stack, from database schema to REST APIs to responsive React UI, and I build LLM-powered products that ship: AI agents, chatbots and RAG systems with LangChain, LlamaIndex, OpenAI and Claude.</p>
 
       <h3 class="title-font" style="margin-top:22px">Tech Skills</h3>
@@ -718,7 +723,7 @@
 <section class="slide" id="projects">
   <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo.png?v=2" alt="" width="46" height="46"></a>
   <div class="proj-head reveal">
-    <h2 class="title-font metal">Recap Projects</h2>
+    <h2 class="title-font metal">AI &amp; Full-Stack Projects</h2>
     <small>LIVE IN PRODUCTION</small>
   </div>
 
@@ -809,6 +814,7 @@
     <a href="/ai-chatbot-development/"><small>Service</small><strong>AI Chatbots &amp; ChatGPT</strong><span>Website chatbots · OpenAI &amp; Claude integration · RAG</span></a>
     <a href="/hire-react-nextjs-developer/"><small>Service</small><strong>React &amp; Next.js Developer</strong><span>React · Next.js · MERN · Node.js · TypeScript</span></a>
     <a href="/tourism-website-development/"><small>Tourism</small><strong>Tourism Websites &amp; AI</strong><span>WordPress → custom · trip catalogues · AI travel agents</span></a>
+    <a href="/seo-aeo-services/"><small>Service</small><strong>SEO &amp; AEO</strong><span>Rank on Google · get cited by ChatGPT &amp; AI · schema · llms.txt</span></a>
     <a href="/web-developer-islamabad/"><small>Local</small><strong>Web Developer in Islamabad</strong><span>Websites · web apps · POS · Islamabad &amp; Rawalpindi</span></a>
     <a href="/about/"><small>Profile</small><strong>About Shams Ullah Baig</strong><span>Experience · skills · education · FAQ</span></a>
   </div>
@@ -825,7 +831,7 @@
         <div class="avatar-cap">Shams Ullah Baig<small>AI Engineer · Full-Stack</small></div>
       </div>
       <div>
-        <h3 class="title-font">Contact Me</h3>
+        <h2 class="title-font">Contact Shams Ullah</h2>
         <ul class="socials">
           <li><a href="https://github.com/shamsullah01" target="_blank" rel="noopener">
             <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg></span>
@@ -850,7 +856,7 @@
     </div>
 
     <div class="thanks reveal">
-      <h2 class="title-font metal">Thank You<br>Let's Talk</h2>
+      <p class="title-font metal big">Thank You<br>Let's Talk</p>
       <p>Open to full-time, remote and freelance work.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Hire me</a>
@@ -870,7 +876,7 @@
 <section class="slide" id="faq">
   <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo.png?v=2" alt="" width="46" height="46"></a>
   <div class="proj-head reveal">
-    <h2 class="title-font metal">FAQ</h2>
+    <h2 class="title-font metal">Frequently Asked Questions</h2>
     <small>FULL-STACK &amp; AI DEVELOPER</small>
   </div>
   <div class="faq-list">
@@ -917,7 +923,7 @@
   </div>
 </section>
 
-<footer><nav class="foot-links"><a href="/about/">About Shams Ullah Baig</a> · <a href="/hire-full-stack-developer/">Hire a full-stack developer</a> · <a href="/ai-agent-development/">AI agents &amp; chatbots</a> · <a href="/ai-chatbot-development/">AI chatbots &amp; ChatGPT</a> · <a href="/hire-react-nextjs-developer/">React &amp; Next.js developer</a> · <a href="/web-developer-islamabad/">Web developer in Islamabad</a><br><a href="/projects/agentra-ai-agents/">Agentra</a> · <a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a> · <a href="/projects/promis-product-management-system/">PROMIS</a> · <a href="/projects/ims-ai-enterprise-platform/">IMS</a> · <a href="/projects/uxl-pos-point-of-sale/">UXL POS</a> · <a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a> · <a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></nav>© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</footer>
+<footer><nav class="foot-links"><a href="/about/">About Shams Ullah Baig</a> · <a href="/hire-full-stack-developer/">Hire a full-stack developer</a> · <a href="/ai-agent-development/">AI agents &amp; chatbots</a> · <a href="/ai-chatbot-development/">AI chatbots &amp; ChatGPT</a> · <a href="/hire-react-nextjs-developer/">React &amp; Next.js developer</a> · <a href="/tourism-website-development/">Tourism websites &amp; AI</a> · <a href="/seo-aeo-services/">SEO &amp; AEO</a> · <a href="/web-developer-islamabad/">Web developer in Islamabad</a><br><a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a> · <a href="/projects/agentra-ai-agents/">Agentra</a> · <a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a> · <a href="/projects/promis-product-management-system/">PROMIS</a> · <a href="/projects/ims-ai-enterprise-platform/">IMS</a> · <a href="/projects/uxl-pos-point-of-sale/">UXL POS</a> · <a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a> · <a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></nav>© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</footer>
 
 <script>
 /* ---------- in-page links: smooth scroll, keep the URL clean (no #hash) ---------- */
@@ -985,5 +991,6 @@ document.addEventListener("keydown", e => {
 })();
 </script>
 <script src="/assets/mail.js?v=1" defer></script>
+<!--/email_off-->
 </body>
 </html>

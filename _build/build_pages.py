@@ -555,6 +555,44 @@ SERVICES = [
         ],
         "service_type": "Tourism website development",
     },
+    {
+        "slug": "seo-aeo-services",
+        "nav": "SEO & AEO",
+        "name": "SEO & AEO: Rank on Google and in AI Answers",
+        "title": "SEO & AEO Services: Rank on Google and AI | Shams Ullah Baig",
+        "desc": "SEO and AEO by Shams Ullah Baig: technical SEO, schema and llms.txt so your site ranks on Google and gets cited by ChatGPT, Perplexity and Google AI.",
+        "eyebrow": "Service · SEO & AEO",
+        "h1": "SEO & AEO: Rank on Google and in AI Answers",
+        "lead": "People now find businesses two ways: on Google, and by asking AI assistants like ChatGPT, Perplexity, Claude and Google's AI Overviews. I do both. SEO gets your pages ranking on Google; AEO (answer engine optimization) makes your business the answer AI tools quote and recommend. As a developer, I fix the code, not just the keywords.",
+        "offer_title": "What I do",
+        "offer": [
+            ("Technical SEO audit & fixes", "Titles, meta descriptions, headings, canonicals, redirects, sitemaps, robots.txt, Core Web Vitals and mobile issues, fixed in the code itself."),
+            ("Structured data (schema)", "Organization, Person, Service, Product, FAQ, Breadcrumb and tour or local business markup, so Google and AI tools understand who you are and what you offer."),
+            ("AEO for ChatGPT, Perplexity & AI Overviews", "Answer-first content, clear FAQs, llms.txt and AI-crawler access, so AI assistants can read, quote and recommend your business."),
+            ("Search Console & indexing", "Google Search Console and Bing Webmaster setup, IndexNow, and fixing errors like 404s, duplicate canonicals and pages not indexed."),
+            ("Content that answers questions", "Service pages, case studies and FAQs written around what your customers actually search and ask AI."),
+            ("SEO-safe site migrations", "Moving from WordPress or to a new domain with 301 redirects and canonicals, so rankings carry over."),
+        ],
+        "stack": ["Technical SEO", "AEO", "GEO", "Schema.org / JSON-LD", "llms.txt", "Google Search Console", "Bing Webmaster Tools", "IndexNow", "Core Web Vitals", "Next.js", "React", "Cloudflare"],
+        "process": [
+            ("Audit", "I crawl your site and check Search Console, then list every issue by impact: what is stopping you ranking or being quoted by AI."),
+            ("Fix the foundations", "Technical fixes, redirects, speed and structured data, done directly in your site's code."),
+            ("Answer-first content", "Service pages and FAQs that answer real questions in a way Google snippets and AI assistants can quote."),
+            ("Index & monitor", "Submit to Google and Bing, request indexing, fix new Search Console issues and track progress."),
+        ],
+        "projects": ["exploria-pakistan-tour-operator-website", "elham-asia-tour-operator-website", "evraah-ev-charger-locator", "agentra-ai-agents"],
+        "faq": [
+            ("What is AEO (answer engine optimization)?", "AEO is optimizing a website so AI answer engines such as ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews can find, understand and quote it. It uses clear answer-first content, FAQs, structured data, llms.txt and open access for AI crawlers. It is also called GEO (generative engine optimization)."),
+            ("What is the difference between SEO and AEO?", "SEO aims to rank your pages in Google's list of results. AEO aims to make your business the answer an AI assistant gives or cites. They overlap: a fast, well-structured site with clear content helps both, so I work on them together."),
+            ("How do I get my business recommended by ChatGPT?", "Make sure AI crawlers are allowed in robots.txt, publish clear pages that state who you are, what you do and where, add FAQs that answer real customer questions, add structured data and an llms.txt file, and be mentioned consistently on other sites. I set up all of the on-site parts."),
+            ("Can you fix Google Search Console errors?", "Yes. I fix 404s, redirect chains, duplicate or wrong canonicals, pages crawled but not indexed, sitemap problems and Cloudflare-related issues, then validate the fixes in Search Console."),
+            ("Do you do SEO for WordPress or only custom sites?", "Both. I can optimize an existing WordPress site, or move it to a faster custom-coded site, as I did for Exploria.pk, without losing rankings."),
+            ("How long does SEO take to show results?", "Technical fixes are often picked up within days to weeks once pages are re-crawled. Ranking for competitive searches usually takes a few months and depends on your competition and content. Anyone who guarantees the number one spot is not being honest."),
+            ("What does this portfolio show about your SEO work?", "This site itself: answer-first pages, FAQ and Person schema, llms.txt for AI assistants, IndexNow, and Search Console fixes. The Exploria.pk rebuild also shipped with an SEO-ready structure and an llms.txt guide for AI assistants."),
+            ("How do I start?", f"Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> or message me on <a href=\"{WHATSAPP}\">WhatsApp</a> with your website link, and I'll send you the top issues I find."),
+        ],
+        "service_type": "Search engine optimization and answer engine optimization",
+    },
 ]
 
 PROJ = {p["slug"]: p for p in PROJECTS}
@@ -606,6 +644,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 </script>
 </head>
 <body>
+<!--email_off-->
 """
 
 
@@ -663,6 +702,7 @@ def footer():
   <p class="copy">© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</p>
 </footer>
 <script src="/assets/mail.js?v=1" defer></script>
+<!--/email_off-->
 </body>
 </html>
 """

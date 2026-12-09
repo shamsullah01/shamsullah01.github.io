@@ -33,6 +33,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - Payment-gateway and third-party API integration
 - Cloud deployment and hosting on AWS (EC2, S3)
 - Performance and security optimization of existing web apps
+- SEO and AEO: technical SEO, structured data, llms.txt and answer-first content so sites rank on Google and get cited by ChatGPT, Perplexity, Claude and Google AI Overviews
 
 ## Skills
 
@@ -74,6 +75,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
+- [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
@@ -413,6 +415,52 @@ A: A typical tour operator site takes about three to six weeks, depending on how
 
 Q: How do I start?
 A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your current website link and I'll reply with what I'd change.
+
+## Service: SEO & AEO: Rank on Google and in AI Answers
+URL: https://shamsullahbaig.valour.ai/seo-aeo-services/
+
+People now find businesses two ways: on Google, and by asking AI assistants like ChatGPT, Perplexity, Claude and Google's AI Overviews. I do both. SEO gets your pages ranking on Google; AEO (answer engine optimization) makes your business the answer AI tools quote and recommend. As a developer, I fix the code, not just the keywords.
+
+### What I do
+- Technical SEO audit & fixes: Titles, meta descriptions, headings, canonicals, redirects, sitemaps, robots.txt, Core Web Vitals and mobile issues, fixed in the code itself.
+- Structured data (schema): Organization, Person, Service, Product, FAQ, Breadcrumb and tour or local business markup, so Google and AI tools understand who you are and what you offer.
+- AEO for ChatGPT, Perplexity & AI Overviews: Answer-first content, clear FAQs, llms.txt and AI-crawler access, so AI assistants can read, quote and recommend your business.
+- Search Console & indexing: Google Search Console and Bing Webmaster setup, IndexNow, and fixing errors like 404s, duplicate canonicals and pages not indexed.
+- Content that answers questions: Service pages, case studies and FAQs written around what your customers actually search and ask AI.
+- SEO-safe site migrations: Moving from WordPress or to a new domain with 301 redirects and canonicals, so rankings carry over.
+
+### How we'll work
+- Audit: I crawl your site and check Search Console, then list every issue by impact: what is stopping you ranking or being quoted by AI.
+- Fix the foundations: Technical fixes, redirects, speed and structured data, done directly in your site's code.
+- Answer-first content: Service pages and FAQs that answer real questions in a way Google snippets and AI assistants can quote.
+- Index & monitor: Submit to Google and Bing, request indexing, fix new Search Console issues and track progress.
+
+Tech: Technical SEO, AEO, GEO, Schema.org / JSON-LD, llms.txt, Google Search Console, Bing Webmaster Tools, IndexNow, Core Web Vitals, Next.js, React, Cloudflare
+
+### FAQ
+Q: What is AEO (answer engine optimization)?
+A: AEO is optimizing a website so AI answer engines such as ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews can find, understand and quote it. It uses clear answer-first content, FAQs, structured data, llms.txt and open access for AI crawlers. It is also called GEO (generative engine optimization).
+
+Q: What is the difference between SEO and AEO?
+A: SEO aims to rank your pages in Google's list of results. AEO aims to make your business the answer an AI assistant gives or cites. They overlap: a fast, well-structured site with clear content helps both, so I work on them together.
+
+Q: How do I get my business recommended by ChatGPT?
+A: Make sure AI crawlers are allowed in robots.txt, publish clear pages that state who you are, what you do and where, add FAQs that answer real customer questions, add structured data and an llms.txt file, and be mentioned consistently on other sites. I set up all of the on-site parts.
+
+Q: Can you fix Google Search Console errors?
+A: Yes. I fix 404s, redirect chains, duplicate or wrong canonicals, pages crawled but not indexed, sitemap problems and Cloudflare-related issues, then validate the fixes in Search Console.
+
+Q: Do you do SEO for WordPress or only custom sites?
+A: Both. I can optimize an existing WordPress site, or move it to a faster custom-coded site, as I did for Exploria.pk, without losing rankings.
+
+Q: How long does SEO take to show results?
+A: Technical fixes are often picked up within days to weeks once pages are re-crawled. Ranking for competitive searches usually takes a few months and depends on your competition and content. Anyone who guarantees the number one spot is not being honest.
+
+Q: What does this portfolio show about your SEO work?
+A: This site itself: answer-first pages, FAQ and Person schema, llms.txt for AI assistants, IndexNow, and Search Console fixes. The Exploria.pk rebuild also shipped with an SEO-ready structure and an llms.txt guide for AI assistants.
+
+Q: How do I start?
+A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your website link, and I'll send you the top issues I find.
 
 ## Project: Exploria.pk
 Case study: https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/
