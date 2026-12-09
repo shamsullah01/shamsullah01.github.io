@@ -16,13 +16,13 @@
 <meta property="og:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
 <meta property="og:description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/">
-<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
-<meta property="og:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg">
+<meta property="og:image:alt" content="A laptop showing charts and reports on a desk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
 <meta name="twitter:description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
-<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
-<meta name="twitter:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg">
+<meta name="twitter:image:alt" content="A laptop showing charts and reports on a desk">
 <meta name="twitter:site" content="@Shamsullah999">
 <meta name="twitter:creator" content="@Shamsullah999">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,9 +47,31 @@
       "abstract": "“Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare's Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in \u003c!--email_off--> comments.",
       "url": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
-      "image": "https://shamsullahbaig.valour.ai/assets/og.jpg",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg",
+          "width": 960,
+          "height": 504,
+          "caption": "A laptop showing charts and reports on a desk",
+          "creditText": "Marc Chouinard / StockSnap",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "acquireLicensePage": "https://stocksnap.io/photo/macbook-laptop-DUAHA1V312"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404-diagram.svg",
+          "width": 960,
+          "height": 540,
+          "caption": "Search Console issues and their fixes",
+          "creator": {
+            "@id": "https://shamsullahbaig.valour.ai/#person"
+          },
+          "creditText": "Shams Ullah Baig"
+        }
+      ],
       "datePublished": "2026-12-09T09:00:00+05:00",
-      "dateModified": "2026-12-09T15:13:15+05:00",
+      "dateModified": "2026-12-09T15:57:13+05:00",
       "inLanguage": "en",
       "keywords": "Technical SEO, Search Console, Cloudflare",
       "wordCount": 520,
@@ -174,10 +196,13 @@
   <div class="grid">
     <article class="content">
       <p class="summary"><strong>Short answer:</strong> “Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare&#x27;s Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in &lt;!--email_off--&gt; comments.</p>
+      <figure class="post-photo"><picture><source srcset="/assets/blog/fix-search-console-canonical-cloudflare-404.webp" type="image/webp"><img src="/assets/blog/fix-search-console-canonical-cloudflare-404.jpg" alt="A laptop showing charts and reports on a desk" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/macbook-laptop-DUAHA1V312" rel="nofollow noopener" target="_blank">Marc Chouinard / StockSnap</a> (CC0)</figcaption></figure>
       <p>I hit both of these on this portfolio after moving it from <code>shamsullah01.github.io</code> to a custom domain behind Cloudflare. Here is what caused them and how I fixed them.</p>
 
 <h2>What does "Duplicate, Google chose different canonical than user" mean?</h2>
 <p>Your page says, through <code>&lt;link rel="canonical"&gt;</code>, "this URL is the original". Google looked at the signals (redirects, internal links, sitemaps, which version it saw first, content similarity) and decided another URL is the original instead. Google then indexes its choice and leaves yours out.</p>
+
+<figure class="post-diagram"><a href="/assets/blog/fix-search-console-canonical-cloudflare-404-diagram.svg" target="_blank"><img src="/assets/blog/fix-search-console-canonical-cloudflare-404-diagram.svg" alt="Diagram: Search Console issues and their fixes. Duplicate canonical: Google chose different canonical than user, Old domain, http or www versions still live, 301 every version to one URL; align canonicals, sitemap, links; 404 email-protection: 404 on /cdn-cgi/l/email-protection, Cloudflare Email Obfuscation links, Wrap pages in email_off or turn the feature off; Redirects to http://: Redirects point to http, not https, Cloudflare SSL set to Flexible, Set SSL to Full and enable Always Use HTTPS." width="960" height="540" loading="lazy" decoding="async"></a><figcaption>Search Console issues and their fixes</figcaption></figure>
 
 <h2>Common causes</h2>
 <ul>

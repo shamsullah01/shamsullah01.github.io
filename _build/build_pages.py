@@ -18,6 +18,8 @@ NOW = datetime.now(timezone(timedelta(hours=5))).replace(microsecond=0).isoforma
 PERSON_ID = f"{SITE}/#person"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blog_posts import POSTS  # noqa: E402
+from blog_images import PHOTOS  # noqa: E402
+import blog_diagrams  # noqa: E402
 EMAIL = "shamsullahbaig999@gmail.com"
 WHATSAPP = "https://wa.me/923179292371"
 LINKEDIN = "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/"
@@ -809,7 +811,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 <script type="application/ld+json">
 {ld_json}
 </script>
@@ -1389,8 +1391,53 @@ def related_posts_box(service_slug):
     return f'<div class="box"><h2>Related articles</h2><ul class="links">{items}</ul></div>'
 
 
+CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
+
+
+def picture(slug, alt, eager=False):
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<picture><source srcset="/assets/blog/{slug}.webp" type="image/webp">'
+            f'<img src="/assets/blog/{slug}.jpg" alt="{escape(alt)}" width="960" height="504" {load} decoding="async"></picture>')
+
+
+def photo_figure(slug):
+    alt, creator, src = PHOTOS[slug]
+    return (f'<figure class="post-photo">{picture(slug, alt, eager=True)}'
+            f'<figcaption>Photo: <a href="{src}" rel="nofollow noopener" target="_blank">{escape(creator)} / StockSnap</a> (CC0)</figcaption></figure>')
+
+
+def diagram_figure(slug):
+    d = blog_diagrams.DIAGRAMS[slug]
+    return (f'<figure class="post-diagram"><a href="/assets/blog/{slug}-diagram.svg" target="_blank">'
+            f'<img src="/assets/blog/{slug}-diagram.svg" alt="{escape(blog_diagrams.alt(slug))}" width="960" height="540" loading="lazy" decoding="async"></a>'
+            f'<figcaption>{escape(d["title"])}</figcaption></figure>')
+
+
+def with_diagram(slug, body):
+    """Insert the diagram just before the article's second H2 (or at the end)."""
+    body = body.strip()
+    if slug not in blog_diagrams.DIAGRAMS:
+        return body
+    i = body.find("<h2>", body.find("<h2>") + 1)
+    fig = diagram_figure(slug)
+    return body + "\n" + fig if i < 0 else body[:i] + fig + "\n\n" + body[i:]
+
+
+def post_images_ld(x):
+    slug, imgs = x["slug"], []
+    if slug in PHOTOS:
+        alt, creator, src = PHOTOS[slug]
+        imgs.append({"@type": "ImageObject", "url": f"{SITE}/assets/blog/{slug}.jpg", "width": 960, "height": 504,
+                     "caption": alt, "creditText": f"{creator} / StockSnap", "license": CC0, "acquireLicensePage": src})
+    if slug in blog_diagrams.DIAGRAMS:
+        imgs.append({"@type": "ImageObject", "url": f"{SITE}/assets/blog/{slug}-diagram.svg", "width": 960, "height": 540,
+                     "caption": blog_diagrams.DIAGRAMS[slug]["title"], "creator": {"@id": PERSON_ID}, "creditText": "Shams Ullah Baig"})
+    return imgs or f"{SITE}/assets/og.jpg"
+
+
 def post_card(x):
-    return (f'<a class="post" href="/blog/{x["slug"]}/"><small>{nice_date(x["date"])} · {" · ".join(escape(t) for t in x["tags"])}</small>'
+    thumb = picture(x["slug"], PHOTOS[x["slug"]][0]) if x["slug"] in PHOTOS else ""
+    return (f'<a class="post" href="/blog/{x["slug"]}/">{thumb}<small>{nice_date(x["date"])} · {" · ".join(escape(t) for t in x["tags"])}</small>'
             f'<strong>{escape(x["h1"])}</strong><span>{escape(x["desc"])}</span></a>')
 
 
@@ -1410,7 +1457,7 @@ def post_page(x):
                 "abstract": x["answer"],
                 "url": f"{SITE}{path}",
                 "mainEntityOfPage": f"{SITE}{path}",
-                "image": f"{SITE}/assets/og.jpg",
+                "image": post_images_ld(x),
                 "datePublished": f"{x['date']}T09:00:00+05:00",
                 "dateModified": NOW,
                 "inLanguage": "en",
@@ -1448,7 +1495,8 @@ def post_page(x):
   <div class="grid">
     <article class="content">
       <p class="summary"><strong>Short answer:</strong> {escape(x["answer"])}</p>
-      {x["body"].strip()}
+      {photo_figure(x["slug"]) if x["slug"] in PHOTOS else ""}
+      {with_diagram(x["slug"], x["body"])}
       <h2>FAQ</h2>
       {faqs}
       <p>Need help with this? See my <a href="/{svc["slug"]}/">{escape(svc["name"])}</a> service, or <a href="/#contact">get in touch</a>.</p>
@@ -1471,7 +1519,9 @@ def post_page(x):
   </div>
 </main>
 """
-    return write(path, head(x["title"], x["desc"], path, f"{SITE}/assets/og.jpg", ld, og_type="article")
+    og_img = f"{SITE}/assets/blog/{x['slug']}.jpg" if x["slug"] in PHOTOS else f"{SITE}/assets/og.jpg"
+    og_alt = PHOTOS[x["slug"]][0] if x["slug"] in PHOTOS else "Shams Ullah Baig, Full-Stack Developer and AI Engineer"
+    return write(path, head(x["title"], x["desc"], path, og_img, ld, og_type="article", image_alt=og_alt)
                  .replace("</head>", f'<meta property="article:published_time" content="{x["date"]}T09:00:00+05:00">\n'
                                      f'<meta property="article:author" content="{SITE}/about/">\n</head>', 1)
                  + body + footer())
@@ -1633,6 +1683,7 @@ def sitemap(paths):
 
 
 if __name__ == "__main__":
+    blog_diagrams.write_all()
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
                + [blog_index()] + [post_page(x) for x in POSTS])
     sync_home_posts()

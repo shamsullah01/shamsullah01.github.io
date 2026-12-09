@@ -16,13 +16,13 @@
 <meta property="og:title" content="How to Move a Website to a New Domain Without Losing SEO">
 <meta property="og:description" content="Step-by-step domain migration checklist: 301 redirects, canonicals, sitemaps, Search Console Change of Address, and what to expect in the weeks after.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/">
-<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
-<meta property="og:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/change-domain-without-losing-seo.jpg">
+<meta property="og:image:alt" content="A person packing cardboard boxes in an office">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to Move a Website to a New Domain Without Losing SEO">
 <meta name="twitter:description" content="Step-by-step domain migration checklist: 301 redirects, canonicals, sitemaps, Search Console Change of Address, and what to expect in the weeks after.">
-<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
-<meta name="twitter:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/change-domain-without-losing-seo.jpg">
+<meta name="twitter:image:alt" content="A person packing cardboard boxes in an office">
 <meta name="twitter:site" content="@Shamsullah999">
 <meta name="twitter:creator" content="@Shamsullah999">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,9 +47,31 @@
       "abstract": "To change domains without losing SEO, keep the same pages and URL paths where possible, 301-redirect every old URL to its exact new equivalent, update canonicals, internal links, sitemaps and structured data to the new domain, verify both domains in Google Search Console and use the Change of Address tool, then submit the new sitemap and monitor indexing. Keep the redirects in place for at least a year. Some short-term ranking movement is normal while Google processes the move.",
       "url": "https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/",
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/",
-      "image": "https://shamsullahbaig.valour.ai/assets/og.jpg",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/change-domain-without-losing-seo.jpg",
+          "width": 960,
+          "height": 504,
+          "caption": "A person packing cardboard boxes in an office",
+          "creditText": "Bench Accounting / StockSnap",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "acquireLicensePage": "https://stocksnap.io/photo/box-boxes-WP1KHDXGOY"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/change-domain-without-losing-seo-diagram.svg",
+          "width": 960,
+          "height": 540,
+          "caption": "Changing domain without losing SEO",
+          "creator": {
+            "@id": "https://shamsullahbaig.valour.ai/#person"
+          },
+          "creditText": "Shams Ullah Baig"
+        }
+      ],
       "datePublished": "2026-12-09T09:00:00+05:00",
-      "dateModified": "2026-12-09T15:13:15+05:00",
+      "dateModified": "2026-12-09T15:57:13+05:00",
       "inLanguage": "en",
       "keywords": "Technical SEO, Migration, Search Console",
       "wordCount": 457,
@@ -174,6 +196,7 @@
   <div class="grid">
     <article class="content">
       <p class="summary"><strong>Short answer:</strong> To change domains without losing SEO, keep the same pages and URL paths where possible, 301-redirect every old URL to its exact new equivalent, update canonicals, internal links, sitemaps and structured data to the new domain, verify both domains in Google Search Console and use the Change of Address tool, then submit the new sitemap and monitor indexing. Keep the redirects in place for at least a year. Some short-term ranking movement is normal while Google processes the move.</p>
+      <figure class="post-photo"><picture><source srcset="/assets/blog/change-domain-without-losing-seo.webp" type="image/webp"><img src="/assets/blog/change-domain-without-losing-seo.jpg" alt="A person packing cardboard boxes in an office" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/box-boxes-WP1KHDXGOY" rel="nofollow noopener" target="_blank">Bench Accounting / StockSnap</a> (CC0)</figcaption></figure>
       <p>I moved this portfolio from <code>shamsullah01.github.io</code> to a custom domain. These are the steps, plus the Search Console issues that appeared afterwards and how I dealt with them.</p>
 
 <h2>Before the move</h2>
@@ -183,6 +206,8 @@
 <li><strong>Verify the new domain</strong> in Google Search Console and Bing Webmaster Tools before switching.</li>
 <li><strong>Note your current traffic</strong> and top queries so you can compare afterwards.</li>
 </ol>
+
+<figure class="post-diagram"><a href="/assets/blog/change-domain-without-losing-seo-diagram.svg" target="_blank"><img src="/assets/blog/change-domain-without-losing-seo-diagram.svg" alt="Diagram: Changing domain without losing SEO. 1. Before: List every old URL, Map each old URL to its new URL, Verify the new domain in Search Console, Record current traffic and queries; 2. During: 301 redirect page to page, Update canonicals and internal links, Publish a new-domain sitemap, One HTTPS version, no chains; 3. After: Use Change of Address, Submit sitemap, request indexing, Update profiles and directories, Keep redirects a year or more." width="960" height="540" loading="lazy" decoding="async"></a><figcaption>Changing domain without losing SEO</figcaption></figure>
 
 <h2>During the move</h2>
 <ol>
