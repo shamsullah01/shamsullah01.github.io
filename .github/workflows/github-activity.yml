@@ -1,0 +1,47 @@
+# Weekly refresh of the GitHub contribution graph on the homepage (index.html,
+# between <!-- GITHUB:START --> and <!-- GITHUB:END -->). Commits only when the
+# graph actually changed, then asks GitHub Pages to rebuild.
+name: Refresh GitHub graph
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # Mondays 03:00 UTC (08:00 Pakistan time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: github-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate graph
+        run: python3 _build/github_activity.py
+      - name: Commit and push if changed
+        id: commit
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "Graph unchanged, nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          total=$(grep -o '<span>[0-9,]*</span>' index.html | head -1 | sed 's/<[^>]*>//g')
+          git commit -am "Weekly refresh of GitHub contribution graph (${total} contributions)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the next push will deploy it."
