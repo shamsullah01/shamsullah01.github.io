@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Search Console vs Google Analytics: What&#x27;s the Difference?</title>
+<meta name="description" content="Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.">
+<meta name="author" content="Shams Ullah Baig">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#03070d">
+<link rel="canonical" href="https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/">
+<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="https://shamsullahbaig.valour.ai/llms.txt">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Shams Ullah Baig">
+<meta property="og:title" content="Google Search Console vs Google Analytics: What&#x27;s the Difference?">
+<meta property="og:description" content="Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.">
+<meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
+<meta property="og:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google Search Console vs Google Analytics: What&#x27;s the Difference?">
+<meta name="twitter:description" content="Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
+<meta name="twitter:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:site" content="@Shamsullah999">
+<meta name="twitter:creator" content="@Shamsullah999">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/#post",
+      "headline": "Google Search Console vs Google Analytics: What Is the Difference?",
+      "name": "Google Search Console vs Google Analytics: What's the Difference?",
+      "description": "Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.",
+      "abstract": "Google Search Console shows how your site performs in Google Search before anyone clicks: which queries show your pages, impressions, clicks, average position, and indexing or technical problems. Google Analytics (GA4) shows what people do after they arrive from any source: pages viewed, engagement, conversions and where they came from. You need both, and you can link them.",
+      "url": "https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/",
+      "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/",
+      "image": "https://shamsullahbaig.valour.ai/assets/og.jpg",
+      "datePublished": "2026-12-09T09:00:00+05:00",
+      "dateModified": "2026-12-09T14:52:58+05:00",
+      "inLanguage": "en",
+      "keywords": "SEO, Search Console, Analytics",
+      "wordCount": 436,
+      "author": {
+        "@id": "https://shamsullahbaig.valour.ai/#person",
+        "@type": "Person",
+        "name": "Shams Ullah Baig",
+        "url": "https://shamsullahbaig.valour.ai/about/"
+      },
+      "publisher": {
+        "@id": "https://shamsullahbaig.valour.ai/#person"
+      },
+      "isPartOf": {
+        "@id": "https://shamsullahbaig.valour.ai/blog/#blog"
+      },
+      "about": {
+        "@id": "https://shamsullahbaig.valour.ai/seo-aeo-services/#service"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need both Google Search Console and Google Analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, ideally. Search Console shows how you perform in Google Search and what to fix; Analytics shows what visitors from every source do on your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Google Search Console free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Search Console and the standard version of Google Analytics 4 are both free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are clicks in Search Console higher than sessions in Analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Analytics misses visitors who block tracking, decline consent or leave before the tag loads, and the two tools count differently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Google Analytics show which keywords people searched?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only after you link Search Console to GA4; Analytics alone does not see Google search queries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you set up Search Console and Analytics for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, including fixing the issues they report. See my SEO and AEO services."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shamsullahbaig.valour.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shamsullahbaig.valour.ai/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google Search Console vs Google Analytics: What Is the Difference?",
+          "item": "https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta property="article:published_time" content="2026-12-09T09:00:00+05:00">
+<meta property="article:author" content="https://shamsullahbaig.valour.ai/about/">
+</head>
+<body>
+<!--email_off-->
+<nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/hire-full-stack-developer/">Full-Stack</a></li>
+      <li><a href="/ai-agent-development/">AI Agents</a></li>
+      <li><a href="/blog/" class="active">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+  <section class="slide hero-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">Google Search Console vs Google Analytics: What Is the Difference?</span></nav>
+    <div class="hero">
+    <span class="eyebrow">SEO · Search Console · Analytics</span>
+    <h1 class="title-font metal post-title">Google Search Console vs Google Analytics: What Is the Difference?</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="2026-12-09">9 December 2026</time> · 2 min read</p>
+  </div>
+  </section>
+  <section class="slide body-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
+
+  <div class="grid">
+    <article class="content">
+      <p class="summary"><strong>Short answer:</strong> Google Search Console shows how your site performs in Google Search before anyone clicks: which queries show your pages, impressions, clicks, average position, and indexing or technical problems. Google Analytics (GA4) shows what people do after they arrive from any source: pages viewed, engagement, conversions and where they came from. You need both, and you can link them.</p>
+      <h2>What does Google Search Console show?</h2>
+<ul>
+<li>The search queries your pages appear for, with impressions, clicks, click-through rate and average position.</li>
+<li>Which pages are indexed, which are not, and why.</li>
+<li>Errors and warnings: 404s, redirects, canonical choices, structured-data problems and Core Web Vitals.</li>
+<li>Sitemaps, URL inspection and requests to index a page.</li>
+<li>Sites linking to you.</li>
+</ul>
+<p>It only covers Google Search, including Discover and News, and keeps 16 months of performance data.</p>
+
+<h2>What does Google Analytics show?</h2>
+<ul>
+<li>All visits from every channel: search, social, email, ads, referrals and AI assistants such as ChatGPT.</li>
+<li>What visitors do: pages viewed, engagement time, scrolls, clicks and conversions such as form submissions.</li>
+<li>Who they are in aggregate: country, device and new or returning.</li>
+</ul>
+<p>It needs a tracking tag on your site and, in many regions, a consent banner.</p>
+
+<h2>Search Console vs Analytics at a glance</h2>
+<ul>
+<li><strong>Question it answers.</strong> Search Console: "How does Google see my site?" Analytics: "What do visitors do on my site?"</li>
+<li><strong>Before or after the click.</strong> Search Console: before. Analytics: after.</li>
+<li><strong>Sources.</strong> Search Console: Google Search only. Analytics: every source.</li>
+<li><strong>Setup.</strong> Search Console: verify ownership (DNS or file). Analytics: install a tag.</li>
+<li><strong>Fixes.</strong> Search Console tells you what to fix for SEO. Analytics tells you which pages convert.</li>
+</ul>
+
+<h2>Why don't the numbers match?</h2>
+<p>Search Console counts clicks from Google Search; Analytics counts sessions where its tag loaded and the visitor allowed tracking. Ad blockers, consent choices, visitors who leave before the page loads, time zones and different counting rules all make Analytics lower. Use each tool for what it is good at instead of reconciling them exactly.</p>
+
+<h2>How do I link Search Console to Google Analytics?</h2>
+<ol>
+<li>In GA4, go to Admin, then Product links, then Search Console links.</li>
+<li>Choose your Search Console property and the web data stream, then submit.</li>
+<li>Publish the Search Console reports in GA4's report library to see queries next to engagement data.</li>
+</ol>
+
+<h2>Which one should I set up first?</h2>
+<p>Search Console. It is free, needs no tracking code, and tells you whether Google can index your site at all. Add Analytics as soon as you want to know which pages bring enquiries, and use it to <a href="/blog/how-to-measure-aeo-geo-success/">track visits from AI assistants</a>. If Search Console is showing errors, see <a href="/blog/fix-search-console-canonical-cloudflare-404/">how to fix common Search Console issues</a>.</p>
+      <h2>FAQ</h2>
+      <details class="faq" open><summary><h3>Do I need both Google Search Console and Google Analytics?</h3></summary><p>Yes, ideally. Search Console shows how you perform in Google Search and what to fix; Analytics shows what visitors from every source do on your site.</p></details><details class="faq"><summary><h3>Is Google Search Console free?</h3></summary><p>Yes. Search Console and the standard version of Google Analytics 4 are both free.</p></details><details class="faq"><summary><h3>Why are clicks in Search Console higher than sessions in Analytics?</h3></summary><p>Analytics misses visitors who block tracking, decline consent or leave before the tag loads, and the two tools count differently.</p></details><details class="faq"><summary><h3>Can Google Analytics show which keywords people searched?</h3></summary><p>Only after you link Search Console to GA4; Analytics alone does not see Google search queries.</p></details><details class="faq"><summary><h3>Can you set up Search Console and Analytics for me?</h3></summary><p>Yes, including fixing the issues they report. See my <a href="/seo-aeo-services/">SEO and AEO services</a>.</p></details>
+      <p>Need help with this? See my <a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a> service, or <a href="/#contact">get in touch</a>.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>About the author</h2>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Email me</a>
+      </div>
+      <div class="box">
+        <h2>Related service</h2>
+        <p><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></p>
+      </div>
+      <div class="box">
+        <h2>More articles</h2>
+        <ul class="links"><li><a href="/blog/what-is-aeo-answer-engine-optimization/">What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?</a></li><li><a href="/blog/what-is-llms-txt/">What Is llms.txt, and Does Your Website Need One?</a></li><li><a href="/blog/wordpress-vs-custom-website-tour-operators/">WordPress vs a Custom Website for Tour Operators: Which Is Better?</a></li></ul>
+      </div>
+    </aside>
+  </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div>
+      <h2>Shams Ullah Baig</h2>
+      <p>Full-Stack Developer &amp; AI Engineer in Islamabad, Pakistan. Available for remote, freelance and full-time work.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+<li><a href="/hire-full-stack-developer/">Full-Stack Web Development</a></li><li><a href="/web-developer-islamabad/">Web Developer in Islamabad &amp; Rawalpindi</a></li><li><a href="/hire-react-nextjs-developer/">React, Next.js &amp; Node.js Development</a></li><li><a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a></li><li><a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a></li><li><a href="/tourism-website-development/">Tourism Websites &amp; AI Agents for Tour Operators</a></li><li><a href="/mobile-app-development/">Android &amp; iOS App Development</a></li><li><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></li>
+        <li><a href="/about/">About Shams Ullah Baig</a></li>
+        <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Projects</h2>
+      <ul><li><a href="/projects/levelupskills-ai-learning-platform/">LevelUp</a></li><li><a href="/projects/ismaili-books-digital-library/">Ismaili Books</a></li><li><a href="/projects/exploria-pakistan-tour-operator-website/">Exploria</a></li><li><a href="/projects/agentra-ai-agents/">Agentra</a></li><li><a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a></li><li><a href="/projects/promis-product-management-system/">PROMIS</a></li><li><a href="/projects/ims-ai-enterprise-platform/">IMS</a></li><li><a href="/projects/uxl-pos-point-of-sale/">UXL POS</a></li><li><a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a></li><li><a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></li></ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:shamsullahbaig999@gmail.com">shamsullahbaig999@gmail.com</a></li>
+        <li><a href="https://wa.me/923179292371" target="_blank" rel="noopener">WhatsApp +92 317 929 2371</a></li>
+        <li><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/shamsullah01" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/Shamsullah999" target="_blank" rel="noopener">X (Twitter)</a></li>
+        <li><a href="https://www.instagram.com/shams_ullah01/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</p>
+</footer>
+<script src="/assets/mail.js?v=1" defer></script>
+<!--/email_off-->
+</body>
+</html>

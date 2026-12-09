@@ -106,6 +106,13 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [How to Move Your Website to a New Domain Without Losing SEO](https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/): Step-by-step domain migration checklist: 301 redirects, canonicals, sitemaps, Search Console Change of Address, and what to expect in the weeks after.
 - [Next.js vs React for a Business Website: Which Should You Choose?](https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/): Next.js vs React for a business website or web app: SEO, speed, hosting and cost compared, with a simple rule for which to choose.
 - [How Tour Operators Can Use AI Agents to Answer Travellers 24/7](https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/): How tour operators can use AI agents on their website and WhatsApp to answer traveller questions, recommend trips and capture enquiries around the clock.
+- [GEO vs AEO vs SEO (and AIO): What Is the Difference?](https://shamsullahbaig.valour.ai/blog/geo-vs-aeo-vs-seo/): GEO vs AEO vs SEO vs AIO explained in plain English: what each term means, how they overlap, and which one your business should work on first.
+- [AEO Strategy: A Step-by-Step Plan and Best Practices](https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/): A practical AEO strategy: 7 steps and current best practices to get your business cited by ChatGPT, Perplexity and Google AI Overviews.
+- [Keyword Research for AEO: How to Find the Questions AI Answers](https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/): How to do keyword research for AEO and GEO: find the questions people ask AI, choose winnable ones with Semrush-style filters, and map them to pages.
+- [How to Measure AEO and GEO Success: 6 Metrics That Matter](https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/): How to measure AEO and GEO: AI referral traffic, citations, share of voice, branded search and Search Console signals, with free ways to track each.
+- [What Is an SEO Audit? A Free 25-Point Checklist](https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/): What an SEO audit is, what it checks, how long it takes and what it costs, plus a free 25-point checklist you can run on your site with free tools.
+- [Google Search Console vs Google Analytics: What Is the Difference?](https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/): Search Console shows how Google Search sees your site; Analytics shows what visitors do on it. What each measures, why numbers differ, and how to link them.
+- [Types of AI Agents, Explained with Business Examples](https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/): The 5 classic types of AI agents, how modern LLM agents work, agentic AI vs AI agents, and which agents businesses actually use, with examples.
 
 ## Optional
 
@@ -322,6 +329,12 @@ I'm an AI engineer who builds AI agents trained on your own documents. They answ
 Tech: OpenAI, Claude, LangChain, LlamaIndex, RAG, Pinecone, FAISS, Chroma, AI Agents, Prompt Engineering, Python, Node.js, NestJS, Next.js, React, TypeScript, AWS, Azure, Docker
 
 ### FAQ
+Q: What are AI agent development services?
+A: Designing, building and running AI agents for a business: deciding what the agent should do, training it on your documents, connecting it to your tools such as calendar and CRM, testing it on real questions and improving it after launch.
+
+Q: Do you offer agentic AI development?
+A: Yes. I build agentic AI systems that plan multi-step tasks, call tools and APIs, and check their own results, with a person in the loop for anything risky. See types of AI agents.
+
 Q: What does an AI engineer like you actually build?
 A: AI agents and chatbots that work on top of large language models, trained on a business's own information, plus the full-stack software around them: the chat interface, the API, integrations with calendars and CRMs, and deployment.
 
@@ -443,7 +456,7 @@ URL: https://shamsullahbaig.valour.ai/mobile-app-development/
 I build mobile apps for Android and iOS together with the back end, APIs and web platform behind them, and take them all the way to Google Play and the App Store. I launched the LevelUp Android and iOS apps for LevelUpSkills.io, an AI-powered learning platform.
 
 ### What I build
-- Android & iOS apps: One product on both platforms, so your users get the same experience on any phone.
+- Custom iOS & Android apps: One custom app on both platforms, so your users get the same experience on any phone.
 - App + web platform: A mobile app that shares accounts, data and APIs with your website or web app, like LevelUp.
 - Back end & APIs: Node.js and NestJS APIs, authentication, databases and cloud hosting behind the app.
 - AI features: AI chat, recommendations and personalized content inside the app, using OpenAI or Claude.
@@ -461,6 +474,12 @@ Tech: Android, iOS, Cross-platform apps, React, TypeScript, Node.js, NestJS, RES
 ### FAQ
 Q: Do you build apps for both Android and iOS?
 A: Yes. I build apps for both platforms and publish them to Google Play and the App Store, as I did for LevelUpSkills.io.
+
+Q: Do you offer custom iOS app development services?
+A: Yes. I build custom iOS apps together with the Android version, the back end and the App Store listing, from first version to updates after launch.
+
+Q: Are you a mobile app development company?
+A: I'm an independent full-stack developer, so you work directly with the person building your app, its back end and its web platform, without agency layers. For larger projects I can bring in designers and testers.
 
 Q: Do I need separate Android and iOS apps?
 A: Usually not. A cross-platform app shares most of its code between Android and iOS, which saves time and cost and keeps both versions in step.
@@ -507,6 +526,15 @@ Tech: Technical SEO, AEO, GEO, Schema.org / JSON-LD, llms.txt, Google Search Con
 ### FAQ
 Q: What is AEO (answer engine optimization)?
 A: AEO is optimizing a website so AI answer engines such as ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews can find, understand and quote it. It uses clear answer-first content, FAQs, structured data, llms.txt and open access for AI crawlers. It is also called GEO (generative engine optimization).
+
+Q: Are you an SEO company in Islamabad?
+A: I'm an independent SEO specialist and web developer based in Islamabad, Pakistan, working with clients in Pakistan and abroad. Because I also build websites, I handle web design and SEO together and fix issues directly in the code.
+
+Q: Do you do SEO audits?
+A: Yes. An SEO audit is my first step: I check indexing, technical health, speed, content, schema, links and AI readiness, then fix the issues. See what an SEO audit covers.
+
+Q: What is the difference between AEO, GEO and SEO?
+A: SEO ranks your pages in search results, AEO makes your content the direct answer, and GEO gets you cited in answers written by generative AI. AEO and GEO are nearly the same work and both build on SEO. See GEO vs AEO vs SEO.
 
 Q: What is the difference between SEO and AEO?
 A: SEO aims to rank your pages in Google's list of results. AEO aims to make your business the answer an AI assistant gives or cites. They overlap: a fast, well-structured site with clear content helps both, so I work on them together.
@@ -1516,5 +1544,466 @@ A: Modern language models handle English and many other languages, so an agent c
 
 Q: Can you add an AI agent to my tour company?
 A: Yes. See tourism websites and AI agents for tour operators.
+
+## Article: GEO vs AEO vs SEO (and AIO): What Is the Difference?
+URL: https://shamsullahbaig.valour.ai/blog/geo-vs-aeo-vs-seo/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: SEO (search engine optimization) gets your pages ranked in Google's and Bing's list of results. AEO (answer engine optimization) gets your content used as the direct answer, in featured snippets, voice assistants and now AI assistants. GEO (generative engine optimization) is the newer name for getting cited inside answers written by generative AI such as ChatGPT, Perplexity, Gemini and Google AI Overviews. AIO (AI optimization) is a loose umbrella term for the same idea. In practice AEO and GEO are nearly the same work, and both sit on top of good SEO.
+
+### What is SEO?
+
+SEO is the long-standing practice of making a website easy for search engines to crawl, understand and rank. It covers technical health (speed, indexing, redirects, canonicals), on-page content (titles, headings, useful copy) and authority (links and mentions from other sites). Success is measured in rankings, impressions and clicks from the results page.
+
+### What is AEO?
+
+AEO, answer engine optimization, started as the work of winning featured snippets, "People also ask" boxes and voice-assistant answers: places where a search engine shows an answer, not just a link. With AI assistants, the same idea now covers ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews. The core technique is unchanged: put a clear question in a heading and answer it directly in the first sentence or two beneath it. See what AEO is and how to get recommended by ChatGPT.
+
+### What is GEO?
+
+GEO, generative engine optimization, is a term popularized by a 2023 research paper of the same name that studied how to increase a website's visibility inside answers written by large language models. It focuses on being cited or mentioned in a generated answer rather than ranking in a list. Tactics that help include specific facts and figures, quotable statements, clear sourcing, and being mentioned consistently on other trusted sites.
+
+### What is AIO?
+
+AIO is used two ways: as "AI optimization" (an umbrella for AEO and GEO) and, by some, as shorthand for optimizing for Google's AI Overviews. Other names you will see for the same field are LLMO (large language model optimization) and "AI SEO". None of these is a formal standard.
+
+### GEO vs AEO vs SEO: side by side
+
+- Goal. SEO: rank a page. AEO: be the direct answer. GEO: be cited or named in an AI-written answer.
+- Where it shows. SEO: the list of results. AEO: snippets, "People also ask", voice and AI answers. GEO: ChatGPT, Perplexity, Gemini, Copilot and AI Overviews.
+- Success metric. SEO: rankings and clicks. AEO and GEO: mentions, citations, AI referral visits and branded searches. See how to measure AEO and GEO success.
+- Content shape. SEO tolerates long pages. AEO and GEO reward short, self-contained passages that can be lifted into an answer.
+- Foundation. All three need a fast, crawlable, well-structured site. AI assistants often find pages through a search index first.
+
+### Is AEO the same as GEO?
+
+For a business owner, yes, close enough. AEO is the older term and also covers featured snippets and voice; GEO is narrower and newer, focused on generative AI. The checklist you would follow for either is almost identical.
+
+### Which should a business focus on first?
+
+- Fix SEO foundations. If Google cannot crawl or index your pages, no AI tool that relies on its index will find them either. Start with an SEO audit.
+- Restructure key pages answer-first. Service pages and FAQs that answer real questions in one or two sentences.
+- Add structured data and llms.txt. See schema markup for small businesses and llms.txt.
+- Build consistent mentions off-site. The same name, description and link on profiles, directories and partner sites.
+
+Done this way, one piece of work serves all four acronyms. For a step-by-step plan, see the AEO strategy guide.
+
+### FAQ
+Q: What is the difference between AEO and SEO?
+A: SEO aims to rank your pages in the list of search results. AEO aims to make your content the direct answer, in snippets, voice assistants and AI assistants. AEO builds on SEO rather than replacing it.
+
+Q: What is the difference between GEO and AEO?
+A: GEO (generative engine optimization) focuses specifically on being cited in answers written by generative AI. AEO is the broader, older term that also covers featured snippets and voice. The practical work is almost the same.
+
+Q: What does AIO mean in SEO?
+A: AIO usually means AI optimization, an umbrella term for AEO and GEO. Some people use it for optimizing for Google's AI Overviews specifically.
+
+Q: Is SEO dead because of AI search?
+A: No. Most AI assistants find and verify pages through search indexes, so a site that is well optimized for search is also better placed to be cited by AI.
+
+Q: Can you do SEO, AEO and GEO for my site?
+A: Yes, as one piece of work. See my SEO and AEO services.
+
+## Article: AEO Strategy: A Step-by-Step Plan and Best Practices
+URL: https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: A good AEO strategy has seven steps: 1) make sure AI crawlers and search engines can reach and index your site, 2) find the real questions your customers ask, 3) map each question to one page, 4) rewrite those pages answer-first with question headings and FAQs, 5) add structured data and an llms.txt file, 6) earn consistent mentions on other trusted sites, and 7) measure AI citations and referral traffic, then repeat.
+
+### Step 1: Make your site reachable
+
+Check robots.txt, your CDN and any firewall (for example Cloudflare's bot settings) so that search engines and AI crawlers such as OAI-SearchBot, GPTBot, ClaudeBot and PerplexityBot are not blocked unless you mean to block them. Submit a sitemap in Google Search Console and Bing Webmaster Tools. Bing matters more than many people think, because several AI assistants rely on it.
+
+### Step 2: Collect the questions people actually ask
+
+AEO targets questions, not just keywords. Good sources: your sales emails and WhatsApp chats, "People also ask" boxes, the Questions filter in keyword tools, Reddit and Quora threads, and simply asking ChatGPT or Perplexity the questions your customers would ask and noting who they cite. The full method is in keyword research for AEO.
+
+### Step 3: Map one question cluster to one page
+
+Give each important question group a single home: a service page, a case study or a blog post. Avoid several thin pages answering the same thing; they compete with each other and none becomes the obvious source.
+
+### Step 4: Write answer-first
+
+- Use the question as the H2 heading.
+- Answer it in the first one or two sentences, so the passage still makes sense when quoted alone.
+- Add specifics AI tools can trust: numbers, names, places, prices or time frames where you can state them honestly.
+- Use lists and steps for processes and comparisons.
+- Finish key pages with a short FAQ.
+
+### Step 5: Add structured data and llms.txt
+
+Use JSON-LD for Organization or Person, Service, FAQPage, BreadcrumbList and, where relevant, Product or LocalBusiness. Publish an llms.txt summary of who you are and your key pages. Neither guarantees citations, but both remove guesswork for machines.
+
+### Step 6: Build consistent mentions
+
+AI tools cross-check what they read. Use the same name, description, location and website link on LinkedIn, Google Business Profile, directories, partner and client sites. Ask clients for a credit link. Publish useful content where your audience already reads, linking back to the original.
+
+### Step 7: Measure and repeat
+
+Track AI referral visits, citations for your target questions and branded searches every month, and update the pages that are not being picked up. See how to measure AEO and GEO success.
+
+### AEO best practices that hold up
+
+- One clear entity: same name and facts everywhere.
+- Fresh, dated content with visible authors on articles.
+- Fast, server-rendered HTML. Content that only appears after heavy JavaScript is harder for some crawlers to read.
+- Original information: your own process, prices, results and case studies, which AI cannot get elsewhere.
+- No hidden text, no bulk AI-generated pages, no promises of guaranteed AI rankings.
+
+### How does content marketing change for AEO?
+
+Content marketing for AEO means fewer, more specific pieces that each answer one real question completely, written by someone with first-hand experience, rather than many generic posts chasing keywords. Each piece should be easy to quote in a sentence or two and link to the service page that turns the reader into a customer.
+
+### FAQ
+Q: What is an AEO strategy?
+A: A plan to make your business the source AI assistants quote: make the site crawlable, find real customer questions, answer them clearly on dedicated pages, add structured data and llms.txt, earn consistent mentions elsewhere, and measure AI citations.
+
+Q: What are the AEO best practices in 2026?
+A: Answer-first headings and paragraphs, FAQs with FAQPage schema, open access for AI crawlers, Bing and Google indexing, consistent entity information across the web, original first-hand content, and regular measurement of AI citations.
+
+Q: How long does an AEO strategy take to work?
+A: Technical fixes can matter as soon as pages are re-crawled, often within weeks. Being cited for competitive questions usually takes several months.
+
+Q: Do I need new content for AEO, or can I update old pages?
+A: Start by restructuring your existing service pages and FAQs answer-first. Add new posts only for important questions no page answers yet.
+
+Q: Can you build an AEO strategy for my business?
+A: Yes. See my SEO and AEO services.
+
+## Article: Keyword Research for AEO: How to Find the Questions AI Answers
+URL: https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: Keyword research for AEO starts from questions, not single keywords. Collect the questions customers ask you, use a keyword tool's Questions filter and the AI Overview and People Also Ask SERP-feature filters, keep the ones with low keyword difficulty and clear intent, ask ChatGPT and Perplexity the same questions to see who they cite, then map each question cluster to one page you can answer it on better than anyone else.
+
+### Why is keyword research different for AEO?
+
+People type two or three words into Google but ask AI assistants full questions: "what's the difference between GEO and AEO?", "who builds AI chatbots in Pakistan?". There is no public search-volume data for prompts in ChatGPT, so search-engine question keywords are the best proxy. The aim is to find the questions, then become the clearest answer.
+
+### Step 1: Start with your own customers
+
+Before any tool, list the questions people ask you in emails, calls, WhatsApp and proposals. These are the most valuable because they come from real buyers, and competitors' tools will never show them.
+
+### Step 2: Expand with a keyword tool
+
+In Semrush's Keyword Magic Tool (Ahrefs and others have equivalents), enter a seed topic and then:
+
+- Switch to the Questions tab to see how, what, why and which queries.
+- Filter SERP features to AI Overview and People also ask. These are the queries where Google already shows an answer, so they are AEO targets by definition.
+- Set KD% to 30 or lower for a newer site, so you pick fights you can win.
+- Use Intent to separate informational questions (for blog posts) from commercial ones (for service pages).
+- Choose the database of the country where your customers are. Run it for each market you sell to.
+
+Then remove the noise: unrelated topics, other brands' names and places you do not serve.
+
+### Step 3: Ask the AI assistants directly
+
+Put your top questions into ChatGPT, Perplexity, Gemini and Copilot. Note which sites they cite and what the answers include. That tells you what a winning page needs and who you are competing with. Repeat this monthly as part of measuring AEO.
+
+### Step 4: Use Search Console and Bing Webmaster data
+
+Search Console's Performance report already shows long, question-like queries your pages appear for. Bing Webmaster Tools has a free keyword research tool. Queries with impressions but few clicks are quick wins: add a direct answer for them on the page that already ranks.
+
+### Step 5: Cluster and map to pages
+
+- Group questions that would have the same answer.
+- Assign each group to one page: an existing service page, a case study, or a new post.
+- Use the main question as the H1 or an H2, and the close variants as FAQ questions.
+- Link the post to the service page that solves the problem.
+
+### What makes a good AEO keyword?
+
+- It is a real question a buyer asks.
+- Google already shows an AI Overview or "People also ask" for it.
+- Keyword difficulty is low enough for your site's authority.
+- You have first-hand experience to answer it better than a generic article.
+
+Once you have the list, follow the AEO strategy steps to turn it into pages.
+
+### FAQ
+Q: What tools are best for keyword research for AEO?
+A: A keyword tool with Questions and SERP-feature filters, such as Semrush's Keyword Magic Tool or Ahrefs, plus Google Search Console, Bing Webmaster Tools' keyword research, People Also Ask boxes, and asking ChatGPT and Perplexity directly to see who they cite.
+
+Q: Is there search volume data for ChatGPT prompts?
+A: Not publicly. Question keywords from search engines, especially those that trigger AI Overviews, are the best available proxy for what people ask AI assistants.
+
+Q: What keyword difficulty should a new site target?
+A: Usually KD 30 or lower in Semrush, with clear relevance to what you sell. Harder terms become realistic as your site earns links and mentions.
+
+Q: Should each question get its own page?
+A: No. Group questions with the same answer onto one page, using the main one as a heading and the variants as FAQs.
+
+Q: Can you do keyword research for my site?
+A: Yes. It is the first step of my SEO and AEO service.
+
+## Article: How to Measure AEO and GEO Success: 6 Metrics That Matter
+URL: https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: Measure AEO and GEO with six signals: 1) referral visits from AI assistants such as chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com in your analytics, 2) how often you are cited for a fixed list of target questions, 3) your share of voice against competitors in those answers, 4) growth in branded searches, 5) Search Console impressions and clicks for question queries, and 6) the leads that mention finding you through AI.
+
+### Why is AEO harder to measure than SEO?
+
+With SEO you can check a ranking position. AI answers change from one person and one conversation to the next, assistants rarely share data with site owners, and many users read the answer without clicking. So measure trends across several signals rather than one number.
+
+### 1. AI referral traffic
+
+In Google Analytics 4, open the traffic acquisition report and look at session source. Visits from chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com and claude.ai are people who clicked a citation. A simple custom channel group or exploration filter with a regular expression for these domains lets you track them as one "AI assistants" channel month by month.
+
+### 2. Citation rate for your target questions
+
+Write down 20 to 50 questions your buyers ask (see keyword research for AEO). Each month, ask them in ChatGPT, Perplexity, Gemini and Copilot and record whether your site is cited or your business is named. Use a fresh chat and keep the wording fixed so the results are comparable.
+
+### 3. Share of voice
+
+From the same test, count how often each competitor is named. Your share of voice is your mentions divided by all mentions. Paid tools such as Semrush's AI visibility reports, Ahrefs Brand Radar and Profound automate this across many prompts; a spreadsheet works for a small business.
+
+### 4. Branded search
+
+When AI assistants recommend you, people often search your name afterwards. Rising impressions for your brand or personal name in Search Console is a good indirect sign that AEO is working.
+
+### 5. Search Console signals
+
+Google includes AI Overviews and AI Mode activity within the normal Search Console Performance data rather than as a separate report. Watch impressions and clicks for question-style queries and for the pages you restructured answer-first. Rising impressions with stable clicks is common when answers appear directly on Google.
+
+### 6. Leads that came through AI
+
+Add "How did you find us?" with an "AI assistant (ChatGPT, Perplexity...)" option to your contact form, and ask on calls. This is the metric that pays the bills.
+
+### How often should you check?
+
+- Monthly for citation tests, share of voice and AI referrals.
+- Quarterly to decide which pages to update and which new questions to answer.
+- After any big change, such as a redesign, domain move or new content cluster.
+
+### What does a successful AEO campaign look like?
+
+Over a few months: more target questions where you are cited, a growing AI-assistants channel in analytics, more branded searches and enquiries that mention AI. If citations do not move, revisit the AEO strategy: usually the page does not answer the question directly enough, or few other sites mention you.
+
+### FAQ
+Q: How do I track traffic from ChatGPT?
+A: In Google Analytics 4, check session source for chatgpt.com (and other assistants such as perplexity.ai and gemini.google.com). Group them into one custom channel to follow the trend.
+
+Q: Does Google Search Console show AI Overview traffic?
+A: AI Overviews and AI Mode activity is counted within the regular Search Console Performance report, not shown as a separate breakdown.
+
+Q: What is share of voice in AI search?
+A: The share of all business mentions in AI answers, for your target questions, that name you rather than a competitor.
+
+Q: Are there tools to measure AI visibility?
+A: Yes, for example Semrush's AI visibility reports, Ahrefs Brand Radar and Profound. A monthly manual test with a fixed list of questions also works for small businesses.
+
+Q: Can you set up AEO tracking for my site?
+A: Yes. Tracking is part of my SEO and AEO service.
+
+## Article: What Is an SEO Audit? A Free 25-Point Checklist
+URL: https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: An SEO audit is a structured check of a website to find everything that stops it from ranking on Google and being used by AI answer engines. It covers crawling and indexing, technical health and speed, on-page content and headings, structured data, internal links, backlinks and local presence, and ends with a list of fixes ordered by impact.
+
+### What does an SEO audit check?
+
+- Crawling and indexing: can Google and Bing find and index the pages that matter?
+- Technical health: errors, redirects, canonicals, HTTPS, mobile usability and speed.
+- On-page: titles, meta descriptions, headings and whether each page clearly answers its main question.
+- Structured data: valid schema for the business, services, FAQs and breadcrumbs.
+- Content: thin, duplicate or outdated pages and missing topics customers search for.
+- Links: internal linking and the quality of sites linking to you.
+- Local and entity: Google Business Profile and consistent name, address and links across the web.
+- AI readiness: AI crawler access, answer-first content and llms.txt.
+
+### Free 25-point SEO audit checklist
+
+Indexing
+
+- The site is verified in Google Search Console and Bing Webmaster Tools.
+- An XML sitemap is submitted and lists only live, canonical URLs.
+- robots.txt does not block important pages, CSS or JavaScript.
+- The Pages report shows no important URLs as "not indexed".
+- Each page has one canonical URL, and http, www and trailing-slash versions redirect to it.
+
+Technical
+
+- No broken internal links or 404s on linked pages.
+- No redirect chains; old URLs go straight to the final page with a 301.
+- HTTPS everywhere, with no mixed content.
+- Core Web Vitals pass on mobile (check PageSpeed Insights).
+- Images are compressed, sized correctly and have alt text.
+- Main content is in the HTML, not only rendered after heavy JavaScript.
+
+On-page
+
+- Every page has a unique title of about 50 to 60 characters with its main topic first.
+- Every page has a unique meta description that answers why someone should click.
+- Exactly one H1 per page, with logical H2 and H3 headings.
+- The first paragraph answers the page's main question directly.
+- Important pages have an FAQ with real customer questions.
+- No near-duplicate pages competing for the same query.
+
+Structured data
+
+- Organization or Person schema with name, logo and official profiles.
+- Service, Product or LocalBusiness schema where relevant.
+- FAQPage and BreadcrumbList schema that match the visible page.
+- The Rich Results Test shows no errors. See schema markup for small businesses.
+
+Authority and AI
+
+- Key pages are linked from the homepage and from related pages.
+- Your business name, description and website link are the same on every profile and directory.
+- AI crawlers are not blocked, and an llms.txt file summarizes the site.
+- Google Business Profile is complete and linked to the site, if you serve local customers.
+
+### Which free tools can I use?
+
+- Google Search Console and Bing Webmaster Tools for indexing and errors.
+- PageSpeed Insights or Lighthouse for speed and Core Web Vitals.
+- Google's Rich Results Test and the Schema Markup Validator for structured data.
+- Screaming Frog SEO Spider, free for up to 500 URLs, for titles, headings, links and redirects.
+
+### How long does an SEO audit take, and what does it cost?
+
+A small business site of up to about 50 pages can be audited in one to three days. Large or e-commerce sites take longer. Cost depends on size and whether fixes are included; an audit that only lists problems is cheaper than one where the developer also fixes them in the code.
+
+### What should an SEO audit report include?
+
+A short summary of the biggest problems, every issue with the affected URLs, why it matters, how to fix it, and a priority order. If your site recently moved domain, also check how to change domain without losing SEO.
+
+### FAQ
+Q: What is an SEO audit?
+A: A structured review of a website that finds everything stopping it from ranking on Google and being used by AI answer engines, from indexing and speed to content, schema and links, with fixes ordered by impact.
+
+Q: Can I do a free SEO audit myself?
+A: Yes. Google Search Console, Bing Webmaster Tools, PageSpeed Insights, the Rich Results Test and the free version of Screaming Frog cover most of the 25 checks above.
+
+Q: How often should I audit my website?
+A: A full audit once or twice a year, and a quick check after any redesign, migration or domain change. Watch Search Console monthly.
+
+Q: What is a local SEO audit?
+A: An audit focused on ranking for nearby customers: Google Business Profile, consistent name, address and phone across directories, reviews, local pages and LocalBusiness schema.
+
+Q: Can you audit and fix my site?
+A: Yes. I audit and fix the issues directly in the code. See my SEO and AEO services.
+
+## Article: Google Search Console vs Google Analytics: What Is the Difference?
+URL: https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: Google Search Console shows how your site performs in Google Search before anyone clicks: which queries show your pages, impressions, clicks, average position, and indexing or technical problems. Google Analytics (GA4) shows what people do after they arrive from any source: pages viewed, engagement, conversions and where they came from. You need both, and you can link them.
+
+### What does Google Search Console show?
+
+- The search queries your pages appear for, with impressions, clicks, click-through rate and average position.
+- Which pages are indexed, which are not, and why.
+- Errors and warnings: 404s, redirects, canonical choices, structured-data problems and Core Web Vitals.
+- Sitemaps, URL inspection and requests to index a page.
+- Sites linking to you.
+
+It only covers Google Search, including Discover and News, and keeps 16 months of performance data.
+
+### What does Google Analytics show?
+
+- All visits from every channel: search, social, email, ads, referrals and AI assistants such as ChatGPT.
+- What visitors do: pages viewed, engagement time, scrolls, clicks and conversions such as form submissions.
+- Who they are in aggregate: country, device and new or returning.
+
+It needs a tracking tag on your site and, in many regions, a consent banner.
+
+### Search Console vs Analytics at a glance
+
+- Question it answers. Search Console: "How does Google see my site?" Analytics: "What do visitors do on my site?"
+- Before or after the click. Search Console: before. Analytics: after.
+- Sources. Search Console: Google Search only. Analytics: every source.
+- Setup. Search Console: verify ownership (DNS or file). Analytics: install a tag.
+- Fixes. Search Console tells you what to fix for SEO. Analytics tells you which pages convert.
+
+### Why don't the numbers match?
+
+Search Console counts clicks from Google Search; Analytics counts sessions where its tag loaded and the visitor allowed tracking. Ad blockers, consent choices, visitors who leave before the page loads, time zones and different counting rules all make Analytics lower. Use each tool for what it is good at instead of reconciling them exactly.
+
+### How do I link Search Console to Google Analytics?
+
+- In GA4, go to Admin, then Product links, then Search Console links.
+- Choose your Search Console property and the web data stream, then submit.
+- Publish the Search Console reports in GA4's report library to see queries next to engagement data.
+
+### Which one should I set up first?
+
+Search Console. It is free, needs no tracking code, and tells you whether Google can index your site at all. Add Analytics as soon as you want to know which pages bring enquiries, and use it to track visits from AI assistants. If Search Console is showing errors, see how to fix common Search Console issues.
+
+### FAQ
+Q: Do I need both Google Search Console and Google Analytics?
+A: Yes, ideally. Search Console shows how you perform in Google Search and what to fix; Analytics shows what visitors from every source do on your site.
+
+Q: Is Google Search Console free?
+A: Yes. Search Console and the standard version of Google Analytics 4 are both free.
+
+Q: Why are clicks in Search Console higher than sessions in Analytics?
+A: Analytics misses visitors who block tracking, decline consent or leave before the tag loads, and the two tools count differently.
+
+Q: Can Google Analytics show which keywords people searched?
+A: Only after you link Search Console to GA4; Analytics alone does not see Google search queries.
+
+Q: Can you set up Search Console and Analytics for me?
+A: Yes, including fixing the issues they report. See my SEO and AEO services.
+
+## Article: Types of AI Agents, Explained with Business Examples
+URL: https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/
+By Shams Ullah Baig · 2026-12-09
+
+Short answer: The five classic types of AI agents are simple reflex agents, model-based reflex agents, goal-based agents, utility-based agents and learning agents, with multi-agent systems combining several. Modern business agents are built on large language models that can use tools; the most common are customer-service agents, lead-qualification and booking agents, research agents, data-processing agents and workflow-automation agents.
+
+### What is an AI agent?
+
+An AI agent is software that observes its situation, decides what to do and takes actions toward a goal. Unlike a chatbot that only replies, an agent can use tools: search your documents, check a calendar, update a CRM or send an email. See AI agent vs chatbot for the difference.
+
+### The 5 classic types of AI agents
+
+- Simple reflex agent. Acts on the current input using if-then rules, with no memory. Example: a thermostat, or a bot that replies "We're closed" outside opening hours.
+- Model-based reflex agent. Keeps an internal picture of the world, so it can act on things it cannot see right now. Example: a robot vacuum that remembers which rooms it has cleaned.
+- Goal-based agent. Chooses actions by asking which ones reach a goal. Example: a route planner, or an agent whose goal is "get this lead booked into a call".
+- Utility-based agent. Weighs options by how good each outcome is, not just whether it reaches the goal. Example: picking the cheapest, fastest delivery option, or the best time slot for both sides.
+- Learning agent. Improves from feedback over time. Example: a recommendation system that learns from what users click.
+
+Beyond these, multi-agent systems have several agents working together, and hierarchical agents have a manager agent that splits a task and hands parts to specialist agents.
+
+### How do modern LLM agents fit in?
+
+Today's business agents use a large language model (such as OpenAI's GPT models or Anthropic's Claude) as the decision-maker. The model reads the request, decides which tool to call, reads the result and continues until the task is done. They are usually goal-based, with retrieval (RAG) so they answer from your own data, and human hand-off for anything risky.
+
+### Types of AI agents businesses actually use
+
+- Customer-service agents that answer questions from your documents 24/7.
+- Lead-qualification and booking agents that ask the right questions and book a call or appointment. Agentra, which I built for Valour AI, does this: see the Agentra case study.
+- Research agents that search, read and summarize sources.
+- Data-processing agents that turn documents, forms and emails into structured data. On the IMS platform this cut manual entry by about 30%.
+- Workflow-automation agents that move work between your CRM, email, calendar and internal tools.
+- Coding agents that write, test and fix code with a developer reviewing.
+- Industry agents, for example AI agents for tour operators that answer travellers and capture enquiries.
+
+### What is the difference between agentic AI and AI agents?
+
+An AI agent is one system that takes actions toward a goal. Agentic AI describes the broader approach and quality: AI that plans multi-step work, uses tools, checks its own results and operates with some autonomy, often with several agents cooperating. Every useful AI agent is agentic to some degree; "agentic AI" is the umbrella.
+
+### Which type of AI agent does my business need?
+
+Start with the narrowest agent that removes real work: usually a customer-service or booking agent trained on your own content, with clear rules for when to pass the conversation to a person. Expand to automation once it is trusted.
+
+### FAQ
+Q: What are the 5 types of AI agents?
+A: Simple reflex, model-based reflex, goal-based, utility-based and learning agents. Multi-agent and hierarchical systems combine several agents.
+
+Q: What is an example of a simple reflex agent?
+A: A thermostat, or a chatbot rule that replies with your opening hours when someone writes outside them. It reacts to the current input only, with no memory.
+
+Q: What is the difference between agentic AI and AI agents?
+A: An AI agent is a single system that acts toward a goal; agentic AI is the wider approach of AI that plans, uses tools and works with some autonomy, often across several agents.
+
+Q: What does agentic mean in AI?
+A: Able to act: planning steps, choosing and using tools, and checking results toward a goal, rather than only generating a reply.
+
+Q: Can you build an AI agent for my business?
+A: Yes. See my AI agent development services.
 
 Last updated: 2026-12-09
