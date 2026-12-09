@@ -6,6 +6,7 @@ GitHub Pages (Jekyll) ignores folders starting with "_", so this script is not p
 """
 import json
 import os
+import re
 from datetime import date, datetime, timedelta, timezone
 from html import escape, unescape
 
@@ -35,7 +36,7 @@ PROJECTS = [
         "url": "https://agents.valour.ai/",
         "c": ("#16365f", "#05101d"),
         "title": "Agentra AI Business Agents | AI Engineer Case Study",
-        "desc": "Case study: Agentra by Valour AI, a platform that builds custom AI agents trained on a business's own documents to answer customers, qualify leads and book appointments 24/7.",
+        "desc": "Case study: Agentra by Valour AI, custom AI agents trained on a business's own documents to answer customers, qualify leads and book appointments 24/7.",
         "lead": "Custom AI agents that learn a business's own documents and handle customer conversations around the clock: answering questions, screening prospects and booking appointments straight into the calendar.",
         "client": "ValourAI (international client)",
         "role": "Developer, ValourAI team",
@@ -71,8 +72,8 @@ PROJECTS = [
         "shot": "dts",
         "url": "https://app.dtsgb.gog.pk/",
         "c": ("#1d4d2c", "#04110a"),
-        "title": "DTS Gilgit-Baltistan Tourism Portal | Full-Stack Developer Case Study",
-        "desc": "Case study: the DTS Gilgit-Baltistan government portal for licensing tour operators, hotels and tourist guides, with online payments, renewals, certificates and mountaineering permits.",
+        "title": "DTS Gilgit-Baltistan Tourism Portal | Full-Stack Case Study",
+        "desc": "Case study: the Gilgit-Baltistan government portal for tourism licensing, with online payments, renewals, digital certificates and mountaineering permits.",
         "lead": "A government portal that moves tourism licensing in Gilgit-Baltistan online: tour operators, hotels, camping sites and tourist guides register, pay, renew and receive official certificates in one place.",
         "client": "Government of Gilgit-Baltistan (via uExel Foundation)",
         "role": "Front-end owner (React)",
@@ -110,7 +111,7 @@ PROJECTS = [
         "url": "https://promis.precipiodx.com/",
         "c": ("#0f4c5c", "#04121a"),
         "title": "PROMIS Healthcare Product Management System | Full-Stack Case Study",
-        "desc": "Case study: PROMIS, a product management information system for a diagnostics company, built with React and NestJS, with full module ownership of products, orders and clinical data workflows.",
+        "desc": "Case study: PROMIS, a React and NestJS product management system for a diagnostics company, covering products, orders and clinical data workflows.",
         "lead": "A one-stop Product Management Information System for a diagnostics company, used to manage products, access order details and run clinical data workflows.",
         "client": "Precipio Diagnostics (via uExel Foundation)",
         "role": "Full-stack developer, module owner",
@@ -183,7 +184,7 @@ PROJECTS = [
         "url": "https://app.uxlpos.com/",
         "c": ("#5c1f2a", "#14050a"),
         "title": "UXL POS Multi-Tenant Point-of-Sale System | Full-Stack Case Study",
-        "desc": "Case study: UXL POS, a multi-tenant point-of-sale SaaS with real-time transactions, inventory and invoicing, built with React and NestJS, with payment-gateway integration.",
+        "desc": "Case study: UXL POS, a multi-tenant point-of-sale SaaS built with React and NestJS: real-time sales, inventory, invoicing and online payments.",
         "lead": "A multi-tenant point-of-sale system where each business gets its own space for sales, inventory and invoices, updated in real time.",
         "client": "uExel Foundation (SaaS product)",
         "role": "Full-stack developer",
@@ -221,7 +222,7 @@ PROJECTS = [
         "url": "https://www.elhamasia.com/",
         "c": ("#5b3d10", "#140c03"),
         "title": "Elham Asia Tour Operator Website | Web Developer Case Study",
-        "desc": "Case study: the website for Elham Asia, a licensed Islamabad tour operator offering K2 Base Camp treks, 8,000 m expeditions, festival tours and all-inclusive holidays in Pakistan.",
+        "desc": "Case study: the website for Elham Asia, a licensed Islamabad tour operator running K2 Base Camp treks, 8,000 m expeditions and tours across Pakistan.",
         "lead": "The website for a licensed Islamabad tour operator that runs guided holidays, treks and expeditions across Pakistan and Asia.",
         "client": "Elham Asia",
         "role": "Web developer",
@@ -255,8 +256,8 @@ PROJECTS = [
         "shot": "evraah",
         "url": "https://evraah.com/",
         "c": ("#123e66", "#03070d"),
-        "title": "EVRAAH EV Charger Locator & Route Planner for Pakistan | Case Study",
-        "desc": "Case study: EVRAAH, Shams Ullah Baig's own product, Pakistan's EV charger locator and route planner. Find compatible stations, compare networks and plan charging stops.",
+        "title": "EVRAAH EV Charger Locator for Pakistan | Case Study",
+        "desc": "Case study: EVRAAH, Pakistan's EV charger locator and route planner, built by Shams Ullah Baig. Find compatible stations and plan charging stops.",
         "lead": "My own product: Pakistan's EV charger locator and route planner. Drivers find compatible public charging stations, compare networks and plan charging stops before they set off.",
         "client": "Personal project",
         "role": "Founder & full-stack developer",
@@ -294,7 +295,7 @@ SERVICES = [
         "nav": "Full-Stack",
         "name": "Full-Stack Web Development",
         "title": "Hire a Full-Stack Developer in Pakistan (Remote) | Shams Ullah Baig",
-        "desc": "Hire Shams Ullah Baig, a full-stack developer in Islamabad, Pakistan, for React, Node.js and NestJS web apps, SaaS, dashboards, APIs and payment integration. Remote, freelance or full-time.",
+        "desc": "Hire full-stack developer Shams Ullah Baig (Islamabad, Pakistan) for React, Node.js and NestJS web apps, SaaS, APIs and dashboards. Remote or freelance.",
         "eyebrow": "Service · Full-Stack Developer",
         "h1": "Hire a Full-Stack Developer in Pakistan",
         "lead": "I build complete web applications end to end, from database and API to a fast React front end and cloud deployment. 3+ years shipping production systems for government, healthcare, SaaS and retail clients. Available remotely worldwide.",
@@ -333,7 +334,7 @@ SERVICES = [
         "nav": "Islamabad",
         "name": "Web Developer in Islamabad & Rawalpindi",
         "title": "Web Developer in Islamabad & Rawalpindi | Shams Ullah Baig",
-        "desc": "Looking for a web developer in Islamabad or Rawalpindi? Shams Ullah Baig builds websites, web apps, online portals and point-of-sale systems for local businesses, with React, Node.js and NestJS.",
+        "desc": "Web developer in Islamabad and Rawalpindi building websites, web apps, online portals and POS systems for local businesses with React, Node.js and NestJS.",
         "eyebrow": "Service · Islamabad & Rawalpindi",
         "h1": "Web Developer in Islamabad & Rawalpindi",
         "lead": "I'm a freelance web developer based in Islamabad. I build websites and web applications for businesses in Islamabad and Rawalpindi, and I'm happy to meet in person to plan your project.",
@@ -368,8 +369,8 @@ SERVICES = [
         "slug": "hire-react-nextjs-developer",
         "nav": "React",
         "name": "React, Next.js & Node.js Development",
-        "title": "Hire a React & Next.js Developer (MERN, Node.js) | Shams Ullah Baig",
-        "desc": "Hire Shams Ullah Baig, a React, Next.js and Node.js developer with 3+ years of production experience: MERN stack, NestJS APIs, TypeScript and AWS. Remote, freelance or full-time.",
+        "title": "Hire a React & Next.js Developer (MERN) | Shams Ullah Baig",
+        "desc": "Hire Shams Ullah Baig, a React, Next.js and Node.js developer with 3+ years of production experience: MERN, NestJS, TypeScript, AWS. Remote or freelance.",
         "eyebrow": "Service · React & Node.js Developer",
         "h1": "Hire a React & Next.js Developer",
         "lead": "I build fast, maintainable front ends in React, Next.js and TypeScript, backed by Node.js and NestJS APIs. 3+ years of production work on government, healthcare, SaaS and retail platforms.",
@@ -403,8 +404,8 @@ SERVICES = [
         "slug": "ai-agent-development",
         "nav": "AI Agents",
         "name": "AI Agent & Chatbot Development",
-        "title": "AI Engineer for AI Agents, RAG & Chatbots in Pakistan | Shams Ullah Baig",
-        "desc": "Shams Ullah Baig is an AI engineer in Islamabad, Pakistan who builds LLM apps, RAG systems (LangChain, LlamaIndex, OpenAI, Claude) and AI agents and chatbots trained on your documents to answer customers, qualify leads and book appointments, and adds AI automation to business software.",
+        "title": "AI Engineer for AI Agents & RAG in Pakistan | Shams Ullah Baig",
+        "desc": "AI engineer in Islamabad, Pakistan building LLM apps, RAG systems and AI agents (LangChain, OpenAI, Claude) that answer customers and book appointments.",
         "eyebrow": "Service · AI Engineer",
         "h1": "AI Agents & Chatbots for Your Business",
         "lead": "I'm an AI engineer who builds AI agents trained on your own documents. They answer customers, qualify leads and book appointments 24/7, and they plug into the software you already run.",
@@ -444,7 +445,7 @@ SERVICES = [
         "nav": "Chatbots",
         "name": "AI Chatbot Development & ChatGPT Integration",
         "title": "AI Chatbot Development & ChatGPT Integration | Shams Ullah Baig",
-        "desc": "Get an AI chatbot for your website or app, trained on your own documents, or add ChatGPT, OpenAI and Claude features to your existing software. AI engineer Shams Ullah Baig, Islamabad, Pakistan.",
+        "desc": "AI chatbots trained on your own documents, plus ChatGPT, OpenAI and Claude integration for your existing software. By AI engineer Shams Ullah Baig.",
         "eyebrow": "Service · AI Chatbots",
         "h1": "AI Chatbots & ChatGPT Integration",
         "lead": "I build AI chatbots that answer your customers from your own documents, and I add ChatGPT-style features (OpenAI or Claude) to websites and apps you already have.",
@@ -482,7 +483,7 @@ PROJ = {p["slug"]: p for p in PROJECTS}
 # --------------------------------------------------------------------------------------
 # HTML helpers
 # --------------------------------------------------------------------------------------
-def head(title, desc, path, image, ld):
+def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah Baig, Full-Stack Developer and AI Engineer"):
     url = f"{SITE}{path}"
     return f"""<!doctype html>
 <html lang="en">
@@ -492,19 +493,25 @@ def head(title, desc, path, image, ld):
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(desc)}">
 <meta name="author" content="Shams Ullah Baig">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#03070d">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="article">
+<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="{SITE}/llms.txt">
+<meta property="og:type" content="{og_type}">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Shams Ullah Baig">
 <meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{image}">
+<meta property="og:image:alt" content="{escape(image_alt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{escape(title)}">
 <meta name="twitter:description" content="{escape(desc)}">
 <meta name="twitter:image" content="{image}">
+<meta name="twitter:image:alt" content="{escape(image_alt)}">
+<meta name="twitter:site" content="@Shamsullah999">
+<meta name="twitter:creator" content="@Shamsullah999">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=3">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3">
@@ -617,9 +624,31 @@ def ul(items):
     return "<ul>" + "".join(f"<li>{escape(i)}</li>" for i in items) + "</ul>"
 
 
+STAMP = re.compile(r'"dateModified": "[^"]*"')
+
+
+def page_file(path):
+    return os.path.join(ROOT, path.strip("/").replace("/", os.sep), "index.html")
+
+
+def modified(path):
+    """dateModified stored in a page, or None."""
+    try:
+        m = STAMP.search(open(page_file(path), encoding="utf-8").read())
+    except FileNotFoundError:
+        return None
+    return m.group(0).split('"')[3] if m else None
+
+
 def write(path, html):
-    full = os.path.join(ROOT, path.strip("/").replace("/", os.sep), "index.html")
+    """Write a page, but keep the old file (and its dateModified) when nothing but the timestamp changed,
+    so sitemap lastmod and schema dates only move when content does."""
+    full = page_file(path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
+    if os.path.exists(full):
+        old = open(full, encoding="utf-8").read()
+        if STAMP.sub("", old) == STAMP.sub("", html):
+            return path
     with open(full, "w", encoding="utf-8", newline="\n") as f:
         f.write(html)
     return path
@@ -628,6 +657,38 @@ def write(path, html):
 # --------------------------------------------------------------------------------------
 # Pages
 # --------------------------------------------------------------------------------------
+def domain(url):
+    return url.split("//", 1)[-1].split("/", 1)[0].removeprefix("www.")
+
+
+def join_and(items):
+    items = list(items)
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def project_summary(p):
+    """One self-contained, quotable sentence pair: what it is, who for, Shams's role, stack, where it lives."""
+    kind = p["kind"] if p["kind"][:2].isupper() else p["kind"][0].lower() + p["kind"][1:]
+    return (f"{p['name']} is a {kind}. Client: {p['client']}. Shams Ullah Baig's role: {p['role']}. "
+            f"Built with {join_and(p['stack'])}. Live at {domain(p['url'])}.")
+
+
+def project_faq(p):
+    """FAQ built only from the facts already stated for the project (no new claims)."""
+    service = "ai-agent-development" if p["tag"] in ("AI", "AI + ERP") else "hire-full-stack-developer"
+    label = "AI agent development" if service == "ai-agent-development" else "full-stack development"
+    return [
+        (f"What is {p['name']}?", escape(p["lead"])),
+        (f"What did Shams Ullah Baig do on {p['short']}?",
+         escape(f"His role was {p['role']}. He worked on: " + "; ".join(b[0].lower() + b[1:] for b in p["built"]) + ".")),
+        (f"What technology is {p['short']} built with?", escape(join_and(p["stack"]) + ".")),
+        (f"What results did {p['short']} achieve?", escape(" ".join(r.rstrip(".") + "." for r in p["results"]))),
+        (f"Can Shams Ullah Baig build something similar for me?",
+         f'Yes. He takes on similar projects remotely or in Islamabad. See his <a href="/{service}/">{label}</a> '
+         f'service or <a href="/#contact">get in touch</a>.'),
+    ]
+
+
 def project_page(p):
     path = f"/projects/{p['slug']}/"
     image = f"{SITE}/assets/shots/{p['shot']}.jpg" if p["shot"] else f"{SITE}/assets/og.jpg"
@@ -646,8 +707,22 @@ def project_page(p):
                 "genre": p["kind"],
                 "keywords": ", ".join(p["stack"]),
                 "creator": {"@id": PERSON_ID, "@type": "Person", "name": "Shams Ullah Baig", "url": f"{SITE}/"},
+                "author": {"@id": PERSON_ID},
+                "contributor": {"@id": PERSON_ID},
+                "sourceOrganization": {"@type": "Organization", "name": p["client"]},
+                "inLanguage": "en",
+                "isPartOf": {"@id": f"{SITE}/#website"},
+                "mainEntityOfPage": f"{SITE}{path}",
                 "sameAs": p["url"],
                 "dateModified": NOW,
+            },
+            {
+                "@type": "FAQPage",
+                "@id": f"{SITE}{path}#faq",
+                "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}}
+                    for q, a in project_faq(p)
+                ],
             },
             breadcrumb_ld(trail),
         ],
@@ -674,6 +749,7 @@ def project_page(p):
 
   <div class="grid">
     <article class="content">
+      <p class="summary"><strong>At a glance:</strong> {escape(project_summary(p))}</p>
       <h2>Overview</h2>
       {"".join(f"<p>{escape(x)}</p>" for x in p["overview"])}
       <h2>What I built</h2>
@@ -683,6 +759,8 @@ def project_page(p):
       <h2>Results</h2>
       {ul(p["results"])}
       <p>Need something like this? See my <a href="/{service}/">{service_label}</a> service, or <a href="/#contact">get in touch</a>.</p>
+      <h2>{escape(p["short"])} FAQ</h2>
+      {"".join(f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>' for i, (q, a) in enumerate(project_faq(p)))}
     </article>
     <aside class="side">
       <div class="box">
@@ -713,7 +791,8 @@ def project_page(p):
   </section>
 </main>
 """
-    return write(path, head(f"{p['title']}", p["desc"], path, image, ld) + body + footer())
+    return write(path, head(p["title"], p["desc"], path, image, ld, og_type="article",
+                            image_alt=f"Screenshot of {p['name']}, {p['kind']}") + body + footer())
 
 
 def service_page(s):
@@ -954,9 +1033,9 @@ def about_page():
   </div>
 </main>
 """
-    title = "About Shams Ullah Baig | Full-Stack Developer & AI Engineer, Islamabad"
-    desc = ("Who is Shams Ullah Baig? A Full-Stack Developer and AI Engineer in Islamabad, Pakistan with 3+ years "
-            "building React, Node.js and NestJS apps and AI agents, chatbots and RAG systems.")
+    title = "About Shams Ullah Baig | Full-Stack Developer & AI Engineer"
+    desc = ("Who is Shams Ullah Baig (Shams Ullah)? A Full-Stack Developer and AI Engineer in Islamabad, Pakistan "
+            "building React and NestJS apps and AI agents.")
     return write(path, head(title, desc, path, f"{SITE}/assets/og.jpg", ld) + body + footer())
 
 
@@ -1015,7 +1094,9 @@ def strip_tags(s):
 
 
 def sitemap(paths):
-    urls = "".join(f"  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{TODAY}</lastmod>\n  </url>\n" for p in ["/"] + paths)
+    def lastmod(p):
+        return (modified(p) or TODAY)[:10]
+    urls = "".join(f"  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{lastmod(p)}</lastmod>\n  </url>\n" for p in ["/"] + paths)
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
 
