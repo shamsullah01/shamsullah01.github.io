@@ -30,6 +30,85 @@ INSTAGRAM = "https://www.instagram.com/shams_ullah01/"
 # --------------------------------------------------------------------------------------
 PROJECTS = [
     {
+        "slug": "levelupskills-ai-learning-platform",
+        "name": "LevelUpSkills.io",
+        "short": "LevelUp",
+        "kind": "AI-powered learning platform with Android & iOS apps",
+        "tag": "EdTech + Mobile",
+        "shot": "levelup",
+        "url": "https://levelupskills.io/",
+        "c": ("#0f5132", "#03140c"),
+        "title": "LevelUpSkills.io: AI Learning Platform + Mobile Apps | Case Study",
+        "desc": "Case study: LevelUpSkills.io, an AI-powered, SFIA-aligned skills platform and LMS for training institutes, with Android and iOS apps live in the stores.",
+        "lead": "An AI-powered learning platform that maps learners' skills to real industry roles using SFIA, the global framework for IT skills, with skill tracks, roadmaps and bootcamps, an LMS for training institutes, and apps for Android and iOS.",
+        "client": "LevelUpSkills.io",
+        "role": "Developer: web platform and Android & iOS apps",
+        "industry": "Education / EdTech",
+        "stack": ["React", "Android app", "iOS app", "AI personalization", "REST APIs", "LMS"],
+        "overview": [
+            "LevelUpSkills.io prepares learners for real jobs. It is built on SFIA (Skills Framework for the Information Age), so a learner's skills are assessed, placed at a level and matched to industry roles, and the platform suggests AI-personalized learning paths, skill tracks, roadmaps, bootcamps and sponsored courses.",
+            "For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform and launched its Android and iOS apps.",
+        ],
+        "built": [
+            "Work on the React web platform at levelupskills.io",
+            "The LevelUp Android and iOS apps, launched on Google Play and the App Store",
+            "The platform's learning experience on mobile, so learners can follow their tracks and courses on their phones",
+        ],
+        "features": [
+            "Free SFIA-aligned skills assessment",
+            "Skills mapped to levels and industry roles, with a role-match score",
+            "Skill tracks, roadmaps, bootcamps, learning paths and sponsored courses",
+            "White-label LMS for institutes: registration, payments, progress tracking and certificates",
+            "Certificate verification links",
+            "Android and iOS apps",
+        ],
+        "results": [
+            "Web platform live at levelupskills.io",
+            "Android and iOS apps live on Google Play and the App Store",
+            "5 partner institutes listed on the platform",
+        ],
+    },
+    {
+        "slug": "ismaili-books-digital-library",
+        "name": "Ismaili Books",
+        "short": "Ismaili Books",
+        "kind": "Multilingual digital library",
+        "tag": "Library",
+        "shot": "ismailibooks",
+        "url": "https://ismailibooks.org/",
+        "c": ("#0b6b35", "#03140a"),
+        "title": "Ismaili Books: Multilingual Digital Library | Case Study",
+        "desc": "Case study: Ismaili Books, a free digital library of 314 books in 9 languages, with right-to-left scripts, search, authors, subjects and Q&A.",
+        "lead": "A free online library of 314 books on Ismaili history, thought and literature in 9 languages, with search, author and subject pages, and a questions-and-answers section.",
+        "client": "Ismaili Books (ismailibooks.org)",
+        "role": "Developer: design, build and launch",
+        "industry": "Publishing / Digital library",
+        "stack": ["Custom code", "Multilingual (9 languages)", "Right-to-left (RTL) layout", "Search", "Technical SEO"],
+        "overview": [
+            "Ismaili Books makes 314 books free to read and download in Urdu, English, Persian, Gujarati, Burushaski, Arabic, French, Swedish and Tajik. Readers browse by language, author or subject, search the whole collection, and read answers to common questions drawn from the Qur'an and the books in the library.",
+            "The main challenge is language. The site mixes right-to-left scripts (Urdu, Persian, Arabic and Burushaski) with Gujarati, Cyrillic Tajik and Latin text, and each is marked with the right language and direction so pages display correctly and search engines understand them.",
+        ],
+        "built": [
+            "A custom-coded library website, launched live at ismailibooks.org",
+            "A catalogue of 314 books with language, author and subject pages",
+            "Search across titles and authors in several scripts",
+            "Right-to-left layouts for Urdu, Persian, Arabic and Burushaski, with correct language tags",
+            "A questions section with answers on topics such as Imamat, beliefs, practice and history",
+            "Free reading and download for every book",
+        ],
+        "features": [
+            "314 books in 9 languages, including 120 in Urdu and 98 in English",
+            "Browse by language, author or subject",
+            "Multi-script search",
+            "Questions and answers by topic",
+            "Recently added books on the homepage",
+        ],
+        "results": [
+            "Live at ismailibooks.org",
+            "314 books in 9 languages, free to read and download",
+        ],
+    },
+    {
         "slug": "exploria-pakistan-tour-operator-website",
         "name": "Exploria.pk",
         "short": "Exploria",
@@ -559,6 +638,44 @@ SERVICES = [
         "service_type": "Tourism website development",
     },
     {
+        "slug": "mobile-app-development",
+        "nav": "Mobile Apps",
+        "name": "Android & iOS App Development",
+        "title": "Android & iOS App Development | Shams Ullah Baig",
+        "desc": "Android and iOS app development by Shams Ullah Baig: cross-platform mobile apps with their back end, APIs and AI features, published to both stores.",
+        "eyebrow": "Service · Mobile Apps",
+        "h1": "Android & iOS App Development",
+        "lead": "I build mobile apps for Android and iOS together with the back end, APIs and web platform behind them, and take them all the way to Google Play and the App Store. I launched the LevelUp Android and iOS apps for LevelUpSkills.io, an AI-powered learning platform.",
+        "offer_title": "What I build",
+        "offer": [
+            ("Android & iOS apps", "One product on both platforms, so your users get the same experience on any phone."),
+            ("App + web platform", "A mobile app that shares accounts, data and APIs with your website or web app, like LevelUp."),
+            ("Back end & APIs", "Node.js and NestJS APIs, authentication, databases and cloud hosting behind the app."),
+            ("AI features", "AI chat, recommendations and personalized content inside the app, using OpenAI or Claude."),
+            ("Store publishing", "Google Play and App Store listings, builds, review submission and updates."),
+            ("Maintenance & updates", "New features, OS updates and fixes after launch."),
+        ],
+        "stack": ["Android", "iOS", "Cross-platform apps", "React", "TypeScript", "Node.js", "NestJS", "REST APIs", "AWS", "Google Play Console", "App Store Connect", "OpenAI", "Claude"],
+        "process": [
+            ("Plan the app", "Who uses it, the core screens and what must work offline or in real time. You get a clear scope and estimate."),
+            ("Design & prototype", "Screens and user flows agreed before code, tested on real phones."),
+            ("Build in sprints", "Working builds you can install every week or two, plus the back end and APIs."),
+            ("Launch & support", "Store listings, review submission, release and updates after launch."),
+        ],
+        "projects": ["levelupskills-ai-learning-platform", "agentra-ai-agents", "uxl-pos-point-of-sale"],
+        "faq": [
+            ("Do you build apps for both Android and iOS?", "Yes. I build apps for both platforms and publish them to Google Play and the App Store, as I did for LevelUpSkills.io."),
+            ("Do I need separate Android and iOS apps?", "Usually not. A cross-platform app shares most of its code between Android and iOS, which saves time and cost and keeps both versions in step."),
+            ("Can you build the back end and website too?", "Yes. As a full-stack developer I build the APIs, database, admin panel and web platform the app connects to, so one developer handles the whole product."),
+            ("Can you add AI to a mobile app?", 'Yes: AI chat, recommendations, search and personalized learning or content. See <a href="/ai-agent-development/">AI agent development</a>.'),
+            ("Do you publish the app to the stores?", "Yes. I prepare the builds, store listings and screenshots and handle review submissions for Google Play and the App Store. The developer accounts should be in your name."),
+            ("How long does it take to build a mobile app?", "A focused first version usually takes about two to four months, depending on the number of screens, integrations and whether the back end already exists. It is delivered in working builds along the way."),
+            ("How much does a mobile app cost?", "It depends on the features, integrations and whether a back end is needed. After a short free call I give you a fixed quote for a defined first version."),
+            ("How do I start?", f"Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> or message me on <a href=\"{WHATSAPP}\">WhatsApp</a> with what your app should do."),
+        ],
+        "service_type": "Mobile app development",
+    },
+    {
         "slug": "seo-aeo-services",
         "nav": "SEO & AEO",
         "name": "SEO & AEO: Rank on Google and in AI Answers",
@@ -819,6 +936,8 @@ def join_and(items):
 def project_service(p):
     if p["tag"] in ("Travel", "Travel + AI"):
         return "tourism-website-development", "tourism website and AI agent"
+    if p["tag"] == "EdTech + Mobile":
+        return "mobile-app-development", "Android and iOS app development"
     if p["tag"] in ("AI", "AI + ERP"):
         return "ai-agent-development", "AI agent development"
     return "hire-full-stack-developer", "full-stack development"

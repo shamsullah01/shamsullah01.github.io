@@ -1,6 +1,6 @@
 # Shams Ullah Baig: Full-Stack Developer & AI Engineer
 
-> Shams Ullah Baig (also known as Shams, Shams Ullah or Shams Baig; GitHub: shamsullah01) is a Full-Stack Developer and AI Engineer based in Islamabad, Pakistan. He builds AI agents and chatbots, and full-stack web applications with React, Node.js, NestJS and TypeScript. He has 3+ years of experience delivering production software for government, healthcare, fintech, retail and tourism clients, and is available for remote, freelance and full-time work.
+> Shams Ullah Baig (also known as Shams, Shams Ullah or Shams Baig; GitHub: shamsullah01) is a Full-Stack Developer and AI Engineer based in Islamabad, Pakistan. He builds AI agents and chatbots, full-stack web applications with React, Node.js, NestJS and TypeScript, and Android and iOS mobile apps. He has 3+ years of experience delivering production software for government, healthcare, fintech, retail, education and tourism clients, and is available for remote, freelance and full-time work.
 
 - Website: https://shamsullahbaig.valour.ai/
 - GitHub: https://github.com/shamsullah01
@@ -27,6 +27,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 ## Services
 
 - AI agents and chatbots trained on a business's own documents: answering customers, qualifying leads, booking appointments
+- Android and iOS mobile apps, with the back end and web platform behind them, published to Google Play and the App Store
 - Tourism websites for tour operators: moving from WordPress to fast custom Next.js sites, trip catalogues, group departures, and AI travel agents that answer travellers 24/7
 - Full-stack web applications: database design, REST APIs, authentication, admin dashboards, responsive React front ends
 - SaaS and multi-tenant platforms, including point-of-sale and inventory systems
@@ -58,6 +59,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
 - [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
+- [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store
+- [Ismaili Books](https://ismailibooks.org/): free multilingual digital library of 314 books in 9 languages, with right-to-left scripts, search and Q&A
 - [Exploria.pk](https://www.exploria.pk/): Pakistan tour operator website moved from WordPress to custom Next.js (about 100 tours, treks and group departures), with AI agents being added for traveller enquiries
 - [Elham Asia](https://www.elhamasia.com/): website for a licensed Islamabad tour operator offering K2 Base Camp treks and expeditions
 - [EVRAAH](https://evraah.com/): his own EV charger locator and route planner for Pakistan
@@ -75,6 +78,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
+- [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
 - [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
@@ -82,6 +86,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS case study](https://shamsullahbaig.valour.ai/projects/promis-product-management-system/)
 - [IMS case study](https://shamsullahbaig.valour.ai/projects/ims-ai-enterprise-platform/)
 - [UXL POS case study](https://shamsullahbaig.valour.ai/projects/uxl-pos-point-of-sale/)
+- [LevelUpSkills.io case study](https://shamsullahbaig.valour.ai/projects/levelupskills-ai-learning-platform/)
+- [Ismaili Books case study](https://shamsullahbaig.valour.ai/projects/ismaili-books-digital-library/)
 - [Exploria.pk case study](https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/)
 - [Elham Asia case study](https://shamsullahbaig.valour.ai/projects/elham-asia-tour-operator-website/)
 - [EVRAAH case study](https://shamsullahbaig.valour.ai/projects/evraah-ev-charger-locator/)

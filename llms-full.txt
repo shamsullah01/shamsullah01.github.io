@@ -1,6 +1,6 @@
 # Shams Ullah Baig: Full-Stack Developer & AI Engineer
 
-> Shams Ullah Baig (also known as Shams, Shams Ullah or Shams Baig; GitHub: shamsullah01) is a Full-Stack Developer and AI Engineer based in Islamabad, Pakistan. He builds AI agents and chatbots, and full-stack web applications with React, Node.js, NestJS and TypeScript. He has 3+ years of experience delivering production software for government, healthcare, fintech, retail and tourism clients, and is available for remote, freelance and full-time work.
+> Shams Ullah Baig (also known as Shams, Shams Ullah or Shams Baig; GitHub: shamsullah01) is a Full-Stack Developer and AI Engineer based in Islamabad, Pakistan. He builds AI agents and chatbots, full-stack web applications with React, Node.js, NestJS and TypeScript, and Android and iOS mobile apps. He has 3+ years of experience delivering production software for government, healthcare, fintech, retail, education and tourism clients, and is available for remote, freelance and full-time work.
 
 - Website: https://shamsullahbaig.valour.ai/
 - GitHub: https://github.com/shamsullah01
@@ -27,6 +27,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 ## Services
 
 - AI agents and chatbots trained on a business's own documents: answering customers, qualifying leads, booking appointments
+- Android and iOS mobile apps, with the back end and web platform behind them, published to Google Play and the App Store
 - Tourism websites for tour operators: moving from WordPress to fast custom Next.js sites, trip catalogues, group departures, and AI travel agents that answer travellers 24/7
 - Full-stack web applications: database design, REST APIs, authentication, admin dashboards, responsive React front ends
 - SaaS and multi-tenant platforms, including point-of-sale and inventory systems
@@ -58,6 +59,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
 - [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
+- [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store
+- [Ismaili Books](https://ismailibooks.org/): free multilingual digital library of 314 books in 9 languages, with right-to-left scripts, search and Q&A
 - [Exploria.pk](https://www.exploria.pk/): Pakistan tour operator website moved from WordPress to custom Next.js (about 100 tours, treks and group departures), with AI agents being added for traveller enquiries
 - [Elham Asia](https://www.elhamasia.com/): website for a licensed Islamabad tour operator offering K2 Base Camp treks and expeditions
 - [EVRAAH](https://evraah.com/): his own EV charger locator and route planner for Pakistan
@@ -75,6 +78,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [AI Chatbot Development & ChatGPT Integration](https://shamsullahbaig.valour.ai/ai-chatbot-development/): chatbots trained on a business's documents, OpenAI/Claude integration
 - [Hire a React & Next.js Developer](https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/): React, Next.js, MERN and Node.js development
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
+- [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
 - [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
@@ -82,6 +86,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS case study](https://shamsullahbaig.valour.ai/projects/promis-product-management-system/)
 - [IMS case study](https://shamsullahbaig.valour.ai/projects/ims-ai-enterprise-platform/)
 - [UXL POS case study](https://shamsullahbaig.valour.ai/projects/uxl-pos-point-of-sale/)
+- [LevelUpSkills.io case study](https://shamsullahbaig.valour.ai/projects/levelupskills-ai-learning-platform/)
+- [Ismaili Books case study](https://shamsullahbaig.valour.ai/projects/ismaili-books-digital-library/)
 - [Exploria.pk case study](https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/)
 - [Elham Asia case study](https://shamsullahbaig.valour.ai/projects/elham-asia-tour-operator-website/)
 - [EVRAAH case study](https://shamsullahbaig.valour.ai/projects/evraah-ev-charger-locator/)
@@ -159,7 +165,7 @@ AI / LLM: OpenAI, Claude, LangChain, LlamaIndex, RAG (retrieval-augmented genera
 Yes. He worked on Agentra by Valour AI, which builds AI agents trained on a business's own documents (price lists, hours and policies). The agents work 24/7, answer customers, screen prospects and schedule appointments directly into the calendar.
 
 ### What projects has he delivered?
-Live projects include the DTS Gilgit-Baltistan government tourism licensing portal, PROMIS (a product management information system for a diagnostics company), IMS for USS Group, the multi-tenant UXL POS system, the Exploria.pk tour operator website (moved from WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, the Agentra AI agent platform and EVRAAH, his own EV charger locator and route planner for Pakistan.
+Live projects include the DTS Gilgit-Baltistan government tourism licensing portal, PROMIS (a product management information system for a diagnostics company), IMS for USS Group, the multi-tenant UXL POS system, the LevelUpSkills.io AI learning platform with its Android and iOS apps, the Ismaili Books multilingual digital library (314 books in 9 languages), the Exploria.pk tour operator website (moved from WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, the Agentra AI agent platform and EVRAAH, his own EV charger locator and route planner for Pakistan.
 
 ### Does he work remotely with international clients?
 Yes. He worked remotely with an international client at ValourAI, collaborating across time zones through code reviews, async standups and agile sprints. He is open to remote, freelance and full-time roles.
@@ -431,6 +437,52 @@ A: A typical tour operator site takes about three to six weeks, depending on how
 Q: How do I start?
 A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your current website link and I'll reply with what I'd change.
 
+## Service: Android & iOS App Development
+URL: https://shamsullahbaig.valour.ai/mobile-app-development/
+
+I build mobile apps for Android and iOS together with the back end, APIs and web platform behind them, and take them all the way to Google Play and the App Store. I launched the LevelUp Android and iOS apps for LevelUpSkills.io, an AI-powered learning platform.
+
+### What I build
+- Android & iOS apps: One product on both platforms, so your users get the same experience on any phone.
+- App + web platform: A mobile app that shares accounts, data and APIs with your website or web app, like LevelUp.
+- Back end & APIs: Node.js and NestJS APIs, authentication, databases and cloud hosting behind the app.
+- AI features: AI chat, recommendations and personalized content inside the app, using OpenAI or Claude.
+- Store publishing: Google Play and App Store listings, builds, review submission and updates.
+- Maintenance & updates: New features, OS updates and fixes after launch.
+
+### How we'll work
+- Plan the app: Who uses it, the core screens and what must work offline or in real time. You get a clear scope and estimate.
+- Design & prototype: Screens and user flows agreed before code, tested on real phones.
+- Build in sprints: Working builds you can install every week or two, plus the back end and APIs.
+- Launch & support: Store listings, review submission, release and updates after launch.
+
+Tech: Android, iOS, Cross-platform apps, React, TypeScript, Node.js, NestJS, REST APIs, AWS, Google Play Console, App Store Connect, OpenAI, Claude
+
+### FAQ
+Q: Do you build apps for both Android and iOS?
+A: Yes. I build apps for both platforms and publish them to Google Play and the App Store, as I did for LevelUpSkills.io.
+
+Q: Do I need separate Android and iOS apps?
+A: Usually not. A cross-platform app shares most of its code between Android and iOS, which saves time and cost and keeps both versions in step.
+
+Q: Can you build the back end and website too?
+A: Yes. As a full-stack developer I build the APIs, database, admin panel and web platform the app connects to, so one developer handles the whole product.
+
+Q: Can you add AI to a mobile app?
+A: Yes: AI chat, recommendations, search and personalized learning or content. See AI agent development.
+
+Q: Do you publish the app to the stores?
+A: Yes. I prepare the builds, store listings and screenshots and handle review submissions for Google Play and the App Store. The developer accounts should be in your name.
+
+Q: How long does it take to build a mobile app?
+A: A focused first version usually takes about two to four months, depending on the number of screens, integrations and whether the back end already exists. It is delivered in working builds along the way.
+
+Q: How much does a mobile app cost?
+A: It depends on the features, integrations and whether a back end is needed. After a short free call I give you a fixed quote for a defined first version.
+
+Q: How do I start?
+A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with what your app should do.
+
 ## Service: SEO & AEO: Rank on Google and in AI Answers
 URL: https://shamsullahbaig.valour.ai/seo-aeo-services/
 
@@ -476,6 +528,61 @@ A: This site itself: answer-first pages, FAQ and Person schema, llms.txt for AI 
 
 Q: How do I start?
 A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your website link, and I'll send you the top issues I find.
+
+## Project: LevelUpSkills.io
+Case study: https://shamsullahbaig.valour.ai/projects/levelupskills-ai-learning-platform/
+Live site: https://levelupskills.io/
+Type: AI-powered learning platform with Android & iOS apps · Client: LevelUpSkills.io · Role: Developer: web platform and Android & iOS apps · Industry: Education / EdTech
+Tech: React, Android app, iOS app, AI personalization, REST APIs, LMS
+
+An AI-powered learning platform that maps learners' skills to real industry roles using SFIA, the global framework for IT skills, with skill tracks, roadmaps and bootcamps, an LMS for training institutes, and apps for Android and iOS.
+
+LevelUpSkills.io prepares learners for real jobs. It is built on SFIA (Skills Framework for the Information Age), so a learner's skills are assessed, placed at a level and matched to industry roles, and the platform suggests AI-personalized learning paths, skill tracks, roadmaps, bootcamps and sponsored courses.
+For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform and launched its Android and iOS apps.
+
+What he built:
+- Work on the React web platform at levelupskills.io
+- The LevelUp Android and iOS apps, launched on Google Play and the App Store
+- The platform's learning experience on mobile, so learners can follow their tracks and courses on their phones
+Key features:
+- Free SFIA-aligned skills assessment
+- Skills mapped to levels and industry roles, with a role-match score
+- Skill tracks, roadmaps, bootcamps, learning paths and sponsored courses
+- White-label LMS for institutes: registration, payments, progress tracking and certificates
+- Certificate verification links
+- Android and iOS apps
+Results:
+- Web platform live at levelupskills.io
+- Android and iOS apps live on Google Play and the App Store
+- 5 partner institutes listed on the platform
+
+## Project: Ismaili Books
+Case study: https://shamsullahbaig.valour.ai/projects/ismaili-books-digital-library/
+Live site: https://ismailibooks.org/
+Type: Multilingual digital library · Client: Ismaili Books (ismailibooks.org) · Role: Developer: design, build and launch · Industry: Publishing / Digital library
+Tech: Custom code, Multilingual (9 languages), Right-to-left (RTL) layout, Search, Technical SEO
+
+A free online library of 314 books on Ismaili history, thought and literature in 9 languages, with search, author and subject pages, and a questions-and-answers section.
+
+Ismaili Books makes 314 books free to read and download in Urdu, English, Persian, Gujarati, Burushaski, Arabic, French, Swedish and Tajik. Readers browse by language, author or subject, search the whole collection, and read answers to common questions drawn from the Qur'an and the books in the library.
+The main challenge is language. The site mixes right-to-left scripts (Urdu, Persian, Arabic and Burushaski) with Gujarati, Cyrillic Tajik and Latin text, and each is marked with the right language and direction so pages display correctly and search engines understand them.
+
+What he built:
+- A custom-coded library website, launched live at ismailibooks.org
+- A catalogue of 314 books with language, author and subject pages
+- Search across titles and authors in several scripts
+- Right-to-left layouts for Urdu, Persian, Arabic and Burushaski, with correct language tags
+- A questions section with answers on topics such as Imamat, beliefs, practice and history
+- Free reading and download for every book
+Key features:
+- 314 books in 9 languages, including 120 in Urdu and 98 in English
+- Browse by language, author or subject
+- Multi-script search
+- Questions and answers by topic
+- Recently added books on the homepage
+Results:
+- Live at ismailibooks.org
+- 314 books in 9 languages, free to read and download
 
 ## Project: Exploria.pk
 Case study: https://shamsullahbaig.valour.ai/projects/exploria-pakistan-tour-operator-website/
