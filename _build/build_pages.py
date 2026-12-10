@@ -787,7 +787,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#03070d">
 <link rel="canonical" href="{url}">
-<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="{SITE}/llms.txt">
+<link rel="describedby" type="text/plain" title="LLM-friendly summary (llms.txt)" href="{SITE}/llms.txt">
 <link rel="alternate" type="application/rss+xml" title="Shams Ullah Baig blog" href="{SITE}/feed.xml">
 <meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="en_US">
@@ -812,7 +812,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">
 {ld_json}
 </script>
@@ -1436,6 +1436,56 @@ def post_images_ld(x):
     return imgs or f"{SITE}/assets/og.jpg"
 
 
+def slugify(text):
+    text = unescape(strip_tags(text)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")[:60] or "section"
+
+
+def add_heading_ids(html):
+    """Give every <h2> a stable id and return (html, [(id, text)]) for the table of contents."""
+    toc, seen = [], set()
+
+    def sub(m):
+        text = m.group(1)
+        hid = slugify(text)
+        while hid in seen:
+            hid += "-2"
+        seen.add(hid)
+        toc.append((hid, unescape(strip_tags(text))))
+        return f'<h2 id="{hid}">{text}</h2>'
+    return re.sub(r"<h2>(.*?)</h2>", sub, html), toc
+
+
+def toc_box(toc):
+    if len(toc) < 3:
+        return ""
+    items = "".join(f'<li><a href="#{i}">{escape(t)}</a></li>' for i, t in toc)
+    return f'<nav class="toc" aria-label="In this article"><strong>In this article</strong><ol>{items}</ol></nav>'
+
+
+def takeaways_box(x):
+    if not x.get("takeaways"):
+        return ""
+    items = "".join(f"<li>{escape(t)}</li>" for t in x["takeaways"])
+    return f'<div class="takeaways"><strong>Key takeaways</strong><ul>{items}</ul></div>'
+
+
+def sources_block(x):
+    if not x.get("sources"):
+        return ""
+    items = "".join(f'<li><a href="{escape(u)}" rel="noopener" target="_blank">{escape(l)}</a></li>' for l, u in x["sources"])
+    return f'<h2 id="sources">Sources and further reading</h2><ul class="sources">{items}</ul>'
+
+
+def related_posts(x, n=3):
+    """Posts sharing the most tags (then the same service), newest first."""
+    tags = set(x["tags"])
+
+    def score(o):
+        return (len(tags & set(o["tags"])) + (1 if o["service"] == x["service"] else 0), o["date"])
+    return sorted((o for o in POSTS if o["slug"] != x["slug"]), key=score, reverse=True)[:n]
+
+
 def post_card(x):
     thumb = picture(x["slug"], PHOTOS[x["slug"]][0]) if x["slug"] in PHOTOS else ""
     return (f'<a class="post" href="/blog/{x["slug"]}/">{thumb}<small>{nice_date(x["date"])} · {" · ".join(escape(t) for t in x["tags"])}</small>'
@@ -1463,8 +1513,11 @@ def post_page(x):
                 "dateModified": NOW,
                 "inLanguage": "en",
                 "keywords": ", ".join(x["tags"]),
+                "articleSection": x["tags"][0],
+                **({"citation": [u for _, u in x["sources"]]} if x.get("sources") else {}),
                 "wordCount": len(strip_tags(x["answer"] + x["body"]).split()),
-                "author": {"@id": PERSON_ID, "@type": "Person", "name": "Shams Ullah Baig", "url": f"{SITE}/about/"},
+                "author": {"@id": PERSON_ID, "@type": "Person", "name": "Shams Ullah Baig", "url": f"{SITE}/about/",
+                           "jobTitle": "Full-Stack Developer & AI Engineer", "sameAs": [LINKEDIN, GITHUB, X_URL]},
                 "publisher": {"@id": PERSON_ID},
                 "isPartOf": {"@id": f"{SITE}/blog/#blog"},
                 "about": {"@id": f"{SITE}/{svc['slug']}/#service"},
@@ -1483,29 +1536,38 @@ def post_page(x):
     faqs = "".join(
         f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>'
         for i, (q, a) in enumerate(x["faq"]))
-    others = [o for o in POSTS if o["slug"] != x["slug"]][:3]
+    others = related_posts(x)
+    article, toc = add_heading_ids(with_diagram(x["slug"], x["body"]))
+    updated = x.get("updated")
+    when = f'<time datetime="{x["date"]}">{nice_date(x["date"])}</time>'
+    if updated and updated != x["date"]:
+        when = f'Updated <time datetime="{updated}">{nice_date(updated)}</time>'
     body = f"""{topbar("blog")}
 <main>
   {crumbs(trail)}
   <section class="hero">
     <span class="eyebrow">{" · ".join(escape(t) for t in x["tags"])}</span>
     <h1 class="title-font metal post-title">{escape(x["h1"])}</h1>
-    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="{x["date"]}">{nice_date(x["date"])}</time> · {reading_minutes(x["body"])} min read</p>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · {when} · {reading_minutes(x["body"])} min read</p>
   </section>
 
   <div class="grid">
     <article class="content">
       <p class="summary"><strong>Short answer:</strong> {escape(x["answer"])}</p>
+      {takeaways_box(x)}
       {photo_figure(x["slug"]) if x["slug"] in PHOTOS else ""}
-      {with_diagram(x["slug"], x["body"])}
-      <h2>FAQ</h2>
+      {toc_box(toc)}
+      {article}
+      <h2 id="faq">Frequently asked questions</h2>
       {faqs}
+      {sources_block(x)}
       <p>Need help with this? See my <a href="/{svc["slug"]}/">{escape(svc["name"])}</a> service, or <a href="/#contact">get in touch</a>.</p>
     </article>
     <aside class="side">
       <div class="box">
         <h2>About the author</h2>
-        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, with 3+ years building production web apps, AI agents and SEO/AEO-ready sites, including the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">Gilgit-Baltistan tourism portal</a> and <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>. B.S. Computer Science, SZABIST.</p>
+        <p class="author-links"><a href="{LINKEDIN}" rel="me noopener" target="_blank">LinkedIn</a> · <a href="{GITHUB}" rel="me noopener" target="_blank">GitHub</a> · <a href="/about/">Full profile</a></p>
         <a class="btn primary" href="mailto:{EMAIL}">Email me</a>
       </div>
       <div class="box">
@@ -1513,7 +1575,7 @@ def post_page(x):
         <p><a href="/{svc["slug"]}/">{escape(svc["name"])}</a></p>
       </div>
       <div class="box">
-        <h2>More articles</h2>
+        <h2>Related articles</h2>
         <ul class="links">{"".join(f'<li><a href="/blog/{o["slug"]}/">{escape(o["h1"])}</a></li>' for o in others)}</ul>
       </div>
     </aside>
@@ -1702,9 +1764,15 @@ def llms_full():
                   f"Short answer: {x['answer']}", ""]
         body = re.sub(r"<h2>(.*?)</h2>", lambda m: "\n### " + m.group(1) + "\n", x["body"])
         body = re.sub(r"<li>", "- ", body)
+        body = re.sub(r"</t[hd]>\s*<t[hd]>", " | ", body)
+        body = re.sub(r"<tr>", "\n", body)
+        if x.get("takeaways"):
+            parts += ["Key takeaways:"] + [f"- {k}" for k in x["takeaways"]] + [""]
         parts += [re.sub(r"\n{3,}", "\n\n", t(body)).strip(), "", "### FAQ"]
         for q, a in x["faq"]:
             parts += [f"Q: {q}", f"A: {t(a)}", ""]
+        if x.get("sources"):
+            parts += ["Sources:"] + [f"- {l}: {u}" for l, u in x["sources"]] + [""]
     parts.append(f"Last updated: {TODAY}")
     with open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(parts) + "\n")

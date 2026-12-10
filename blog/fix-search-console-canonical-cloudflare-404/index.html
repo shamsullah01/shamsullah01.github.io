@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fix “Google Chose Different Canonical” &amp; Cloudflare 404s</title>
-<meta name="description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
+<meta name="description" content="How to fix &#x27;Duplicate, Google chose different canonical than user&#x27; in Search Console, plus 404s on Cloudflare&#x27;s /cdn-cgi/l/email-protection URLs.">
 <meta name="author" content="Shams Ullah Baig">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#03070d">
 <link rel="canonical" href="https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/">
-<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="https://shamsullahbaig.valour.ai/llms.txt">
+<link rel="describedby" type="text/plain" title="LLM-friendly summary (llms.txt)" href="https://shamsullahbaig.valour.ai/llms.txt">
 <link rel="alternate" type="application/rss+xml" title="Shams Ullah Baig blog" href="https://shamsullahbaig.valour.ai/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Shams Ullah Baig">
 <meta property="og:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
-<meta property="og:description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
+<meta property="og:description" content="How to fix &#x27;Duplicate, Google chose different canonical than user&#x27; in Search Console, plus 404s on Cloudflare&#x27;s /cdn-cgi/l/email-protection URLs.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/">
 <meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg">
 <meta property="og:image:alt" content="A laptop showing charts and reports on a desk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
-<meta name="twitter:description" content="How to fix Search Console&#x27;s &#x27;Duplicate, Google chose different canonical than user&#x27; and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.">
+<meta name="twitter:description" content="How to fix &#x27;Duplicate, Google chose different canonical than user&#x27; in Search Console, plus 404s on Cloudflare&#x27;s /cdn-cgi/l/email-protection URLs.">
 <meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg">
 <meta name="twitter:image:alt" content="A laptop showing charts and reports on a desk">
 <meta name="twitter:site" content="@Shamsullah999">
@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,8 +44,8 @@
       "@id": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/#post",
       "headline": "How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console",
       "name": "Fix “Google Chose Different Canonical” & Cloudflare 404s",
-      "description": "How to fix Search Console's 'Duplicate, Google chose different canonical than user' and 404s on /cdn-cgi/l/email-protection on a Cloudflare site.",
-      "abstract": "“Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare's Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in \u003c!--email_off--> comments.",
+      "description": "How to fix 'Duplicate, Google chose different canonical than user' in Search Console, plus 404s on Cloudflare's /cdn-cgi/l/email-protection URLs.",
+      "abstract": "“Duplicate, Google chose different canonical than user” means Google treats your page as a duplicate and indexed another URL instead of the one your canonical tag names. Fix it by 301-redirecting every duplicate version to your preferred URL and making canonicals, sitemaps and internal links all agree. 404s on /cdn-cgi/l/email-protection come from Cloudflare Email Address Obfuscation; turn it off or wrap emails in email_off comments.",
       "url": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
       "image": [
@@ -72,15 +72,30 @@
         }
       ],
       "datePublished": "2026-12-09T09:00:00+05:00",
-      "dateModified": "2026-12-09T16:05:49+05:00",
+      "dateModified": "2026-12-10T10:49:06+05:00",
       "inLanguage": "en",
-      "keywords": "Technical SEO, Search Console, Cloudflare",
-      "wordCount": 520,
+      "keywords": "Search Console, Canonical URLs, Cloudflare",
+      "articleSection": "Search Console",
+      "citation": [
+        "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://support.google.com/webmasters/answer/9012289",
+        "https://support.google.com/webmasters/answer/7440203",
+        "https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/",
+        "https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/"
+      ],
+      "wordCount": 1332,
       "author": {
         "@id": "https://shamsullahbaig.valour.ai/#person",
         "@type": "Person",
         "name": "Shams Ullah Baig",
-        "url": "https://shamsullahbaig.valour.ai/about/"
+        "url": "https://shamsullahbaig.valour.ai/about/",
+        "jobTitle": "Full-Stack Developer & AI Engineer",
+        "sameAs": [
+          "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/",
+          "https://github.com/shamsullah01",
+          "https://x.com/Shamsullah999"
+        ]
       },
       "publisher": {
         "@id": "https://shamsullahbaig.valour.ai/#person"
@@ -98,10 +113,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is 'Google chose different canonical' an error?",
+          "name": "Is 'Google chose different canonical than user' an error?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a status rather than an error, but it means the page you want indexed is not the one Google shows. It is worth fixing for important pages."
+            "text": "It is an indexing status, not an error. It matters when the URL Google chose is the wrong one, such as an old domain or an http version, or when a page you care about is missing from the index."
           }
         },
         {
@@ -109,7 +124,15 @@
           "name": "How long does it take Google to accept my canonical?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "After fixing redirects and signals, it usually takes from a few days to a few weeks, depending on how often Google crawls your site."
+            "text": "After you fix redirects and signals, it usually takes from a few days to a few weeks, depending on how often Google crawls the affected pages. Requesting indexing for key URLs can speed up the first recrawl."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I force Google to use my canonical URL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A canonical tag is a hint. A one-hop 301 redirect from the duplicate is the strongest signal you control, combined with consistent sitemaps and internal links."
           }
         },
         {
@@ -117,15 +140,23 @@
           "name": "Does Cloudflare email obfuscation hurt SEO?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It creates 404 URLs that Search Console reports and hides your email from crawlers that do not run JavaScript. Most sites are better off turning it off."
+            "text": "It does not directly lower rankings, but it creates 404 URLs that clutter Search Console and hides your email from crawlers that do not run JavaScript. Most business sites are better off turning it off."
           }
         },
         {
           "@type": "Question",
-          "name": "What does \u003c!--email_off--> do?",
+          "name": "What does the email_off comment do in Cloudflare?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It tells Cloudflare not to obfuscate email addresses in the HTML between \u003c!--email_off--> and \u003c!--/email_off-->."
+            "text": "Cloudflare does not obfuscate email addresses that sit between \u003c!--email_off--> and \u003c!--/email_off--> comments in the HTML, so those addresses stay as plain text and links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I block /cdn-cgi/ in robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not necessary once obfuscation is off, because the links disappear from your pages. Blocking also does not remove URLs already reported; they drop out as Google recrawls."
           }
         },
         {
@@ -133,7 +164,7 @@
           "name": "Can you fix my Search Console errors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. See my SEO and AEO service."
+            "text": "Yes. I diagnose canonical, redirect, Cloudflare and indexing issues and fix them in the code and configuration. See my SEO and AEO services."
           }
         }
       ]
@@ -186,9 +217,9 @@
     <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console</span></nav>
     <div class="hero">
-    <span class="eyebrow">Technical SEO · Search Console · Cloudflare</span>
+    <span class="eyebrow">Search Console · Canonical URLs · Cloudflare</span>
     <h1 class="title-font metal post-title">How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console</h1>
-    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="2026-12-09">9 December 2026</time> · 2 min read</p>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · Updated <time datetime="2026-12-10">10 December 2026</time> · 6 min read</p>
   </div>
   </section>
   <section class="slide body-slide">
@@ -196,52 +227,87 @@
 
   <div class="grid">
     <article class="content">
-      <p class="summary"><strong>Short answer:</strong> “Duplicate, Google chose different canonical than user” means Google found pages it considers duplicates and picked a different URL as the main one than your canonical tag says. It is common right after a domain move. Fix it by making the old URLs 301-redirect to the new ones, keeping canonicals, sitemap and internal links on the new URL, then requesting indexing and validating the fix. 404s on /cdn-cgi/l/email-protection come from Cloudflare&#x27;s Email Obfuscation rewriting mailto links; turn that feature off or wrap pages in &lt;!--email_off--&gt; comments.</p>
+      <p class="summary"><strong>Short answer:</strong> “Duplicate, Google chose different canonical than user” means Google treats your page as a duplicate and indexed another URL instead of the one your canonical tag names. Fix it by 301-redirecting every duplicate version to your preferred URL and making canonicals, sitemaps and internal links all agree. 404s on /cdn-cgi/l/email-protection come from Cloudflare Email Address Obfuscation; turn it off or wrap emails in email_off comments.</p>
+      <div class="takeaways"><strong>Key takeaways</strong><ul><li>A canonical tag is a hint, not a rule: Google weighs redirects, canonicals, sitemaps and internal links together before choosing which URL to index.</li><li>URL Inspection shows both the user-declared and the Google-selected canonical, which tells you exactly which URL Google prefers.</li><li>The fix is consistency: one-hop 301 redirects to the preferred URL, plus canonicals, sitemap and internal links that all name the same URL.</li><li>404s on /cdn-cgi/l/email-protection come from Cloudflare Email Address Obfuscation and disappear once it is turned off or bypassed with email_off comments.</li><li>Behind Cloudflare, use Full or Full (strict) SSL mode with Always Use HTTPS so origin redirects do not point to http://.</li></ul></div>
       <figure class="post-photo"><picture><source srcset="/assets/blog/fix-search-console-canonical-cloudflare-404.webp" type="image/webp"><img src="/assets/blog/fix-search-console-canonical-cloudflare-404.jpg" alt="A laptop showing charts and reports on a desk" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/macbook-laptop-DUAHA1V312" rel="nofollow noopener" target="_blank">Marc Chouinard / StockSnap</a> (CC0)</figcaption></figure>
-      <p>I hit both of these on this portfolio after moving it from <code>shamsullah01.github.io</code> to a custom domain behind Cloudflare. Here is what caused them and how I fixed them.</p>
-
-<h2>What does "Duplicate, Google chose different canonical than user" mean?</h2>
-<p>Your page says, through <code>&lt;link rel="canonical"&gt;</code>, "this URL is the original". Google looked at the signals (redirects, internal links, sitemaps, which version it saw first, content similarity) and decided another URL is the original instead. Google then indexes its choice and leaves yours out.</p>
+      <nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-does-duplicate-google-chose-different-canonical-than-us">What does &quot;Duplicate, Google chose different canonical than user&quot; mean?</a></li><li><a href="#what-causes-google-to-choose-a-different-canonical">What causes Google to choose a different canonical?</a></li><li><a href="#how-do-you-fix-google-chose-different-canonical">How do you fix &quot;Google chose different canonical&quot;?</a></li><li><a href="#when-can-you-ignore-a-different-canonical">When can you ignore a different canonical?</a></li><li><a href="#why-does-search-console-show-404s-on-cdn-cgi-l-email-protect">Why does Search Console show 404s on /cdn-cgi/l/email-protection?</a></li><li><a href="#how-do-you-fix-the-cloudflare-email-protection-404">How do you fix the Cloudflare email-protection 404?</a></li><li><a href="#why-do-redirects-go-to-http-behind-cloudflare">Why do redirects go to http:// behind Cloudflare?</a></li><li><a href="#what-i-found-on-this-site-after-moving-it-behind-cloudflare">What I found on this site after moving it behind Cloudflare</a></li></ol></nav>
+      <h2 id="what-does-duplicate-google-chose-different-canonical-than-us">What does "Duplicate, Google chose different canonical than user" mean?</h2>
+<p>It means your page declares one URL as the original with <code>&lt;link rel="canonical"&gt;</code>, but Google decided a different URL is the better representative and indexed that one instead. Your declared URL is excluded from the index.</p>
+<p>Google's documentation is explicit that a canonical tag is <strong>a hint, not a rule</strong>. Google weighs several signals: redirects and canonical tags are strong signals, sitemap inclusion is a weaker one, and internal links, HTTPS and how long it has known each URL also count. When those signals disagree, Google picks for itself.</p>
+<p>It is easy to confuse with two related statuses in the Page indexing report:</p>
+<table>
+<thead><tr><th>Status</th><th>What it means</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Alternate page with proper canonical tag</td><td>Google agreed with your canonical</td><td>None</td></tr>
+<tr><td>Duplicate without user-selected canonical</td><td>No canonical set; Google chose</td><td>Add a canonical</td></tr>
+<tr><td>Duplicate, Google chose different canonical than user</td><td>Google overrode your canonical</td><td>Fix signals</td></tr>
+</tbody>
+</table>
 
 <figure class="post-diagram"><a href="/assets/blog/fix-search-console-canonical-cloudflare-404-diagram.svg" target="_blank"><img src="/assets/blog/fix-search-console-canonical-cloudflare-404-diagram.svg" alt="Diagram: Search Console issues and their fixes. Duplicate canonical: Google chose different canonical than user, Old domain, http or www versions still live, 301 every version to one URL; align canonicals, sitemap, links; 404 email-protection: 404 on /cdn-cgi/l/email-protection, Cloudflare Email Obfuscation links, Wrap pages in email_off or turn the feature off; Redirects to http://: Redirects point to http, not https, Cloudflare SSL set to Flexible, Set SSL to Full and enable Always Use HTTPS." width="960" height="540" loading="lazy" decoding="async"></a><figcaption>Search Console issues and their fixes</figcaption></figure>
 
-<h2>Common causes</h2>
+<h2 id="what-causes-google-to-choose-a-different-canonical">What causes Google to choose a different canonical?</h2>
+<p>The cause is almost always conflicting signals, or pages that genuinely look the same. These are the cases I see most often.</p>
 <ul>
-<li><strong>A recent domain or HTTPS move.</strong> Google still trusts the old URLs it has known for longer.</li>
-<li><strong>Both versions resolve.</strong> http and https, www and non-www, or the old domain still serving pages instead of redirecting.</li>
-<li><strong>Mixed signals.</strong> The sitemap, internal links or hreflang point to a different version than the canonical tag.</li>
-<li><strong>Near-duplicate content.</strong> Several pages built from the same template with only a few words changed.</li>
+<li><strong>A recent domain or HTTPS move.</strong> Google has known the old URLs longer and keeps trusting them until it has recrawled the redirects. This is the most common cause, and the subject of my guide to <a href="/blog/change-domain-without-losing-seo/">changing domain without losing SEO</a>.</li>
+<li><strong>Several versions still load.</strong> http and https, www and non-www, with and without a trailing slash, or the old domain still serving pages with status 200 instead of redirecting.</li>
+<li><strong>Mixed signals.</strong> The canonical says one URL while the sitemap, internal links, hreflang or structured data use another.</li>
+<li><strong>Near-duplicate content.</strong> Location or service pages built from one template with only the city name changed.</li>
+<li><strong>Parameter URLs.</strong> Tracking or filter parameters that create many URLs for the same content.</li>
 </ul>
 
-<h2>How to fix it</h2>
+<h2 id="how-do-you-fix-google-chose-different-canonical">How do you fix "Google chose different canonical"?</h2>
+<p>Make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.</p>
 <ol>
-<li>Use URL Inspection on an affected page and read "Google-selected canonical". That tells you which URL Google prefers.</li>
-<li>Make every alternative version (old domain, http, www) 301-redirect to the exact canonical URL, including the trailing slash.</li>
-<li>Check that the canonical tag, sitemap, internal links, Open Graph URL and structured data all use the same URL.</li>
-<li>Make sure the pages are genuinely different, with unique titles, descriptions, headings and content.</li>
-<li>Request indexing for the affected pages, resubmit the sitemap, then click "Validate fix". After a domain move it can take a few weeks to settle.</li>
+<li><strong>Inspect an affected URL.</strong> In Search Console, run URL Inspection and compare "User-declared canonical" with "Google-selected canonical". The Google-selected one is the URL you need to redirect or differentiate.</li>
+<li><strong>Redirect every alternative version.</strong> Old domain, http, www and slash variants should each return a single 301 to the exact canonical URL. Test with <code>curl -I</code> and confirm there is one hop, not two or three.</li>
+<li><strong>Align every reference.</strong> The canonical tag, XML sitemap, internal links, Open Graph <code>og:url</code> and structured data <code>url</code> values should all use the identical URL, including protocol and trailing slash.</li>
+<li><strong>Differentiate genuine near-duplicates.</strong> Give each page a unique title, description, H1 and substantial content of its own, or merge pages that do not deserve to exist separately.</li>
+<li><strong>Request indexing</strong> for the most important affected pages and resubmit the sitemap.</li>
+<li><strong>Validate the fix</strong> in the Page indexing report. Validation can take days to weeks, depending on how often Google crawls the site.</li>
 </ol>
+<p>Two things not to do: do not block the duplicate in robots.txt, because Google then cannot see its canonical or redirect, and do not use noindex as a canonicalization tool. Google's canonicalization guidance warns against both.</p>
 
-<h2>Why does Search Console show 404s on /cdn-cgi/l/email-protection?</h2>
-<p>If your site runs through Cloudflare with Email Address Obfuscation turned on (under Scrape Shield), Cloudflare rewrites every email address and <code>mailto:</code> link in your HTML into a link like <code>/cdn-cgi/l/email-protection#…</code> and decodes it with JavaScript in the browser. Googlebot follows the rewritten link, gets a 404, and reports it. It also hides your email from AI tools that read your page without running JavaScript.</p>
+<h2 id="when-can-you-ignore-a-different-canonical">When can you ignore a different canonical?</h2>
+<p>If Google picked a URL that is genuinely the same content and is the one you would want people to land on, the status is harmless. The page is still represented in search through Google's choice.</p>
+<p>It is worth fixing when Google chose an old domain, an http version, a URL with tracking parameters, or a different page entirely. In those cases the URL shown in results is not the one you want, or a page you care about is missing from the index altogether.</p>
 
-<h2>How to fix the Cloudflare email-protection 404</h2>
+<h2 id="why-does-search-console-show-404s-on-cdn-cgi-l-email-protect">Why does Search Console show 404s on /cdn-cgi/l/email-protection?</h2>
+<p>These 404s come from Cloudflare's <strong>Email Address Obfuscation</strong> feature, which Cloudflare enables by default when you add a site. It rewrites every email address and <code>mailto:</code> link in your HTML into a link like <code>/cdn-cgi/l/email-protection#...</code>, then decodes it with JavaScript in the visitor's browser to hide it from spam harvesters.</p>
+<p>Googlebot discovers that rewritten link, requests it, and gets an error page, which then appears in the "Not found (404)" report. The 404s do not damage your other pages' rankings, but they clutter the report and make real problems harder to spot. The feature also hides your email address from AI tools and crawlers that read HTML without running JavaScript, which works against you if you want your contact details quoted.</p>
+
+<h2 id="how-do-you-fix-the-cloudflare-email-protection-404">How do you fix the Cloudflare email-protection 404?</h2>
+<p>Turn off Email Address Obfuscation, or stop it from touching the parts of the page that contain your email. Pick one of these options.</p>
+<ol>
+<li><strong>Turn it off for the whole site.</strong> In the current Cloudflare dashboard it sits under Security, then Settings (older dashboards list it under Scrape Shield). Switch Email Address Obfuscation to Off.</li>
+<li><strong>Exclude specific emails.</strong> Wrap them in comments so Cloudflare skips them: <code>&lt;!--email_off--&gt;hello@example.com&lt;!--/email_off--&gt;</code>.</li>
+<li><strong>Turn it off for certain URLs only</strong> with a Cloudflare Configuration Rule, if you want protection elsewhere.</li>
+</ol>
+<p>Then purge the Cloudflare cache so pages are served without the rewritten links, and click "Validate fix" on the 404 report. The old <code>/cdn-cgi/</code> URLs drop out as Google recrawls and keeps getting the same result, typically over a few weeks.</p>
+
+<h2 id="why-do-redirects-go-to-http-behind-cloudflare">Why do redirects go to http:// behind Cloudflare?</h2>
+<p>If a redirect on your HTTPS site points to an <code>http://</code> URL, Cloudflare is most likely connecting to your origin over plain HTTP. That happens with the <strong>Flexible</strong> SSL mode, where the visitor uses HTTPS to Cloudflare but Cloudflare talks to the origin over HTTP.</p>
+<p>The origin then builds redirects, such as adding a missing trailing slash, using the scheme it sees: http. The visitor goes https, then http, then back to https: a redirect chain on every affected URL, and another inconsistent signal for canonicalization.</p>
 <ul>
-<li><strong>Option 1:</strong> in the Cloudflare dashboard, go to Scrape Shield and turn off Email Address Obfuscation.</li>
-<li><strong>Option 2:</strong> wrap the HTML where emails appear (or the whole body) in <code>&lt;!--email_off--&gt;</code> and <code>&lt;!--/email_off--&gt;</code> comments. Cloudflare skips those areas.</li>
+<li>Set the SSL/TLS encryption mode to <strong>Full (strict)</strong> if your origin has a valid certificate, as GitHub Pages provides for a configured custom domain. Use Full only if strict is not possible.</li>
+<li>Turn on <strong>Always Use HTTPS</strong> so any http request is upgraded at Cloudflare's edge.</li>
+<li>Link internally to the final URL form, with the trailing slash, so most visitors and crawlers never trigger the origin redirect at all.</li>
 </ul>
-<p>Then click "Validate fix" on the 404 report. The old URLs drop out as Google re-crawls.</p>
 
-<h2>Bonus: redirects going to http:// behind Cloudflare</h2>
-<p>If redirects on your site point to <code>http://</code> even though you use HTTPS, your Cloudflare SSL mode is probably "Flexible", so the origin (for example GitHub Pages) thinks the visitor is on http. Set SSL/TLS mode to "Full" and turn on "Always Use HTTPS".</p>
-      <h2>FAQ</h2>
-      <details class="faq" open><summary><h3>Is &#x27;Google chose different canonical&#x27; an error?</h3></summary><p>It is a status rather than an error, but it means the page you want indexed is not the one Google shows. It is worth fixing for important pages.</p></details><details class="faq"><summary><h3>How long does it take Google to accept my canonical?</h3></summary><p>After fixing redirects and signals, it usually takes from a few days to a few weeks, depending on how often Google crawls your site.</p></details><details class="faq"><summary><h3>Does Cloudflare email obfuscation hurt SEO?</h3></summary><p>It creates 404 URLs that Search Console reports and hides your email from crawlers that do not run JavaScript. Most sites are better off turning it off.</p></details><details class="faq"><summary><h3>What does &lt;!--email_off--&gt; do?</h3></summary><p>It tells Cloudflare not to obfuscate email addresses in the HTML between &lt;!--email_off--&gt; and &lt;!--/email_off--&gt;.</p></details><details class="faq"><summary><h3>Can you fix my Search Console errors?</h3></summary><p>Yes. See my <a href="/seo-aeo-services/">SEO and AEO service</a>.</p></details>
+<h2 id="what-i-found-on-this-site-after-moving-it-behind-cloudflare">What I found on this site after moving it behind Cloudflare</h2>
+<p>I ran into all three issues on this portfolio after moving it from <code>shamsullah01.github.io</code> to a custom domain with Cloudflare in front of GitHub Pages.</p>
+<p>The canonical status appeared on pages Google had known at the github.io address. Every canonical tag already named the new domain, so the fix was not in the tags. It was in the other signals: the github.io redirects, the sitemap and the internal links all had to name exactly the same URLs. The email-protection 404s appeared because my contact email was in the page HTML and Cloudflare's obfuscation was on by default. Checking redirects with <code>curl -I</code> showed the third issue: a request for a URL without its trailing slash came back as a 301 to the <code>http://</code> version, adding a hop before the final HTTPS page. The automatic redirect from the old github.io address also lands on <code>http://</code> first, so even a correct move can produce a two-hop chain unless Always Use HTTPS is on at the edge.</p>
+<p>None of these show up in a typical automated SEO score. You find them by reading Search Console and the raw HTTP responses together, which is how I approach every <a href="/blog/what-is-an-seo-audit/">SEO audit</a>. The same site also publishes <a href="/blog/what-is-llms-txt/">llms.txt</a> and allows AI crawlers, so clean URLs and readable contact details matter for <a href="/blog/how-to-show-up-in-google-ai-overviews/">AI Overviews and other answer engines</a> as well as classic search.</p>
+      <h2 id="faq">Frequently asked questions</h2>
+      <details class="faq" open><summary><h3>Is &#x27;Google chose different canonical than user&#x27; an error?</h3></summary><p>It is an indexing status, not an error. It matters when the URL Google chose is the wrong one, such as an old domain or an http version, or when a page you care about is missing from the index.</p></details><details class="faq"><summary><h3>How long does it take Google to accept my canonical?</h3></summary><p>After you fix redirects and signals, it usually takes from a few days to a few weeks, depending on how often Google crawls the affected pages. Requesting indexing for key URLs can speed up the first recrawl.</p></details><details class="faq"><summary><h3>Can I force Google to use my canonical URL?</h3></summary><p>No. A canonical tag is a hint. A one-hop 301 redirect from the duplicate is the strongest signal you control, combined with consistent sitemaps and internal links.</p></details><details class="faq"><summary><h3>Does Cloudflare email obfuscation hurt SEO?</h3></summary><p>It does not directly lower rankings, but it creates 404 URLs that clutter Search Console and hides your email from crawlers that do not run JavaScript. Most business sites are better off turning it off.</p></details><details class="faq"><summary><h3>What does the email_off comment do in Cloudflare?</h3></summary><p>Cloudflare does not obfuscate email addresses that sit between &lt;!--email_off--&gt; and &lt;!--/email_off--&gt; comments in the HTML, so those addresses stay as plain text and links.</p></details><details class="faq"><summary><h3>Should I block /cdn-cgi/ in robots.txt?</h3></summary><p>It is not necessary once obfuscation is off, because the links disappear from your pages. Blocking also does not remove URLs already reported; they drop out as Google recrawls.</p></details><details class="faq"><summary><h3>Can you fix my Search Console errors?</h3></summary><p>Yes. I diagnose canonical, redirect, Cloudflare and indexing issues and fix them in the code and configuration. See my <a href="/seo-aeo-services/">SEO and AEO services</a>.</p></details>
+      <h2 id="sources">Sources and further reading</h2><ul class="sources"><li><a href="https://developers.google.com/search/docs/crawling-indexing/canonicalization" rel="noopener" target="_blank">Google Search Central: What is URL canonicalization</a></li><li><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener" target="_blank">Google Search Central: How to specify a canonical URL</a></li><li><a href="https://support.google.com/webmasters/answer/9012289" rel="noopener" target="_blank">Search Console Help: URL Inspection tool</a></li><li><a href="https://support.google.com/webmasters/answer/7440203" rel="noopener" target="_blank">Search Console Help: Page indexing report</a></li><li><a href="https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/" rel="noopener" target="_blank">Cloudflare Docs: Email Address Obfuscation</a></li><li><a href="https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/" rel="noopener" target="_blank">Cloudflare Docs: Encryption (SSL/TLS) modes</a></li></ul>
       <p>Need help with this? See my <a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a> service, or <a href="/#contact">get in touch</a>.</p>
     </article>
     <aside class="side">
       <div class="box">
         <h2>About the author</h2>
-        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, with 3+ years building production web apps, AI agents and SEO/AEO-ready sites, including the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">Gilgit-Baltistan tourism portal</a> and <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>. B.S. Computer Science, SZABIST.</p>
+        <p class="author-links"><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/shamsullah01" rel="me noopener" target="_blank">GitHub</a> · <a href="/about/">Full profile</a></p>
         <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Email me</a>
       </div>
       <div class="box">
@@ -249,8 +315,8 @@
         <p><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></p>
       </div>
       <div class="box">
-        <h2>More articles</h2>
-        <ul class="links"><li><a href="/blog/what-is-aeo-answer-engine-optimization/">What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?</a></li><li><a href="/blog/what-is-llms-txt/">What Is llms.txt, and Does Your Website Need One?</a></li><li><a href="/blog/wordpress-vs-custom-website-tour-operators/">WordPress vs a Custom Website for Tour Operators: Which Is Better?</a></li></ul>
+        <h2>Related articles</h2>
+        <ul class="links"><li><a href="/blog/change-domain-without-losing-seo/">How to Change Your Domain Without Losing SEO</a></li><li><a href="/blog/how-to-measure-aeo-geo-success/">How to Measure AEO and GEO Success: 6 Metrics That Matter</a></li><li><a href="/blog/what-is-an-seo-audit/">What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist</a></li></ul>
       </div>
     </aside>
   </div>

@@ -173,3 +173,19 @@ footer{margin-top:10px}
 .content figcaption a{color:var(--muted)}
 .post picture{display:block;margin:-20px -20px 6px}
 .post picture img{display:block;width:100%;height:auto;aspect-ratio:960/504;object-fit:cover;border-radius:10px 10px 0 0}
+/* article on-page extras */
+.content h2[id]{scroll-margin-top:90px}
+.takeaways,.toc{margin:0 0 24px;padding:16px 18px;border-radius:10px;background:rgba(11,22,38,.75);box-shadow:inset 0 0 0 1px var(--line)}
+.takeaways strong,.toc strong{display:block;font-family:Oswald,sans-serif;font-weight:500;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.takeaways ul{margin:0}
+.toc ol{margin:0;columns:2;column-gap:28px}
+.toc li{color:#c3cdd9;font-size:14px;margin-bottom:6px;break-inside:avoid}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.content table{width:100%;border-collapse:collapse;margin:16px 0 22px;font-size:14px}
+.content th,.content td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);color:#c3cdd9}
+.content th{color:#e8eef5;font-weight:600;background:rgba(255,255,255,.05);white-space:nowrap}
+.content blockquote{margin:18px 0;padding:12px 18px;border-left:3px solid var(--pill);background:rgba(255,255,255,.03);color:#dbe3ec}
+.content .sources li{font-size:14px}
+.author-links{font-size:13px}
+@media (max-width:640px){.toc ol{columns:1}.content table{display:block;overflow-x:auto}.content th{white-space:normal}}

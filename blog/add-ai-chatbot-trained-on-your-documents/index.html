@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to Add an AI Chatbot Trained on Your Own Documents</title>
-<meta name="description" content="How a business chatbot trained on your own PDFs, FAQs and price lists works (RAG), what it costs to run, how to stop wrong answers, and how to launch one.">
+<meta name="description" content="Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.">
 <meta name="author" content="Shams Ullah Baig">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#03070d">
 <link rel="canonical" href="https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/">
-<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="https://shamsullahbaig.valour.ai/llms.txt">
+<link rel="describedby" type="text/plain" title="LLM-friendly summary (llms.txt)" href="https://shamsullahbaig.valour.ai/llms.txt">
 <link rel="alternate" type="application/rss+xml" title="Shams Ullah Baig blog" href="https://shamsullahbaig.valour.ai/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Shams Ullah Baig">
 <meta property="og:title" content="How to Add an AI Chatbot Trained on Your Own Documents">
-<meta property="og:description" content="How a business chatbot trained on your own PDFs, FAQs and price lists works (RAG), what it costs to run, how to stop wrong answers, and how to launch one.">
+<meta property="og:description" content="Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/">
 <meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg">
 <meta property="og:image:alt" content="A typed business document on a clipboard on a desk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to Add an AI Chatbot Trained on Your Own Documents">
-<meta name="twitter:description" content="How a business chatbot trained on your own PDFs, FAQs and price lists works (RAG), what it costs to run, how to stop wrong answers, and how to launch one.">
+<meta name="twitter:description" content="Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.">
 <meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg">
 <meta name="twitter:image:alt" content="A typed business document on a clipboard on a desk">
 <meta name="twitter:site" content="@Shamsullah999">
@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,10 +42,10 @@
     {
       "@type": "BlogPosting",
       "@id": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/#post",
-      "headline": "How to Add an AI Chatbot Trained on Your Own Documents",
+      "headline": "How Do You Add an AI Chatbot Trained on Your Own Documents?",
       "name": "How to Add an AI Chatbot Trained on Your Own Documents",
-      "description": "How a business chatbot trained on your own PDFs, FAQs and price lists works (RAG), what it costs to run, how to stop wrong answers, and how to launch one.",
-      "abstract": "To add an AI chatbot that answers from your own documents, you collect your content (FAQs, price lists, policies, PDFs), split it into chunks and store it in a searchable index, then connect a language model such as OpenAI's GPT or Anthropic's Claude so that every answer is based only on the most relevant chunks. This method is called RAG (retrieval-augmented generation). You then add a chat widget to your site, a hand-off to a human, and test it on real customer questions before launch.",
+      "description": "Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.",
+      "abstract": "To add an AI chatbot trained on your own documents, collect your FAQs, policies, price lists and PDFs, split them into short chunks, convert each chunk into an embedding and store them in a vector index. For each question, the bot retrieves the closest chunks and a model such as GPT or Claude answers only from them. This is called RAG. Then add a chat widget, human hand-off and testing.",
       "url": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/",
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/",
       "image": [
@@ -72,15 +72,30 @@
         }
       ],
       "datePublished": "2026-12-09T09:00:00+05:00",
-      "dateModified": "2026-12-09T16:05:49+05:00",
+      "dateModified": "2026-12-10T10:49:06+05:00",
       "inLanguage": "en",
-      "keywords": "AI chatbots, RAG, AI agents",
-      "wordCount": 530,
+      "keywords": "AI chatbots, RAG, Embeddings, AI agents",
+      "articleSection": "AI chatbots",
+      "citation": [
+        "https://platform.openai.com/docs/guides/embeddings",
+        "https://platform.openai.com/docs/guides/retrieval",
+        "https://docs.claude.com/en/docs/build-with-claude/embeddings",
+        "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+        "https://genai.owasp.org/llm-top-10/",
+        "https://platform.openai.com/docs/pricing"
+      ],
+      "wordCount": 1398,
       "author": {
         "@id": "https://shamsullahbaig.valour.ai/#person",
         "@type": "Person",
         "name": "Shams Ullah Baig",
-        "url": "https://shamsullahbaig.valour.ai/about/"
+        "url": "https://shamsullahbaig.valour.ai/about/",
+        "jobTitle": "Full-Stack Developer & AI Engineer",
+        "sameAs": [
+          "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/",
+          "https://github.com/shamsullah01",
+          "https://x.com/Shamsullah999"
+        ]
       },
       "publisher": {
         "@id": "https://shamsullahbaig.valour.ai/#person"
@@ -106,34 +121,50 @@
         },
         {
           "@type": "Question",
-          "name": "Do I need to train my own AI model?",
+          "name": "Do I need to fine-tune my own AI model?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Most business chatbots use an existing model such as GPT or Claude with RAG over your documents. No custom model training is needed."
+            "text": "No. Most business chatbots use an existing model such as GPT or Claude with RAG over your documents. Fine-tuning is mainly useful for style or format, not for storing facts."
           }
         },
         {
           "@type": "Question",
-          "name": "Which is better for a chatbot, OpenAI or Claude?",
+          "name": "Can a chatbot read PDFs and Word files?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both work well. The choice depends on cost, the languages you need, the length of your documents and your data requirements. A well-built chatbot can switch providers."
+            "text": "Yes. The text is extracted, chunked and indexed. Scanned PDFs need OCR first, and tables often need cleaning so prices and figures stay correct."
           }
         },
         {
           "@type": "Question",
-          "name": "Is my business data safe with an AI chatbot?",
+          "name": "How many documents can a RAG chatbot handle?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use the providers' business APIs, which have stricter data terms than consumer apps, and keep your documents in your own cloud account where possible."
+            "text": "From a few pages to many thousands. Because only the most relevant chunks are sent with each question, a larger library mostly affects indexing and storage, not the cost per answer."
           }
         },
         {
           "@type": "Question",
-          "name": "Can you build a chatbot for my business?",
+          "name": "Can the chatbot answer in Urdu or other languages?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. See AI chatbot development and AI agent development."
+            "text": "Yes, current models handle many languages including Urdu, but test retrieval and answers in each language you need before launch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I update what the chatbot knows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Edit the source document and re-index it. With RAG the change takes effect on the next question, with no retraining."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build a document chatbot for my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. See AI chatbot development, or AI agent development if it also needs to book, qualify leads or update your systems."
           }
         }
       ]
@@ -156,7 +187,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "How to Add an AI Chatbot Trained on Your Own Documents",
+          "name": "How Do You Add an AI Chatbot Trained on Your Own Documents?",
           "item": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/"
         }
       ]
@@ -184,11 +215,11 @@
 <main>
   <section class="slide hero-slide">
     <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">How to Add an AI Chatbot Trained on Your Own Documents</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">How Do You Add an AI Chatbot Trained on Your Own Documents?</span></nav>
     <div class="hero">
-    <span class="eyebrow">AI chatbots · RAG · AI agents</span>
-    <h1 class="title-font metal post-title">How to Add an AI Chatbot Trained on Your Own Documents</h1>
-    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="2026-12-09">9 December 2026</time> · 2 min read</p>
+    <span class="eyebrow">AI chatbots · RAG · Embeddings · AI agents</span>
+    <h1 class="title-font metal post-title">How Do You Add an AI Chatbot Trained on Your Own Documents?</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · Updated <time datetime="2026-12-10">10 December 2026</time> · 6 min read</p>
   </div>
   </section>
   <section class="slide body-slide">
@@ -196,51 +227,111 @@
 
   <div class="grid">
     <article class="content">
-      <p class="summary"><strong>Short answer:</strong> To add an AI chatbot that answers from your own documents, you collect your content (FAQs, price lists, policies, PDFs), split it into chunks and store it in a searchable index, then connect a language model such as OpenAI&#x27;s GPT or Anthropic&#x27;s Claude so that every answer is based only on the most relevant chunks. This method is called RAG (retrieval-augmented generation). You then add a chat widget to your site, a hand-off to a human, and test it on real customer questions before launch.</p>
+      <p class="summary"><strong>Short answer:</strong> To add an AI chatbot trained on your own documents, collect your FAQs, policies, price lists and PDFs, split them into short chunks, convert each chunk into an embedding and store them in a vector index. For each question, the bot retrieves the closest chunks and a model such as GPT or Claude answers only from them. This is called RAG. Then add a chat widget, human hand-off and testing.</p>
+      <div class="takeaways"><strong>Key takeaways</strong><ul><li>A chatbot &quot;trained on your documents&quot; usually uses RAG: it retrieves relevant passages and answers only from them, without retraining the model.</li><li>The build is collect, chunk, embed, store, retrieve, instruct and test, and clean content matters more than the model choice.</li><li>Wrong answers are reduced by grounding instructions, source links, one source of truth, blocked topics and a test set of real questions.</li><li>Rough costs are a one-time build plus modest monthly AI usage and hosting, growing with traffic and integrations.</li><li>The widget fits any existing website, and adding actions such as booking turns the chatbot into an AI agent.</li></ul></div>
       <figure class="post-photo"><picture><source srcset="/assets/blog/add-ai-chatbot-trained-on-your-documents.webp" type="image/webp"><img src="/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg" alt="A typed business document on a clipboard on a desk" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/office-work-UP9J4EZYNJ" rel="nofollow noopener" target="_blank">Châu Thông Phan / StockSnap</a> (CC0)</figcaption></figure>
-      <h2>What does "trained on your documents" actually mean?</h2>
-<p>In most business chatbots the model is not retrained. Instead, the bot looks up the relevant parts of your documents for each question and passes them to the model with an instruction like "answer only from this information". That is RAG. It is cheaper than training a model, updates instantly when your documents change, and makes wrong answers much less likely.</p>
+      <nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-does-trained-on-your-documents-actually-mean">What does &quot;trained on your documents&quot; actually mean?</a></li><li><a href="#how-does-a-rag-chatbot-work">How does a RAG chatbot work?</a></li><li><a href="#how-do-you-build-one-step-by-step">How do you build one, step by step?</a></li><li><a href="#which-tools-and-models-should-you-use">Which tools and models should you use?</a></li><li><a href="#how-do-you-stop-the-chatbot-giving-wrong-answers">How do you stop the chatbot giving wrong answers?</a></li><li><a href="#how-much-does-a-document-chatbot-cost">How much does a document chatbot cost?</a></li><li><a href="#is-my-business-data-safe-with-an-ai-chatbot">Is my business data safe with an AI chatbot?</a></li><li><a href="#can-i-add-this-chatbot-to-my-existing-website">Can I add this chatbot to my existing website?</a></li><li><a href="#how-i-build-document-chatbots">How I build document chatbots</a></li></ol></nav>
+      <h2 id="what-does-trained-on-your-documents-actually-mean">What does "trained on your documents" actually mean?</h2>
+<p>In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is <strong>RAG</strong>, retrieval-augmented generation.</p>
+<p>RAG beats training (fine-tuning) a model for this job for three reasons:</p>
+<ul>
+<li><strong>Updates are instant.</strong> Change a price in your document, re-index it, and the bot uses the new price on the next question. A fine-tuned model would need retraining.</li>
+<li><strong>Answers are traceable.</strong> You can see exactly which passages the answer came from, and even show them to the customer as citations.</li>
+<li><strong>It is cheaper and more accurate for facts.</strong> Fine-tuning is better at teaching style or format than at storing facts reliably.</li>
+</ul>
 
 <figure class="post-diagram"><a href="/assets/blog/add-ai-chatbot-trained-on-your-documents-diagram.svg" target="_blank"><img src="/assets/blog/add-ai-chatbot-trained-on-your-documents-diagram.svg" alt="Diagram: How a chatbot trained on your documents works. Collect (FAQs, prices, policies, hours); Chunk &amp; embed (Short passages turned into vectors); Store (Vector database: Pinecone, FAISS, Chroma); Retrieve (Find the passages closest to the question); Generate (The model answers only from those passages); Act (Capture a lead, book, or hand to a person)." width="960" height="540" loading="lazy" decoding="async"></a><figcaption>How a chatbot trained on your documents works</figcaption></figure>
 
-<h2>How does a RAG chatbot work, step by step?</h2>
+<h2 id="how-does-a-rag-chatbot-work">How does a RAG chatbot work?</h2>
+<p>A RAG chatbot works in two phases: indexing your documents once (and whenever they change), then retrieving and answering for every question.</p>
+<h3>Indexing</h3>
+<p>Your documents are split into <strong>chunks</strong>, usually a few hundred words each, ideally along headings so each chunk covers one topic. Each chunk is turned into an <strong>embedding</strong>: a list of numbers that represents its meaning, produced by an embedding model. OpenAI's <a href="https://platform.openai.com/docs/guides/embeddings" rel="noopener" target="_blank">embeddings guide</a> explains the idea; texts with similar meaning get similar vectors, even if they use different words. The vectors are stored in a <strong>vector index</strong>.</p>
+<h3>Retrieval and answering</h3>
+<p>When a customer asks "Can I cancel my booking?", the question is embedded the same way, and the index returns the chunks closest in meaning, for example your cancellation policy. Those chunks, the question and your instructions go to a language model, which writes the answer. The model only "knows" your business through the chunks it is given at that moment.</p>
+
+<h2 id="how-do-you-build-one-step-by-step">How do you build one, step by step?</h2>
+<p>The build has seven steps, and the first one (content) matters more than the choice of model.</p>
 <ol>
-<li><strong>Collect content:</strong> FAQs, service and price lists, opening hours, policies, product sheets, past email answers.</li>
-<li><strong>Chunk and embed:</strong> split the content into short passages and turn each into an embedding (a numeric fingerprint of its meaning).</li>
-<li><strong>Store:</strong> save the embeddings in a vector database such as Pinecone, FAISS or Chroma.</li>
-<li><strong>Retrieve:</strong> when a customer asks something, find the passages closest in meaning to the question.</li>
-<li><strong>Generate:</strong> send the question and those passages to the model (GPT, Claude or similar) with strict instructions to answer only from them.</li>
-<li><strong>Act:</strong> optionally let the bot capture a lead, book an appointment or hand over to a person. At that point it becomes an AI agent rather than a simple chatbot.</li>
+<li><strong>Collect and clean content.</strong> FAQs, services and prices, policies, opening hours, product sheets and good past email replies. Remove outdated and contradictory versions; the bot will repeat whatever you give it.</li>
+<li><strong>Chunk it.</strong> Split by headings or questions, keep each chunk self-contained, and attach metadata such as document title, URL and last-updated date.</li>
+<li><strong>Embed and store.</strong> Use an embedding model (OpenAI offers them; Anthropic points developers to Voyage AI) and store the vectors in a vector store such as pgvector in Postgres, Pinecone, Chroma or FAISS.</li>
+<li><strong>Retrieve well.</strong> Combine vector search with keyword search (hybrid search) so exact terms like product codes are found, and return the top few chunks, not dozens.</li>
+<li><strong>Write the instructions.</strong> Tell the model its role, to answer only from the provided context, to say it does not know otherwise, and when to hand over to a person.</li>
+<li><strong>Add the widget and hand-off.</strong> A chat widget on your site, and a way to collect name and WhatsApp or email when the bot cannot help.</li>
+<li><strong>Test, launch and review.</strong> Run real questions from your inbox before launch, then read conversations weekly for the first month.</li>
 </ol>
 
-<h2>How do you stop the chatbot giving wrong answers?</h2>
+<h2 id="which-tools-and-models-should-you-use">Which tools and models should you use?</h2>
+<p>Any current model from a major provider can power a good document chatbot; the retrieval quality and your content decide most of the result. Choose tools for cost, language support and where your data needs to live.</p>
+<table>
+<thead>
+<tr><th>Layer</th><th>Common options</th><th>What to weigh</th></tr>
+</thead>
+<tbody>
+<tr><td>Language model</td><td>OpenAI GPT, Anthropic Claude</td><td>Quality, price, languages</td></tr>
+<tr><td>Embeddings</td><td>OpenAI, Voyage AI</td><td>Language support, cost</td></tr>
+<tr><td>Vector store</td><td>pgvector, Pinecone, Chroma</td><td>Hosting, scale, simplicity</td></tr>
+<tr><td>Backend</td><td>NestJS, Node.js, Python</td><td>Your team's stack</td></tr>
+<tr><td>Hosted option</td><td>OpenAI file search</td><td>Speed vs control</td></tr>
+</tbody>
+</table>
+<p>For a small business, I usually prefer pgvector inside an existing Postgres database: one less service to pay for and maintain. Hosted options such as OpenAI's <a href="https://platform.openai.com/docs/guides/retrieval" rel="noopener" target="_blank">retrieval and file search</a> are faster to set up but give you less control over chunking and ranking. Build it so the model provider can be swapped later.</p>
+
+<h2 id="how-do-you-stop-the-chatbot-giving-wrong-answers">How do you stop the chatbot giving wrong answers?</h2>
+<p>Most wrong answers come from bad retrieval or messy documents, not from the model. Fix the data and the instructions first.</p>
 <ul>
-<li>Instruct it to answer only from the retrieved content and to say "I don't know" otherwise.</li>
-<li>Keep the source documents clean, current and non-contradictory.</li>
-<li>Add a human hand-off: collect the customer's name and WhatsApp or email when the bot cannot help.</li>
-<li>Test with real questions from your inbox before launch, then review conversations weekly at first.</li>
-<li>Block topics it must never answer, such as legal or medical advice, or exact availability it cannot check.</li>
+<li><strong>Ground it:</strong> instruct the model to answer only from retrieved content and to say "I don't know, let me connect you with the team" otherwise. Anthropic's guide on <a href="https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations" rel="noopener" target="_blank">reducing hallucinations</a> recommends exactly this, plus asking for quotes from the source.</li>
+<li><strong>Show sources:</strong> link the page or document each answer came from, so customers and staff can check.</li>
+<li><strong>Keep one source of truth:</strong> one current price list, not three versions from different years.</li>
+<li><strong>Block risky topics:</strong> legal, medical or financial advice, and anything it cannot verify, such as live availability without a booking integration.</li>
+<li><strong>Build a test set:</strong> 30 to 50 real questions with correct answers, re-run after every content or prompt change.</li>
+<li><strong>Watch for prompt injection:</strong> users may type instructions aimed at the model. The <a href="https://genai.owasp.org/llm-top-10/" rel="noopener" target="_blank">OWASP Top 10 for LLM applications</a> lists it as the first risk; never give the bot secrets or powers it does not need.</li>
 </ul>
 
-<h2>What does it cost to run?</h2>
-<p>Running costs are mainly the AI provider's usage fees, charged per amount of text processed, plus hosting for the vector database and the chat service. For a small business answering a moderate number of chats, usage fees are typically modest; they grow with traffic and with longer documents per answer. Build cost depends on integrations: a bot that only answers is the simplest; booking, CRM and WhatsApp integrations add work.</p>
+<h2 id="how-much-does-a-document-chatbot-cost">How much does a document chatbot cost?</h2>
+<p>Cost has two parts: a one-time build and monthly running costs. Running costs are mostly AI usage fees, billed per token (small pieces of text), plus hosting.</p>
+<p>These are <strong>rough ranges</strong>, not quotes, and depend heavily on scope, languages and integrations:</p>
+<table>
+<thead>
+<tr><th>Item</th><th>Rough range</th><th>Main driver</th></tr>
+</thead>
+<tbody>
+<tr><td>Build (answers only)</td><td>USD 1,000 to 5,000</td><td>Content size, languages</td></tr>
+<tr><td>Build in Pakistan</td><td>PKR 250k to 1M</td><td>Same as above</td></tr>
+<tr><td>Add booking or CRM</td><td>USD 1,500 to 6,000+</td><td>Number of integrations</td></tr>
+<tr><td>AI usage per month</td><td>Tens of USD for low traffic</td><td>Chats and context size</td></tr>
+<tr><td>Hosting per month</td><td>USD 5 to 50</td><td>Vector store, server</td></tr>
+</tbody>
+</table>
+<p>Provider prices change often, so check the <a href="https://platform.openai.com/docs/pricing" rel="noopener" target="_blank">OpenAI pricing page</a> or Anthropic's pricing page before you budget. Sending fewer, better chunks per question is the easiest way to keep usage costs down.</p>
 
-<h2>Chatbot or AI agent: which do you need?</h2>
+<h2 id="is-my-business-data-safe-with-an-ai-chatbot">Is my business data safe with an AI chatbot?</h2>
+<p>It can be, if you use the providers' API (business) services rather than consumer chat apps, and design what the bot can see. OpenAI and Anthropic both state that API data is not used to train their models by default, but read their current terms for your case.</p>
 <ul>
-<li><strong>Chatbot:</strong> answers questions from your content.</li>
-<li><strong>AI agent:</strong> also takes actions, such as booking into a calendar, qualifying leads and updating a CRM. <a href="/projects/agentra-ai-agents/">Agentra by Valour AI</a>, which I worked on, builds agents that answer customers and book appointments 24/7.</li>
+<li>Only index documents you would be happy for a customer to read. The bot can quote anything it retrieves.</li>
+<li>Keep internal documents in a separate index, behind login, if staff also use the bot.</li>
+<li>Store keys on the server, never in the website's JavaScript.</li>
+<li>Log conversations for review, and do not ask customers for data you do not need.</li>
 </ul>
 
-<h2>Can I add this to my existing website?</h2>
-<p>Yes. A chat widget can be added to WordPress, Shopify or any custom site with a small script. The AI logic runs on a separate server, so you do not need to rebuild your site.</p>
-      <h2>FAQ</h2>
-      <details class="faq" open><summary><h3>What is RAG in a chatbot?</h3></summary><p>RAG (retrieval-augmented generation) means the chatbot first retrieves the most relevant passages from your own documents, then asks the language model to answer using only those passages.</p></details><details class="faq"><summary><h3>Do I need to train my own AI model?</h3></summary><p>No. Most business chatbots use an existing model such as GPT or Claude with RAG over your documents. No custom model training is needed.</p></details><details class="faq"><summary><h3>Which is better for a chatbot, OpenAI or Claude?</h3></summary><p>Both work well. The choice depends on cost, the languages you need, the length of your documents and your data requirements. A well-built chatbot can switch providers.</p></details><details class="faq"><summary><h3>Is my business data safe with an AI chatbot?</h3></summary><p>Use the providers' business APIs, which have stricter data terms than consumer apps, and keep your documents in your own cloud account where possible.</p></details><details class="faq"><summary><h3>Can you build a chatbot for my business?</h3></summary><p>Yes. See <a href="/ai-chatbot-development/">AI chatbot development</a> and <a href="/ai-agent-development/">AI agent development</a>.</p></details>
+<h2 id="can-i-add-this-chatbot-to-my-existing-website">Can I add this chatbot to my existing website?</h2>
+<p>Yes. The chat widget is a small script added to WordPress, Shopify or any custom site; the AI logic runs on a separate server, so you do not need to rebuild your website. The same backend can also serve WhatsApp or a mobile app later.</p>
+<p>If the bot needs to take actions, such as booking into a calendar or saving a lead to a CRM, it becomes an AI agent. I explain where that line sits in <a href="/blog/ai-agent-vs-chatbot/">AI agent vs chatbot</a> and the main designs in <a href="/blog/types-of-ai-agents/">types of AI agents</a>.</p>
+
+<h2 id="how-i-build-document-chatbots">How I build document chatbots</h2>
+<p>At ValourAI I worked on <a href="/projects/agentra-ai-agents/">Agentra</a>, custom AI agents trained on a business's own documents that answer customers, qualify leads and book appointments. The biggest lesson from that work: content preparation and retrieval tuning take more time than connecting the model, and they decide the quality.</p>
+<p>My usual stack is a NestJS backend, Postgres with pgvector, a provider-agnostic model layer and a lightweight widget. For multilingual content I test retrieval in each language separately; on the <a href="/projects/ismaili-books-digital-library/">Ismaili Books digital library</a>, with 314 books in 9 languages including right-to-left scripts, search across languages was a core requirement, and the same care applies to chatbot retrieval.</p>
+<p>Tour operators are a strong fit, because travellers ask the same questions at all hours. For <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>, AI agents for enquiries are being added on top of the new Next.js site. Read more in <a href="/blog/ai-agents-for-tour-operators/">AI agents for tour operators</a>, or see my <a href="/ai-chatbot-development/">AI chatbot development</a> service to scope one for your business.</p>
+      <h2 id="faq">Frequently asked questions</h2>
+      <details class="faq" open><summary><h3>What is RAG in a chatbot?</h3></summary><p>RAG (retrieval-augmented generation) means the chatbot first retrieves the most relevant passages from your own documents, then asks the language model to answer using only those passages.</p></details><details class="faq"><summary><h3>Do I need to fine-tune my own AI model?</h3></summary><p>No. Most business chatbots use an existing model such as GPT or Claude with RAG over your documents. Fine-tuning is mainly useful for style or format, not for storing facts.</p></details><details class="faq"><summary><h3>Can a chatbot read PDFs and Word files?</h3></summary><p>Yes. The text is extracted, chunked and indexed. Scanned PDFs need OCR first, and tables often need cleaning so prices and figures stay correct.</p></details><details class="faq"><summary><h3>How many documents can a RAG chatbot handle?</h3></summary><p>From a few pages to many thousands. Because only the most relevant chunks are sent with each question, a larger library mostly affects indexing and storage, not the cost per answer.</p></details><details class="faq"><summary><h3>Can the chatbot answer in Urdu or other languages?</h3></summary><p>Yes, current models handle many languages including Urdu, but test retrieval and answers in each language you need before launch.</p></details><details class="faq"><summary><h3>How do I update what the chatbot knows?</h3></summary><p>Edit the source document and re-index it. With RAG the change takes effect on the next question, with no retraining.</p></details><details class="faq"><summary><h3>Can you build a document chatbot for my business?</h3></summary><p>Yes. See <a href="/ai-chatbot-development/">AI chatbot development</a>, or <a href="/ai-agent-development/">AI agent development</a> if it also needs to book, qualify leads or update your systems.</p></details>
+      <h2 id="sources">Sources and further reading</h2><ul class="sources"><li><a href="https://platform.openai.com/docs/guides/embeddings" rel="noopener" target="_blank">OpenAI: Embeddings guide</a></li><li><a href="https://platform.openai.com/docs/guides/retrieval" rel="noopener" target="_blank">OpenAI: Retrieval and file search</a></li><li><a href="https://docs.claude.com/en/docs/build-with-claude/embeddings" rel="noopener" target="_blank">Anthropic: Embeddings with Claude</a></li><li><a href="https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations" rel="noopener" target="_blank">Anthropic: Reduce hallucinations</a></li><li><a href="https://genai.owasp.org/llm-top-10/" rel="noopener" target="_blank">OWASP: Top 10 for LLM Applications</a></li><li><a href="https://platform.openai.com/docs/pricing" rel="noopener" target="_blank">OpenAI: API pricing</a></li></ul>
       <p>Need help with this? See my <a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a> service, or <a href="/#contact">get in touch</a>.</p>
     </article>
     <aside class="side">
       <div class="box">
         <h2>About the author</h2>
-        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, building web apps, AI agents and SEO/AEO-ready sites.</p>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, with 3+ years building production web apps, AI agents and SEO/AEO-ready sites, including the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">Gilgit-Baltistan tourism portal</a> and <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>. B.S. Computer Science, SZABIST.</p>
+        <p class="author-links"><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/shamsullah01" rel="me noopener" target="_blank">GitHub</a> · <a href="/about/">Full profile</a></p>
         <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Email me</a>
       </div>
       <div class="box">
@@ -248,8 +339,8 @@
         <p><a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a></p>
       </div>
       <div class="box">
-        <h2>More articles</h2>
-        <ul class="links"><li><a href="/blog/what-is-aeo-answer-engine-optimization/">What Is AEO, and How Do You Get Your Business Recommended by ChatGPT?</a></li><li><a href="/blog/what-is-llms-txt/">What Is llms.txt, and Does Your Website Need One?</a></li><li><a href="/blog/wordpress-vs-custom-website-tour-operators/">WordPress vs a Custom Website for Tour Operators: Which Is Better?</a></li></ul>
+        <h2>Related articles</h2>
+        <ul class="links"><li><a href="/blog/ai-agent-vs-chatbot/">AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?</a></li><li><a href="/blog/ai-agents-for-tour-operators/">AI Agents for Tour Operators: How to Answer Travellers 24/7</a></li><li><a href="/blog/types-of-ai-agents/">What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use</a></li></ul>
       </div>
     </aside>
   </div>
