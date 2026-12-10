@@ -20,6 +20,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blog_posts import POSTS  # noqa: E402
 from blog_images import PHOTOS  # noqa: E402
 import blog_diagrams  # noqa: E402
+from service_extra import EXTRA  # noqa: E402
+from guides import GUIDES  # noqa: E402
 EMAIL = "shamsullahbaig999@gmail.com"
 WHATSAPP = "https://wa.me/923179292371"
 LINKEDIN = "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/"
@@ -769,6 +771,13 @@ SERVICES = [
 
 PROJ = {p["slug"]: p for p in PROJECTS}
 
+for _s in SERVICES:  # merge long-form extras (sections, FAQs, reading list) from service_extra.py
+    _e = EXTRA.get(_s["slug"], {})
+    _s["sections"] = _e.get("sections", "")
+    _s["reading"] = _e.get("reading", [])
+    if _e.get("faq"):
+        _s["faq"] = _s["faq"][:-1] + _e["faq"] + _s["faq"][-1:]
+
 
 # --------------------------------------------------------------------------------------
 # HTML helpers
@@ -811,7 +820,7 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=8">
+<link rel="stylesheet" href="/assets/site.css?v=9">
 <script type="application/ld+json">
 {ld_json}
 </script>
@@ -842,6 +851,7 @@ def topbar(active=""):
 def footer():
     projects = "".join(f'<li><a href="/projects/{p["slug"]}/">{escape(p["short"])}</a></li>' for p in PROJECTS)
     services = "".join(f'<li><a href="/{x["slug"]}/">{escape(x["name"])}</a></li>' for x in SERVICES)
+    guides_li = "".join(f'        <li><a href="/guides/{g["slug"]}/">{escape(g["title"].split(":")[0])}</a></li>\n' for g in GUIDES)
     return f"""<footer>
   <div class="foot">
     <div>
@@ -854,6 +864,7 @@ def footer():
 {services}
         <li><a href="/about/">About Shams Ullah Baig</a></li>
         <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
+{guides_li}
       </ul>
     </div>
     <div>
@@ -1182,6 +1193,7 @@ def service_page(s):
       <div class="steps">{offers}</div>
       <h2>How we'll work</h2>
       <div class="steps">{steps}</div>
+      {s.get("sections", "")}
       <h2>Projects I've delivered</h2>
       <div class="cards">{"".join(card(PROJ[x]) for x in s["projects"])}</div>
       <h2>Frequently asked questions</h2>
@@ -1192,7 +1204,7 @@ def service_page(s):
         <h2>Tech I use</h2>
         <div class="chips">{"".join(f"<span>{escape(t)}</span>" for t in s["stack"])}</div>
       </div>
-      {related_posts_box(s["slug"])}
+      {related_posts_box(s["slug"], s.get("reading", []))}
       <div class="box">
         <h2>At a glance</h2>
         <dl class="facts">
@@ -1383,8 +1395,9 @@ def nice_date(iso):
     return datetime.strptime(iso, "%Y-%m-%d").strftime("%-d %B %Y")
 
 
-def related_posts_box(service_slug):
+def related_posts_box(service_slug, reading=()):
     posts = [x for x in POSTS if x["service"] == service_slug]
+    posts += [POST[r] for r in reading if POST[r] not in posts]
     if not posts:
         return ""
     items = "".join(f'<li><a href="/blog/{x["slug"]}/">{escape(x["h1"])}</a></li>' for x in posts)
@@ -1573,6 +1586,7 @@ def post_page(x):
         <h2>Related service</h2>
         <p><a href="/{svc["slug"]}/">{escape(svc["name"])}</a></p>
       </div>
+      {guide_box(x)}
       <div class="box">
         <h2>Related articles</h2>
         <ul class="links">{"".join(f'<li><a href="/blog/{o["slug"]}/">{escape(o["h1"])}</a></li>' for o in others)}</ul>
@@ -1587,6 +1601,111 @@ def post_page(x):
                  .replace("</head>", f'<meta property="article:published_time" content="{x["date"]}T09:00:00+05:00">\n'
                                      f'<meta property="article:author" content="{SITE}/about/">\n</head>', 1)
                  + body + footer())
+
+
+POST = {x["slug"]: x for x in POSTS}
+GUIDE_OF = {}
+for _g in GUIDES:
+    for _h, _i, _slugs in _g["steps"]:
+        for _x in _slugs:
+            assert _x in POST, f"guide {_g['slug']}: unknown post {_x}"
+            assert _x not in GUIDE_OF, f"post {_x} is in two guides"
+            GUIDE_OF[_x] = _g
+_missing = [x["slug"] for x in POSTS if x["slug"] not in GUIDE_OF]
+assert not _missing, f"posts not in any guide: {_missing}"
+
+
+def guide_box(x):
+    g = GUIDE_OF.get(x["slug"])
+    if not g:
+        return ""
+    return (f'<div class="box"><h2>Part of a guide</h2><p><a href="/guides/{g["slug"]}/">{escape(g["h1"])}</a></p>'
+            f'<p class="author-links">Read the articles in order, from basics to results.</p></div>')
+
+
+def guide_page(g):
+    path = f"/guides/{g['slug']}/"
+    trail = [("Home", "/"), ("Blog", "/blog/"), (g["h1"], path)]
+    svc = SERVICE[g["service"]]
+    ordered = [POST[x] for _, _, slugs in g["steps"] for x in slugs]
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": f"{SITE}{path}#page",
+                "url": f"{SITE}{path}",
+                "name": g["title"],
+                "headline": g["h1"],
+                "description": g["desc"],
+                "inLanguage": "en",
+                "dateModified": NOW,
+                "author": {"@id": PERSON_ID},
+                "isPartOf": {"@id": f"{SITE}/#website"},
+                "about": {"@id": f"{SITE}/{svc['slug']}/#service"},
+                "hasPart": [{"@id": f"{SITE}/blog/{x['slug']}/#post"} for x in ordered],
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                    "numberOfItems": len(ordered),
+                    "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/blog/{x['slug']}/", "name": x["h1"]}
+                                        for i, x in enumerate(ordered)],
+                },
+            },
+            {
+                "@type": "FAQPage",
+                "@id": f"{SITE}{path}#faq",
+                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": unescape(strip_tags(a))}}
+                               for q, a in g["faq"]],
+            },
+            breadcrumb_ld(trail),
+        ],
+    }
+    toc = "".join(f'<li><a href="#step-{i + 1}">{escape(h)}</a></li>' for i, (h, _, _) in enumerate(g["steps"]))
+    steps = "".join(
+        f'<h2 id="step-{i + 1}">Step {i + 1}: {escape(h)}</h2><p>{escape(intro)}</p>'
+        f'<div class="posts guide-posts">{"".join(post_card(POST[x]) for x in slugs)}</div>'
+        for i, (h, intro, slugs) in enumerate(g["steps"]))
+    faqs = "".join(
+        f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>'
+        for i, (q, a) in enumerate(g["faq"]))
+    others = [o for o in GUIDES if o["slug"] != g["slug"]]
+    body = f"""{topbar("blog")}
+<main>
+  {crumbs(trail)}
+  <section class="hero">
+    <span class="eyebrow">{escape(g["eyebrow"])}</span>
+    <h1 class="title-font metal post-title">{escape(g["h1"])}</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · {len(ordered)} articles · {sum(reading_minutes(x["body"]) for x in ordered)} min total</p>
+  </section>
+  <div class="grid">
+    <article class="content">
+      {g["intro"]}
+      <nav class="toc" aria-label="Steps in this guide"><strong>The reading path</strong><ol>{toc}</ol></nav>
+      {steps}
+      <h2 id="faq">Frequently asked questions</h2>
+      {faqs}
+      <p>Want this done for you? See my <a href="/{svc["slug"]}/">{escape(svc["name"])}</a> service, or <a href="/#contact">get in touch</a>.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>About the author</h2>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, with 3+ years building production web apps, AI agents and SEO/AEO-ready sites.</p>
+        <a class="btn primary" href="mailto:{EMAIL}">Email me</a>
+      </div>
+      <div class="box">
+        <h2>Related service</h2>
+        <p><a href="/{svc["slug"]}/">{escape(svc["name"])}</a></p>
+      </div>
+      <div class="box">
+        <h2>Other guides</h2>
+        <ul class="links">{"".join(f'<li><a href="/guides/{o["slug"]}/">{escape(o["h1"])}</a></li>' for o in others)}</ul>
+      </div>
+    </aside>
+  </div>
+</main>
+"""
+    return write(path, head(g["title"], g["desc"], path, f"{SITE}/assets/og.jpg", ld) + body + footer())
 
 
 def blog_index():
@@ -1628,6 +1747,9 @@ def blog_index():
     <p class="lead">Straight answers to the questions businesses ask about ranking on Google and in AI answers, adding AI chatbots and agents, and building or hiring for web projects.</p>
     <p class="byline">New posts by RSS: <a href="/feed.xml">subscribe to the feed</a></p>
   </section>
+  <h2 class="guides-title">Start here: reading guides</h2>
+  <div class="guides">{"".join(f'<a class="guide" href="/guides/{g["slug"]}/"><small>{escape(g["eyebrow"])}</small><strong>{escape(g["h1"])}</strong><span>{sum(len(s[2]) for s in g["steps"])} articles in order</span></a>' for g in GUIDES)}</div>
+  <h2 class="guides-title">All articles</h2>
   <div class="posts">{"".join(post_card(x) for x in posts)}</div>
 </main>
 """
@@ -1722,6 +1844,12 @@ def sync_llms_blog():
         f"- [{x['h1']}]({SITE}/blog/{x['slug']}/): {x['desc']}\n"
         for x in sorted(POSTS, key=lambda x: x["date"], reverse=True)) + "\n"
     txt = re.sub(r"## Blog \(answers by Shams Ullah Baig\)\n.*?(?=## Optional\n)", lambda m: block, txt, flags=re.S)
+    guides = "## Guides (articles in reading order)\n\n" + "".join(
+        f"- [{g['h1']}]({SITE}/guides/{g['slug']}/): {g['desc']}\n" for g in GUIDES) + "\n"
+    if "## Guides (articles in reading order)" in txt:
+        txt = re.sub(r"## Guides \(articles in reading order\)\n.*?(?=## Blog )", lambda m: guides, txt, flags=re.S)
+    else:
+        txt = txt.replace("## Blog (answers by Shams Ullah Baig)", guides + "## Blog (answers by Shams Ullah Baig)", 1)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(txt)
 
@@ -1747,7 +1875,14 @@ def llms_full():
                   f"### {s['offer_title']}"]
         parts += [f"- {a}: {b}" for a, b in s["offer"]]
         parts += ["", "### How we'll work"] + [f"- {a}: {b}" for a, b in s["process"]]
-        parts += ["", f"Tech: {', '.join(s['stack'])}", "", "### FAQ"]
+        parts += ["", f"Tech: {', '.join(s['stack'])}", ""]
+        if s.get("sections"):
+            sec = re.sub(r"<h2>(.*?)</h2>", lambda m: "\n### " + m.group(1) + "\n", s["sections"])
+            sec = re.sub(r"<li>", "- ", sec)
+            sec = re.sub(r"</t[hd]>\s*<t[hd]>", " | ", sec)
+            sec = re.sub(r"<tr>", "\n", sec)
+            parts += [re.sub(r"\n{3,}", "\n\n", t(sec)).strip(), ""]
+        parts += ["### FAQ"]
         for q, a in s["faq"]:
             parts += [f"Q: {q}", f"A: {t(a)}", ""]
     for p in PROJECTS:
@@ -1758,6 +1893,11 @@ def llms_full():
         parts += ["What he built:"] + [f"- {x}" for x in p["built"]]
         parts += ["Key features:"] + [f"- {x}" for x in p["features"]]
         parts += ["Results:"] + [f"- {x}" for x in p["results"]] + [""]
+    for g in GUIDES:
+        parts += [f"## Guide: {g['h1']}", f"URL: {SITE}/guides/{g['slug']}/", "", t(g["intro"]).strip(), ""]
+        for i, (h, intro, slugs) in enumerate(g["steps"]):
+            parts += [f"Step {i + 1}: {h}. {intro}"] + [f"- {POST[x]['h1']}: {SITE}/blog/{x}/" for x in slugs]
+        parts.append("")
     for x in sorted(POSTS, key=lambda x: x["date"], reverse=True):
         parts += [f"## Article: {x['h1']}", f"URL: {SITE}/blog/{x['slug']}/", f"By Shams Ullah Baig · {x['date']}", "",
                   f"Short answer: {x['answer']}", ""]
@@ -1793,7 +1933,7 @@ def sitemap(paths):
 if __name__ == "__main__":
     blog_diagrams.write_all()
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
-               + [blog_index()] + [post_page(x) for x in POSTS])
+               + [blog_index()] + [guide_page(g) for g in GUIDES] + [post_page(x) for x in POSTS])
     sync_home_posts()
     rss_feed()
     sitemap(written)

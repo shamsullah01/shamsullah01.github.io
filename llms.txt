@@ -93,6 +93,12 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Elham Asia case study](https://shamsullahbaig.valour.ai/projects/elham-asia-tour-operator-website/)
 - [EVRAAH case study](https://shamsullahbaig.valour.ai/projects/evraah-ev-charger-locator/)
 
+## Guides (articles in reading order)
+
+- [The SEO & AEO Guide: Rank on Google and Get Cited by AI](https://shamsullahbaig.valour.ai/guides/seo-aeo/): A free step-by-step SEO and AEO guide: how search and AI answers work, how to audit and fix your site, structure content, and measure results.
+- [The AI Agents & Chatbots Guide for Businesses](https://shamsullahbaig.valour.ai/guides/ai-agents-chatbots/): A plain-English guide to AI agents and chatbots for businesses: how they differ, the main types, how to build one on your documents, and real use cases.
+- [The Website & App Development Guide: Choose, Build and Hire](https://shamsullahbaig.valour.ai/guides/web-development-hiring/): A practical guide to building a website or web app: choosing WordPress, React or Next.js, and how to hire, outsource or use AI without wasting money.
+
 ## Blog (answers by Shams Ullah Baig)
 
 - [What Is AEO (Answer Engine Optimization) and How Does It Work?](https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/): What is AEO? A plain-English guide to answer engine optimization: how ChatGPT, Perplexity and AI Overviews choose sources, and what makes a page citable.

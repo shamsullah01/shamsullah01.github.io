@@ -33,7 +33,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=8">
+<link rel="stylesheet" href="/assets/site.css?v=9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,7 +75,7 @@
       "@id": "https://shamsullahbaig.valour.ai/ai-chatbot-development/#page",
       "url": "https://shamsullahbaig.valour.ai/ai-chatbot-development/",
       "name": "AI Chatbot Development Services | Shams Ullah Baig",
-      "dateModified": "2026-12-10T15:01:09+05:00",
+      "dateModified": "2026-12-10T15:25:27+05:00",
       "about": {
         "@id": "https://shamsullahbaig.valour.ai/ai-chatbot-development/#service"
       },
@@ -124,6 +124,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Your documents are used only to answer questions for your business. I use the providers' business APIs and can keep data in your own cloud account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build an AI chatbot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A chatbot that answers from your documents can often be live in one to two weeks. Adding WhatsApp, bookings or other integrations usually takes a few weeks more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the chatbot reply in Urdu or Roman Urdu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Current OpenAI and Claude models handle Urdu and Roman Urdu well enough for most customer questions. We test it on your real questions in each language before launch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I update what the chatbot knows myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. When your prices or policies change you update the document, and the chatbot's index is refreshed, so answers change without rebuilding the bot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is OpenAI or Claude better for a business chatbot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both work well. I test your real questions on both and pick the one that answers your material most accurately for the cost, and the setup lets you switch later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the chatbot book appointments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A chatbot can collect details and hand over. Booking directly into your calendar makes it an AI agent, which I also build. See AI agent development."
           }
         },
         {
@@ -195,17 +235,75 @@
       <div class="steps"><div class="step offer"><strong>Website chatbot</strong><span>A chat widget on your site that answers questions about your services, prices and policies, day and night.</span></div><div class="step offer"><strong>Chatbot trained on your documents</strong><span>Upload PDFs, FAQs and price lists; the bot answers only from them using RAG.</span></div><div class="step offer"><strong>ChatGPT / OpenAI integration</strong><span>Add AI features to your own app with the OpenAI or Claude API: summaries, drafting, search and Q&amp;A.</span></div><div class="step offer"><strong>Internal knowledge assistant</strong><span>A private assistant that helps your team find answers in company documents.</span></div><div class="step offer"><strong>Hand-off to a human</strong><span>The bot passes the chat to a person, or collects contact details, when it can&#x27;t help.</span></div></div>
       <h2>How we'll work</h2>
       <div class="steps"><div class="step"><strong>Pick the questions</strong><span>We list what customers ask most and what the bot should never answer.</span></div><div class="step"><strong>Add your content</strong><span>Your documents become the bot&#x27;s knowledge, kept up to date as they change.</span></div><div class="step"><strong>Test on real questions</strong><span>We try the bot with real customer questions and fix weak answers before launch.</span></div><div class="step"><strong>Launch &amp; review</strong><span>Go live on your site or app and review conversations to keep improving it.</span></div></div>
+      
+<h2>How does an AI chatbot trained on your documents work?</h2>
+<p>The chatbot does not memorize your documents. It looks up the right passages each time someone asks a question, then writes an answer from them. This approach is called retrieval-augmented generation (RAG):</p>
+<ol>
+<li><strong>Collect.</strong> Your FAQs, price lists, policies, brochures and web pages are gathered in one place.</li>
+<li><strong>Index.</strong> The text is split into short passages and stored in a search index that understands meaning, not just keywords.</li>
+<li><strong>Retrieve.</strong> When a customer asks a question, the most relevant passages are found in milliseconds.</li>
+<li><strong>Answer.</strong> The language model (OpenAI or Claude) writes a reply using only those passages, in your tone.</li>
+<li><strong>Hand off.</strong> If the answer is not in your material, the bot says so and passes the chat to a person or collects contact details.</li>
+</ol>
+<p>I explain each step, and the common mistakes, in <a href="/blog/add-ai-chatbot-trained-on-your-documents/">how to add an AI chatbot trained on your own documents</a>.</p>
+
+<h2>Where can your chatbot live?</h2>
+<table>
+<thead><tr><th>Channel</th><th>Good for</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Website chat widget</td><td>Visitors reading your service or product pages</td><td>Quickest to launch; matches your brand</td></tr>
+<tr><td>WhatsApp</td><td>Customers who prefer messaging</td><td>Runs through the WhatsApp Business Platform and follows Meta's messaging rules</td></tr>
+<tr><td>Inside your app</td><td>Logged-in customers asking about their account</td><td>Can use their own data, with permissions</td></tr>
+<tr><td>Internal assistant</td><td>Staff searching policies and manuals</td><td>Private; never shown to the public</td></tr>
+</tbody>
+</table>
+
+<h2>Do you need a chatbot or an AI agent?</h2>
+<p>A chatbot answers questions. An AI agent also takes actions, such as booking an appointment, checking stock or updating your CRM. Most businesses should start with a chatbot, see which questions come in, and then add actions one at a time. Read <a href="/blog/ai-agent-vs-chatbot/">AI agent vs chatbot</a> for the full comparison, or see <a href="/ai-agent-development/">AI agent development</a> if you already know you need bookings and integrations.</p>
+
+<h2>What affects the cost of an AI chatbot?</h2>
+<table>
+<thead><tr><th>Factor</th><th>Simpler</th><th>More work</th></tr></thead>
+<tbody>
+<tr><td>Knowledge</td><td>A few clean documents</td><td>Hundreds of files, scans or changing data</td></tr>
+<tr><td>Channels</td><td>Website widget only</td><td>Website, WhatsApp and app together</td></tr>
+<tr><td>Actions</td><td>Answers and lead capture</td><td>Bookings, CRM updates, order lookups</td></tr>
+<tr><td>Languages</td><td>One language</td><td>Several, such as English, Urdu and Roman Urdu</td></tr>
+<tr><td>Running costs</td><td>Low traffic</td><td>High traffic and long conversations</td></tr>
+</tbody>
+</table>
+<p>Besides the build, you pay the AI provider for usage, which for most small businesses is a small monthly amount, plus hosting. I give a fixed quote for the build after a short free call.</p>
+
+<h2>How I keep answers accurate and safe</h2>
+<ul>
+<li><strong>Answers only from your sources.</strong> The bot is instructed to use your material and to say "I don't know" instead of guessing.</li>
+<li><strong>Tested before launch.</strong> We run it against real customer questions, including tricky and off-topic ones, and fix weak answers.</li>
+<li><strong>Guardrails against misuse.</strong> Limits on what the bot will discuss, and protection against prompt injection, following the <a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/" rel="noopener" target="_blank">OWASP guidance for LLM applications</a>.</li>
+<li><strong>Private data stays private.</strong> Business API accounts, no sensitive customer data in the knowledge base, and hosting in your own cloud account if you prefer.</li>
+<li><strong>Reviewed after launch.</strong> Conversation logs show what customers ask and where the bot needs better content.</li>
+</ul>
+
+<h2>Who uses AI chatbots?</h2>
+<ul>
+<li><strong>Clinics and service businesses:</strong> services, prices, hours and how to book.</li>
+<li><strong>Tour operators:</strong> trips, seasons, visas and what is included. See <a href="/blog/ai-agents-for-tour-operators/">AI agents for tour operators</a>.</li>
+<li><strong>Schools and training institutes:</strong> courses, fees, admissions and schedules.</li>
+<li><strong>SaaS and software companies:</strong> product questions and first-line support.</li>
+<li><strong>Internal teams:</strong> HR policies, manuals and procedures, as an assistant for staff.</li>
+</ul>
+<p>The same approach powers <a href="/projects/agentra-ai-agents/">Agentra by Valour AI</a>, custom AI agents trained on a business's own documents that answer customers, qualify leads and book appointments.</p>
+
       <h2>Projects I've delivered</h2>
       <div class="cards"><a class="card" href="/projects/agentra-ai-agents/" style="--c1:#16365f;--c2:#05101d"><div class="thumb"><img loading="lazy" decoding="async" src="/assets/shots/agentra-640.webp" srcset="/assets/shots/agentra-640.webp 640w, /assets/shots/agentra.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="Agentra by Valour AI screenshot" width="1280" height="860"></div><div class="body"><strong>Agentra by Valour AI</strong><small>AI agent platform</small></div></a><a class="card" href="/projects/ims-ai-enterprise-platform/" style="--c1:#3a2a66;--c2:#0a0716"><div class="thumb">IMS</div><div class="body"><strong>IMS for USS Group</strong><small>AI-integrated enterprise platform</small></div></a></div>
       <h2>Frequently asked questions</h2>
-      <details class="faq" open><summary><h3>Can you build a chatbot like ChatGPT for my business?</h3></summary><p>Yes. I build chatbots on the same models behind ChatGPT (OpenAI) or on Claude, trained on your business's own information so the answers are about your services, not general knowledge.</p></details><details class="faq"><summary><h3>Can you add ChatGPT to my existing website or app?</h3></summary><p>Yes. I integrate the OpenAI or Claude API into existing websites and React, Node.js or NestJS applications.</p></details><details class="faq"><summary><h3>Will the chatbot give wrong answers?</h3></summary><p>The bot is set up to answer only from your documents and to say it doesn't know, or hand over to a person, when the answer isn't there.</p></details><details class="faq"><summary><h3>How much does an AI chatbot cost?</h3></summary><p>A chatbot that answers from your documents is the simplest and quickest to build. Cost grows with integrations such as bookings or CRM updates. AI usage fees are paid to the provider and are usually small. I give a fixed quote after a short free call.</p></details><details class="faq"><summary><h3>Is my data safe?</h3></summary><p>Your documents are used only to answer questions for your business. I use the providers' business APIs and can keep data in your own cloud account.</p></details><details class="faq"><summary><h3>How do I get started?</h3></summary><p>Email <a href="mailto:shamsullahbaig999@gmail.com">shamsullahbaig999@gmail.com</a> or message me on <a href="https://wa.me/923179292371">WhatsApp</a> with what you want the chatbot to do.</p></details>
+      <details class="faq" open><summary><h3>Can you build a chatbot like ChatGPT for my business?</h3></summary><p>Yes. I build chatbots on the same models behind ChatGPT (OpenAI) or on Claude, trained on your business's own information so the answers are about your services, not general knowledge.</p></details><details class="faq"><summary><h3>Can you add ChatGPT to my existing website or app?</h3></summary><p>Yes. I integrate the OpenAI or Claude API into existing websites and React, Node.js or NestJS applications.</p></details><details class="faq"><summary><h3>Will the chatbot give wrong answers?</h3></summary><p>The bot is set up to answer only from your documents and to say it doesn't know, or hand over to a person, when the answer isn't there.</p></details><details class="faq"><summary><h3>How much does an AI chatbot cost?</h3></summary><p>A chatbot that answers from your documents is the simplest and quickest to build. Cost grows with integrations such as bookings or CRM updates. AI usage fees are paid to the provider and are usually small. I give a fixed quote after a short free call.</p></details><details class="faq"><summary><h3>Is my data safe?</h3></summary><p>Your documents are used only to answer questions for your business. I use the providers' business APIs and can keep data in your own cloud account.</p></details><details class="faq"><summary><h3>How long does it take to build an AI chatbot?</h3></summary><p>A chatbot that answers from your documents can often be live in one to two weeks. Adding WhatsApp, bookings or other integrations usually takes a few weeks more.</p></details><details class="faq"><summary><h3>Can the chatbot reply in Urdu or Roman Urdu?</h3></summary><p>Yes. Current OpenAI and Claude models handle Urdu and Roman Urdu well enough for most customer questions. We test it on your real questions in each language before launch.</p></details><details class="faq"><summary><h3>Can I update what the chatbot knows myself?</h3></summary><p>Yes. When your prices or policies change you update the document, and the chatbot's index is refreshed, so answers change without rebuilding the bot.</p></details><details class="faq"><summary><h3>Is OpenAI or Claude better for a business chatbot?</h3></summary><p>Both work well. I test your real questions on both and pick the one that answers your material most accurately for the cost, and the setup lets you switch later.</p></details><details class="faq"><summary><h3>Can the chatbot book appointments?</h3></summary><p>A chatbot can collect details and hand over. Booking directly into your calendar makes it an AI agent, which I also build. See <a href="/ai-agent-development/">AI agent development</a>.</p></details><details class="faq"><summary><h3>How do I get started?</h3></summary><p>Email <a href="mailto:shamsullahbaig999@gmail.com">shamsullahbaig999@gmail.com</a> or message me on <a href="https://wa.me/923179292371">WhatsApp</a> with what you want the chatbot to do.</p></details>
     </article>
     <aside class="side">
       <div class="box">
         <h2>Tech I use</h2>
         <div class="chips"><span>OpenAI</span><span>ChatGPT API</span><span>Claude</span><span>LangChain</span><span>LlamaIndex</span><span>RAG</span><span>Pinecone</span><span>FAISS</span><span>Chroma</span><span>Python</span><span>Node.js</span><span>React</span><span>Next.js</span></div>
       </div>
-      <div class="box"><h2>Related articles</h2><ul class="links"><li><a href="/blog/add-ai-chatbot-trained-on-your-documents/">How Do You Add an AI Chatbot Trained on Your Own Documents?</a></li></ul></div>
+      <div class="box"><h2>Related articles</h2><ul class="links"><li><a href="/blog/add-ai-chatbot-trained-on-your-documents/">How Do You Add an AI Chatbot Trained on Your Own Documents?</a></li><li><a href="/blog/ai-agent-vs-chatbot/">AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?</a></li><li><a href="/blog/types-of-ai-agents/">What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use</a></li><li><a href="/blog/ai-agents-for-tour-operators/">AI Agents for Tour Operators: How to Answer Travellers 24/7</a></li></ul></div>
       <div class="box">
         <h2>At a glance</h2>
         <dl class="facts">
@@ -245,6 +343,10 @@
 <li><a href="/hire-full-stack-developer/">Full-Stack Web Development</a></li><li><a href="/web-developer-islamabad/">Web Developer in Islamabad &amp; Rawalpindi</a></li><li><a href="/custom-web-application-development/">Custom Web Application &amp; SaaS Development</a></li><li><a href="/hire-react-nextjs-developer/">React, Next.js &amp; Node.js Development</a></li><li><a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a></li><li><a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a></li><li><a href="/tourism-website-development/">Tourism Websites &amp; AI Agents for Tour Operators</a></li><li><a href="/mobile-app-development/">Android &amp; iOS App Development</a></li><li><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></li>
         <li><a href="/about/">About Shams Ullah Baig</a></li>
         <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
+        <li><a href="/guides/seo-aeo/">SEO &amp; AEO Guide</a></li>
+        <li><a href="/guides/ai-agents-chatbots/">AI Agents &amp; Chatbots Guide for Businesses</a></li>
+        <li><a href="/guides/web-development-hiring/">Website &amp; App Development Guide</a></li>
+
       </ul>
     </div>
     <div>
