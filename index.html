@@ -286,11 +286,28 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="image" href="assets/hero-bg.webp?v=2" type="image/webp" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+<link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"></noscript>
 <style>
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/anton-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/anton-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/oswald-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/oswald-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/oswald-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/oswald-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
   :root{
     --bg:#03070d;
     --panel:#060d18;
@@ -656,12 +673,13 @@
 </nav>
 
 <!-- ============ 1. START SCREEN ============ -->
+<main>
 <section class="slide" id="start">
-  <a class="logo" href="#start"><img src="assets/logo.png?v=2" alt="Shams Ullah Baig logo" width="46" height="46"></a>
+  <a class="logo" href="#start"><img src="assets/logo-92.webp" alt="Shams Ullah Baig logo" width="46" height="46"></a>
   <div>
     <div class="hero reveal">
       <div class="hero-left">
-        <div class="dshape"><img src="assets/shams.webp" alt="Shams Ullah Baig" width="896" height="1195" fetchpriority="high"></div>
+        <div class="dshape"><img src="assets/shams.webp" srcset="assets/shams-480.webp 480w, assets/shams.webp 896w" sizes="(max-width:640px) 100vw, 600px" alt="Shams Ullah Baig" width="896" height="1195" fetchpriority="high"></div>
       </div>
       <div>
         <div class="hero-title">
@@ -683,13 +701,13 @@
 
 <!-- ============ 2. PROFILE ============ -->
 <section class="slide" id="profile">
-  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo.png?v=2" alt="" width="46" height="46"></a>
+  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo-92.webp" alt="" width="46" height="46"></a>
   <div class="profile-grid">
     <div class="hello reveal">
       <p>Hello, I am</p>
       <p class="title-font name">Shams Ullah Baig</p>
       <div class="portrait">
-        <img src="assets/shams.webp" alt="Portrait of Shams Ullah Baig" width="896" height="1195" loading="lazy" decoding="async">
+        <img src="assets/shams-480.webp" srcset="assets/shams-480.webp 480w, assets/shams.webp 896w" sizes="340px" alt="Portrait of Shams Ullah Baig" width="896" height="1195" loading="lazy" decoding="async">
         <canvas id="embers"></canvas>
       </div>
     </div>
@@ -747,7 +765,7 @@
 
 <!-- ============ 3. PROJECTS ============ -->
 <section class="slide" id="projects">
-  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo.png?v=2" alt="" width="46" height="46"></a>
+  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo-92.webp" alt="" width="46" height="46"></a>
   <div class="proj-head reveal">
     <h2 class="title-font metal">AI &amp; Full-Stack Projects</h2>
     <small>LIVE IN PRODUCTION</small>
@@ -756,7 +774,7 @@
   <div class="bento" id="bento">
     <a class="card reveal w2 h2" href="/projects/agentra-ai-agents/" style="--c1:#16365f;--c2:#05101d">
       <div class="label" aria-hidden="true">Agentra</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/agentra.webp" alt="Screenshot of Agentra · Valour AI, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/agentra-640.webp" srcset="assets/shots/agentra-640.webp 640w, assets/shots/agentra.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of Agentra · Valour AI, a project by Shams Ullah Baig">
       <div class="info">
         <h3>Agentra · Valour AI<em>AI</em></h3>
         <p>Custom AI agents trained on a business's own documents. They answer customers, screen leads and book appointments into the calendar around the clock.</p>
@@ -766,7 +784,7 @@
     </a>
     <a class="card reveal w2" href="/projects/evraah-ev-charger-locator/" style="--c1:#123e66;--c2:#03070d">
       <div class="label" aria-hidden="true">EVRAAH</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/evraah.webp" alt="Screenshot of EVRAAH, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/evraah-640.webp" srcset="assets/shots/evraah-640.webp 640w, assets/shots/evraah.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of EVRAAH, a project by Shams Ullah Baig">
       <div class="info">
         <h3>EVRAAH<em>Personal</em></h3>
         <p>My own product: Pakistan's EV charger locator and route planner. Find compatible stations, compare networks and plan charging stops.</p>
@@ -776,7 +794,7 @@
     </a>
     <a class="card reveal " href="/projects/dts-gilgit-baltistan-tourism-portal/" style="--c1:#1d4d2c;--c2:#04110a">
       <div class="label" aria-hidden="true">DTS</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/dts.webp" alt="Screenshot of DTS · GB, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/dts-640.webp" srcset="assets/shots/dts-640.webp 640w, assets/shots/dts.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of DTS · GB, a project by Shams Ullah Baig">
       <div class="info">
         <h3>DTS · GB<em>GovTech</em></h3>
         <p>Gilgit-Baltistan government tourism portal for licensing tour operators, hotels and guides, with online payments and mountaineering permits.</p>
@@ -786,7 +804,7 @@
     </a>
     <a class="card reveal " href="/projects/promis-product-management-system/" style="--c1:#0f4c5c;--c2:#04121a">
       <div class="label" aria-hidden="true">PROMIS</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/promis.webp" alt="Screenshot of PROMIS, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/promis-640.webp" srcset="assets/shots/promis-640.webp 640w, assets/shots/promis.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of PROMIS, a project by Shams Ullah Baig">
       <div class="info">
         <h3>PROMIS<em>HealthTech</em></h3>
         <p>Product Management Information System for a diagnostics company. I owned full modules across products, orders and clinical data.</p>
@@ -796,7 +814,7 @@
     </a>
     <a class="card reveal w2" href="/projects/levelupskills-ai-learning-platform/" style="--c1:#0f5132;--c2:#03140c">
       <div class="label" aria-hidden="true">LevelUp</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/levelup.webp" alt="Screenshot of LevelUpSkills.io, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/levelup-640.webp" srcset="assets/shots/levelup-640.webp 640w, assets/shots/levelup.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of LevelUpSkills.io, a project by Shams Ullah Baig">
       <div class="info">
         <h3>LevelUpSkills.io<em>EdTech + Mobile</em></h3>
         <p>AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps live in the stores.</p>
@@ -806,7 +824,7 @@
     </a>
     <a class="card reveal w2" href="/projects/ismaili-books-digital-library/" style="--c1:#0b6b35;--c2:#03140a">
       <div class="label" aria-hidden="true">Ismaili Books</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/ismailibooks.webp" alt="Screenshot of Ismaili Books, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/ismailibooks-640.webp" srcset="assets/shots/ismailibooks-640.webp 640w, assets/shots/ismailibooks.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of Ismaili Books, a project by Shams Ullah Baig">
       <div class="info">
         <h3>Ismaili Books<em>Library</em></h3>
         <p>Free digital library of 314 books in 9 languages, with right-to-left scripts, search, authors, subjects and Q&amp;A.</p>
@@ -816,7 +834,7 @@
     </a>
     <a class="card reveal w2 h2" href="/projects/exploria-pakistan-tour-operator-website/" style="--c1:#164a6b;--c2:#041019">
       <div class="label" aria-hidden="true">Exploria</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/exploria.webp" alt="Screenshot of Exploria.pk, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/exploria-640.webp" srcset="assets/shots/exploria-640.webp 640w, assets/shots/exploria.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of Exploria.pk, a project by Shams Ullah Baig">
       <div class="info">
         <h3>Exploria.pk<em>Travel + AI</em></h3>
         <p>Pakistan tour operator moved from WordPress to a fast custom Next.js site: about 100 tours and treks, group departures and travel guides, with AI agents being added.</p>
@@ -826,7 +844,7 @@
     </a>
     <a class="card reveal w2" href="/projects/elham-asia-tour-operator-website/" style="--c1:#5b3d10;--c2:#140c03">
       <div class="label" aria-hidden="true">Elham Asia</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/elham.webp" alt="Screenshot of Elham Asia, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/elham-640.webp" srcset="assets/shots/elham-640.webp 640w, assets/shots/elham.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of Elham Asia, a project by Shams Ullah Baig">
       <div class="info">
         <h3>Elham Asia<em>Travel</em></h3>
         <p>Site for a licensed Islamabad tour operator: K2 Base Camp treks, 8,000 m expeditions, festival tours and all-inclusive holidays.</p>
@@ -836,7 +854,7 @@
     </a>
     <a class="card reveal " href="/projects/uxl-pos-point-of-sale/" style="--c1:#5c1f2a;--c2:#14050a">
       <div class="label" aria-hidden="true">UXL POS</div>
-      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/pos.webp" alt="Screenshot of UXL POS, a project by Shams Ullah Baig">
+      <img loading="lazy" decoding="async" width="1280" height="860" src="assets/shots/pos-640.webp" srcset="assets/shots/pos-640.webp 640w, assets/shots/pos.webp 1280w" sizes="(max-width:640px) 92vw, 420px" alt="Screenshot of UXL POS, a project by Shams Ullah Baig">
       <div class="info">
         <h3>UXL POS<em>SaaS</em></h3>
         <p>Multi-tenant point-of-sale system with real-time transactions, inventory, invoicing and a payment gateway.</p>
@@ -890,7 +908,7 @@
 
 <!-- ============ 4. CONTACT ============ -->
 <section class="slide" id="contact">
-  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo.png?v=2" alt="" width="46" height="46"></a>
+  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo-92.webp" alt="" width="46" height="46"></a>
   <div class="contact-grid">
     <div class="contact-card reveal">
       <div>
@@ -941,7 +959,7 @@
 
 <!-- ============ FAQ ============ -->
 <section class="slide" id="faq">
-  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo.png?v=2" alt="" width="46" height="46"></a>
+  <a class="logo" href="#start" aria-label="Back to top"><img src="assets/logo-92.webp" alt="" width="46" height="46"></a>
   <div class="proj-head reveal">
     <h2 class="title-font metal">Frequently Asked Questions</h2>
     <small>FULL-STACK &amp; AI DEVELOPER</small>
@@ -989,6 +1007,7 @@
     </details>
   </div>
 </section>
+</main>
 
 <footer><nav class="foot-links"><a href="/about/">About Shams Ullah Baig</a> · <a href="/hire-full-stack-developer/">Hire a full-stack developer</a> · <a href="/ai-agent-development/">AI agents &amp; chatbots</a> · <a href="/ai-chatbot-development/">AI chatbots &amp; ChatGPT</a> · <a href="/custom-web-application-development/">Custom web apps &amp; SaaS</a> · <a href="/hire-react-nextjs-developer/">React &amp; Next.js developer</a> · <a href="/tourism-website-development/">Tourism websites &amp; AI</a> · <a href="/mobile-app-development/">Android &amp; iOS apps</a> · <a href="/seo-aeo-services/">SEO &amp; AEO</a> · <a href="/web-developer-islamabad/">Web developer in Islamabad</a> · <a href="/blog/">Blog</a><br><a href="/projects/levelupskills-ai-learning-platform/">LevelUp</a> · <a href="/projects/ismaili-books-digital-library/">Ismaili Books</a> · <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a> · <a href="/projects/agentra-ai-agents/">Agentra</a> · <a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a> · <a href="/projects/promis-product-management-system/">PROMIS</a> · <a href="/projects/ims-ai-enterprise-platform/">IMS</a> · <a href="/projects/uxl-pos-point-of-sale/">UXL POS</a> · <a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a> · <a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></nav>© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</footer>
 
@@ -1036,25 +1055,36 @@ document.addEventListener("keydown", e => {
 });
 
 /* ---------- embers around portrait ---------- */
+/* Starts after load when idle, glow is pre-rendered once, and it pauses while off-screen or in a background tab. */
 (() => {
   const cv = document.getElementById("embers"); if (!cv) return;
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const ctx = cv.getContext("2d"); let W, H, parts = [];
-  const size = () => { const r = cv.getBoundingClientRect(); W = cv.width = r.width*devicePixelRatio; H = cv.height = r.height*devicePixelRatio; };
-  size(); addEventListener("resize", size);
-  const spawn = () => ({x:Math.random()*W, y:H+10, r:(Math.random()*2+.6)*devicePixelRatio, vy:-(Math.random()*.6+.25)*devicePixelRatio, vx:(Math.random()-.5)*.4, life:1});
-  for (let i=0;i<40;i++){ const p=spawn(); p.y=Math.random()*H; parts.push(p); }
-  (function tick(){
-    ctx.clearRect(0,0,W,H);
-    for (const p of parts){
-      p.x += p.vx + Math.sin(p.y/40)*.3; p.y += p.vy; p.life -= .0025;
-      if (p.y < -10 || p.life <= 0) Object.assign(p, spawn());
-      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,7);
-      ctx.fillStyle = `rgba(255,${120+Math.random()*60|0},40,${.75*p.life})`;
-      ctx.shadowBlur = 10; ctx.shadowColor = "#ff6a00"; ctx.fill();
-    }
-    requestAnimationFrame(tick);
-  })();
+  const start = () => {
+    const ctx = cv.getContext("2d"), dpr = Math.min(devicePixelRatio || 1, 2);
+    let W, H, parts = [], visible = false, raf = 0;
+    const size = () => { const r = cv.getBoundingClientRect(); W = cv.width = r.width*dpr; H = cv.height = r.height*dpr; };
+    size(); addEventListener("resize", size);
+    const sprite = document.createElement("canvas"), S = 32*dpr; sprite.width = sprite.height = S;
+    const sg = sprite.getContext("2d"), g = sg.createRadialGradient(S/2,S/2,0,S/2,S/2,S/2);
+    g.addColorStop(0,"rgba(255,200,120,1)"); g.addColorStop(.18,"rgba(255,150,50,.9)"); g.addColorStop(.45,"rgba(255,106,0,.35)"); g.addColorStop(1,"rgba(255,106,0,0)");
+    sg.fillStyle = g; sg.fillRect(0,0,S,S);
+    const spawn = () => ({x:Math.random()*W, y:H+10, r:(Math.random()*2+.6)*dpr, vy:-(Math.random()*.6+.25)*dpr, vx:(Math.random()-.5)*.4, life:1});
+    for (let i=0;i<40;i++){ const p=spawn(); p.y=Math.random()*H; parts.push(p); }
+    const tick = () => {
+      ctx.clearRect(0,0,W,H);
+      for (const p of parts){
+        p.x += p.vx + Math.sin(p.y/40)*.3; p.y += p.vy; p.life -= .0025;
+        if (p.y < -10 || p.life <= 0) Object.assign(p, spawn());
+        const d = p.r*7; ctx.globalAlpha = .8*p.life; ctx.drawImage(sprite, p.x-d/2, p.y-d/2, d, d);
+      }
+      raf = visible && !document.hidden ? requestAnimationFrame(tick) : 0;
+    };
+    const run = () => { if (!raf && visible && !document.hidden) raf = requestAnimationFrame(tick); };
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; run(); }).observe(cv);
+    document.addEventListener("visibilitychange", run);
+  };
+  const later = () => ("requestIdleCallback" in window ? requestIdleCallback(start, {timeout: 2500}) : setTimeout(start, 1200));
+  document.readyState === "complete" ? later() : addEventListener("load", later);
 })();
 </script>
 <script src="/assets/mail.js?v=1" defer></script>

@@ -809,10 +809,9 @@ def head(title, desc, path, image, ld, og_type="website", image_alt="Shams Ullah
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script type="application/ld+json">
 {ld_json}
 </script>
@@ -904,7 +903,7 @@ def breadcrumb_ld(items):
 
 def thumb(p):
     if p["shot"]:
-        return f'<img loading="lazy" decoding="async" src="/assets/shots/{p["shot"]}.webp" alt="{escape(p["name"])} screenshot" width="1280" height="860">'
+        return f'<img loading="lazy" decoding="async" src="/assets/shots/{p["shot"]}-640.webp" srcset="/assets/shots/{p["shot"]}-640.webp 640w, /assets/shots/{p["shot"]}.webp 1280w" sizes="(max-width:640px) 92vw, 400px" alt="{escape(p["name"])} screenshot" width="1280" height="860">'
     return escape(p["short"])
 
 
@@ -935,7 +934,7 @@ def modified(path):
 
 
 LOGO = ('<a class="logo" href="/" aria-label="Shams Ullah Baig, home">'
-        '<img src="/assets/logo.png?v=2" alt="" width="46" height="46"></a>')
+        '<img src="/assets/logo-92.webp" alt="" width="46" height="46"></a>')
 
 
 def frame(html):
@@ -1060,7 +1059,7 @@ def project_page(p):
     }
     others = [q for q in PROJECTS if q["slug"] != p["slug"]][:3]
     service, service_label = project_service(p)
-    shot = (f'<img fetchpriority="high" src="/assets/shots/{p["shot"]}.webp" alt="Screenshot of {escape(p["name"])}, a {escape(p["kind"])} by Shams Ullah Baig" width="1280" height="860">'
+    shot = (f'<img fetchpriority="high" src="/assets/shots/{p["shot"]}.webp" srcset="/assets/shots/{p["shot"]}-640.webp 640w, /assets/shots/{p["shot"]}.webp 1280w" sizes="(max-width:860px) 100vw, 800px" alt="Screenshot of {escape(p["name"])}, a {escape(p["kind"])} by Shams Ullah Baig" width="1280" height="860">'
             if p["shot"] else f'<div class="ph">{escape(p["short"])}</div>')
     body = f"""{topbar("projects")}
 <main>
