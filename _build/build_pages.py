@@ -123,7 +123,7 @@ PROJECTS = [
         "url": "https://www.exploria.pk/",
         "c": ("#164a6b", "#041019"),
         "title": "Exploria.pk: WordPress to Custom Next.js + AI | Case Study",
-        "desc": "Case study: Exploria.pk, a Pakistan tour operator moved from WordPress to a fast custom Next.js website, with AI agents being added for traveller enquiries.",
+        "desc": "Case study: Exploria.pk, a Pakistan tour operator moved from WordPress to a fast custom Next.js site, with AI agents being added for traveller enquiries.",
         "lead": "A Pakistan tour operator's website rebuilt from WordPress as a fast, custom-coded site: about 100 tours, treks and day trips, group departures with dates and prices, and travel guides, with AI agents now being added to answer travellers.",
         "client": "Exploria.pk (Islamabad and Hunza tour operator)",
         "role": "Full-stack developer: WordPress-to-custom rebuild and AI agents",

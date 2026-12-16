@@ -1,7 +1,7 @@
 POST = {
     'slug': 'what-is-llms-txt',
     'title': 'What Is llms.txt? Format, Example and Does Google Use It',
-    'desc': 'What is llms.txt? The Markdown file that guides AI agents to your best pages: who proposed it, the format, an example, what Google says, and how to add one.',
+    'desc': 'What is llms.txt? The Markdown file that guides AI agents to your best pages: who proposed it, format, an example, what Google says, and how to add one.',
     'h1': 'What Is llms.txt, and Does Your Website Need One?',
     'date': '2026-12-09',
     'updated': '2026-12-10',
