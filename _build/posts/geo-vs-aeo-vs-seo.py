@@ -4,7 +4,7 @@ POST = {
     'desc': 'GEO vs AEO vs SEO (and AIO) compared side by side: goals, metrics, content shape and tactics, plus which one a small business should work on first.',
     'h1': 'GEO vs AEO vs SEO: What Is the Difference, and Which Should You Do First?',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['GEO', 'AEO', 'SEO', 'AI search'],
     'service': 'seo-aeo-services',
     'answer': 'SEO (search engine optimization) ranks your pages in search results. AEO (answer engine optimization) makes your content the direct answer in featured snippets, voice assistants and AI assistants. GEO (generative engine optimization) focuses on being cited inside answers written by generative AI such as ChatGPT, Perplexity and Google AI Overviews. AEO and GEO overlap almost entirely, and both depend on solid SEO, so start with SEO.',
@@ -46,7 +46,7 @@ POST = {
 
 <h2>What do SEO, AEO and GEO have in common?</h2>
 <p>All three fail if search engines and AI crawlers cannot reach and index your pages. Most answer engines retrieve content from a search index before they write anything, so SEO hygiene is the price of entry for AEO and GEO.</p>
-<p>Google is explicit on this point. Its <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener" target="_blank">guidance on AI features</a> says there are no extra technical requirements for AI Overviews or AI Mode: a page must simply be indexed and eligible to show a snippet in normal Search. Microsoft Copilot draws on Bing, which is why I submit sitemaps to <a href="https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a" rel="noopener" target="_blank">Bing Webmaster Tools</a> as well as Google Search Console.</p>
+<p>Google is explicit on this point. Its <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener" target="_blank">guidance on AI features</a> says there are no extra technical requirements for AI Overviews or AI Mode: a page must simply be indexed and eligible to show a snippet in normal Search. My guide to <a href="/blog/how-to-show-up-in-google-ai-overviews/">showing up in AI Overviews</a> turns that into a checklist. Microsoft Copilot draws on Bing, which is why I submit sitemaps to <a href="https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a" rel="noopener" target="_blank">Bing Webmaster Tools</a> as well as Google Search Console.</p>
 <p>The shared foundation includes:</p>
 <ul>
 <li>Fast, server-rendered HTML that does not hide the main content behind heavy JavaScript.</li>
@@ -77,8 +77,8 @@ POST = {
 <p>Start with SEO foundations, because without them AEO and GEO work has nothing to stand on. Then layer answer-first content and off-site consistency on top. This order works for almost every small business I have worked with:</p>
 <ol>
 <li><strong>Fix technical SEO.</strong> Confirm your key pages are indexed in Google and Bing. An <a href="/blog/what-is-an-seo-audit/">SEO audit</a> finds the blockers.</li>
-<li><strong>Restructure your money pages.</strong> Rewrite the homepage, service pages and FAQs answer-first, with question headings.</li>
-<li><strong>Add structured data and llms.txt.</strong> Organization or Person, Service, FAQPage and BreadcrumbList schema, plus an <a href="/blog/what-is-llms-txt/">llms.txt</a> summary.</li>
+<li><strong>Restructure your money pages.</strong> Rewrite the homepage, service pages and FAQs answer-first, with question headings. See <a href="/blog/keyword-research-for-aeo/">how to do keyword research for AEO</a> and <a href="/blog/website-structure-for-aeo/">how to structure a page for AEO</a>.</li>
+<li><strong>Add structured data and llms.txt.</strong> Organization or Person, Service, FAQPage and BreadcrumbList <a href="/blog/schema-markup-for-small-businesses/">schema markup</a>, plus an <a href="/blog/what-is-llms-txt/">llms.txt</a> summary.</li>
 <li><strong>Make your entity consistent.</strong> Same name, description, location and link on Google Business Profile, LinkedIn and directories.</li>
 <li><strong>Measure and iterate.</strong> Check monthly which prompts cite you and improve the pages that are missed.</li>
 </ol>

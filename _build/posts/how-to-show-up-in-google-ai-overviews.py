@@ -1,10 +1,10 @@
 POST = {
     'slug': 'how-to-show-up-in-google-ai-overviews',
-    'title': 'How to Show Up in Google AI Overviews: What Google Says',
-    'desc': 'How to show up in Google AI Overviews: what Google officially says, which AEO myths to ignore, a step-by-step checklist and how to track it in Search Console.',
+    'title': 'How to Show Up in Google AI Overviews: 9-Step Checklist',
+    'desc': 'How to show up in Google AI Overviews: a 9-step checklist based on what Google officially says, the hacks to skip, and how to track your citations.',
     'h1': 'How to Show Up in Google AI Overviews (and What Google Actually Says)',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['Google AI Overviews', 'AEO', 'SEO'],
     'service': 'seo-aeo-services',
     'answer': 'To show up in Google AI Overviews, a page must be indexed and eligible to appear in Google Search with a snippet. Google says no special markup, files or "AEO hacks" are needed: AI Overviews draw on its normal Search index and ranking systems, so the same SEO best practices apply. Unique, first-hand content, clear structure and a crawlable site improve your chances of being cited.',
@@ -46,16 +46,16 @@ POST = {
 <tr><td>Special schema for AI</td><td>Not required; still useful for rich results</td></tr>
 </tbody>
 </table>
-<p>This does not make llms.txt or schema pointless. They serve other AI tools and other Search features; see <a href="/blog/what-is-llms-txt/">what llms.txt is and who reads it</a>. They just will not get you into AI Overviews on their own. Google also warns that mass-producing pages for every fan-out variation to manipulate AI responses can violate its scaled content abuse policy.</p>
+<p>This does not make llms.txt or schema pointless. They serve other AI tools and other Search features; see <a href="/blog/schema-markup-for-small-businesses/">which schema markup a small business needs</a> and <a href="/blog/what-is-llms-txt/">what llms.txt is and who reads it</a>. They just will not get you into AI Overviews on their own. Google also warns that mass-producing pages for every fan-out variation to manipulate AI responses can violate its scaled content abuse policy.</p>
 
-<h2>How do you get your website cited in Google AI Overviews?</h2>
-<p>You get cited by making pages that are eligible, easy to understand and genuinely more useful than the alternatives. Here is the checklist I work through:</p>
+<h2>How do you appear in Google AI Overviews? A 9-step checklist</h2>
+<p>You appear in Google AI Overviews, and get cited as a source, by making pages that are eligible, easy to understand and genuinely more useful than the alternatives. Here is the checklist I work through:</p>
 <ol>
 <li><strong>Confirm indexing.</strong> Use URL Inspection in Search Console. Fix "Crawled, currently not indexed", wrong canonicals, redirects and 404s first; my <a href="/blog/fix-search-console-canonical-cloudflare-404/">Search Console canonical and 404 guide</a> covers the common cases.</li>
 <li><strong>Allow snippets.</strong> Remove <code>nosnippet</code> or tight <code>max-snippet</code> values from pages you want cited, and check you have not excluded the site in Search Console's Search generative AI setting.</li>
 <li><strong>Check rendering.</strong> View the page source and make sure the main content is in the HTML, not only loaded later by JavaScript.</li>
 <li><strong>Answer the main question early.</strong> Put a direct one or two sentence answer near the top, under a clear heading.</li>
-<li><strong>Cover the follow-ups.</strong> Think like fan-out: cost, timeline, alternatives, mistakes, who it suits. Give each its own section.</li>
+<li><strong>Cover the follow-ups.</strong> Think like fan-out: cost, timeline, alternatives, mistakes, who it suits. Give each its own section. <a href="/blog/keyword-research-for-aeo/">Keyword research for AEO</a> shows how to find these questions.</li>
 <li><strong>Add what only you know.</strong> First-hand experience, real examples, your own photos or data. This is what Google calls non-commodity content.</li>
 <li><strong>Keep facts current.</strong> Review prices, dates and policies, because outdated facts may be repeated in AI answers.</li>
 <li><strong>Show who is behind it.</strong> Author name, about page and consistent business details; for local businesses, a complete Google Business Profile.</li>
@@ -97,6 +97,7 @@ POST = {
         ('OpenAI: Overview of OpenAI crawlers', 'https://platform.openai.com/docs/bots'),
     ],
     'faq': [
+        ('How do I show up in Google AI answers?', 'Make sure the page is indexed and allowed to show a snippet, answer the exact question in the first one or two sentences, cover the likely follow-up questions, and add first-hand detail other pages lack. Google requires no special markup or files.'),
         ('Do I need special schema to appear in Google AI Overviews?', 'No. Google says no special schema.org markup is required for its generative AI features. Structured data is still worth using because it helps with rich results.'),
         ('Can I pay to appear in Google AI Overviews?', 'No. Citations in AI Overviews are organic and come from Google Search ranking systems. Any service promising guaranteed placement is overpromising.'),
         ('How long does it take to appear in AI Overviews?', 'There is no fixed timeline. A page must first be crawled and indexed, which can take days to weeks, and then compete on quality like any other search result.'),

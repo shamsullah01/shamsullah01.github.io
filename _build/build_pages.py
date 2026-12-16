@@ -114,6 +114,7 @@ PROJECTS = [
     },
     {
         "slug": "exploria-pakistan-tour-operator-website",
+        "reading": ["ai-agents-for-tour-operators", "wordpress-vs-custom-website-tour-operators"],
         "name": "Exploria.pk",
         "short": "Exploria",
         "kind": "Tour operator website with AI agents",
@@ -192,6 +193,7 @@ PROJECTS = [
     },
     {
         "slug": "dts-gilgit-baltistan-tourism-portal",
+        "reading": ["ai-agents-for-tour-operators", "wordpress-vs-custom-website-tour-operators"],
         "name": "DTS Gilgit-Baltistan Tourism Portal",
         "short": "DTS GB",
         "kind": "Government licensing portal",
@@ -237,7 +239,7 @@ PROJECTS = [
         "shot": "promis",
         "url": "https://promis.precipiodx.com/",
         "c": ("#0f4c5c", "#04121a"),
-        "title": "PROMIS Healthcare Product Management System | Full-Stack Case Study",
+        "title": "PROMIS Healthcare Product Management System | Case Study",
         "desc": "Case study: PROMIS, a React and NestJS product management system for a diagnostics company, covering products, orders and clinical data workflows.",
         "lead": "A one-stop Product Management Information System for a diagnostics company, used to manage products, access order details and run clinical data workflows.",
         "client": "Precipio Diagnostics (via uExel Foundation)",
@@ -341,6 +343,7 @@ PROJECTS = [
     },
     {
         "slug": "elham-asia-tour-operator-website",
+        "reading": ["ai-agents-for-tour-operators", "wordpress-vs-custom-website-tour-operators"],
         "name": "Elham Asia",
         "short": "Elham Asia",
         "kind": "Tour operator website",
@@ -348,8 +351,8 @@ PROJECTS = [
         "shot": "elham",
         "url": "https://www.elhamasia.com/",
         "c": ("#5b3d10", "#140c03"),
-        "title": "Elham Asia Tour Operator Website | Web Developer Case Study",
-        "desc": "Case study: the website for Elham Asia, a licensed Islamabad tour operator running K2 Base Camp treks, 8,000 m expeditions and tours across Pakistan.",
+        "title": "Elham Asia: Pakistan Tour Operator Website Case Study",
+        "desc": "See how the Elham Asia website presents K2 Base Camp treks, expeditions and Pakistan tours, and guides visitors to a WhatsApp enquiry. By its developer.",
         "lead": "The website for a licensed Islamabad tour operator that runs guided holidays, treks and expeditions across Pakistan and Asia.",
         "client": "Elham Asia",
         "role": "Web developer",
@@ -383,8 +386,8 @@ PROJECTS = [
         "shot": "evraah",
         "url": "https://evraah.com/",
         "c": ("#123e66", "#03070d"),
-        "title": "EVRAAH EV Charger Locator for Pakistan | Case Study",
-        "desc": "Case study: EVRAAH, Pakistan's EV charger locator and route planner, built by Shams Ullah Baig. Find compatible stations and plan charging stops.",
+        "title": "EVRAAH: EV Charger Map & Route Planner for Pakistan",
+        "desc": "EVRAAH maps 69 EV charging stations in 12 Pakistani cities and plans charging stops for your car. See what it does and how its founder built it.",
         "lead": "My own product: Pakistan's EV charger locator and route planner. Drivers find compatible public charging stations, compare networks and plan charging stops before they set off.",
         "client": "Personal project",
         "role": "Founder & full-stack developer",
@@ -421,7 +424,7 @@ SERVICES = [
         "slug": "hire-full-stack-developer",
         "nav": "Full-Stack",
         "name": "Full-Stack Web Development",
-        "title": "Hire a Full-Stack Developer in Pakistan (Remote) | Shams Ullah Baig",
+        "title": "Hire a Remote Full-Stack Developer in Pakistan | Shams Ullah Baig",
         "desc": "Hire full-stack developer Shams Ullah Baig (Islamabad, Pakistan) for React, Node.js and NestJS web apps, SaaS, APIs and dashboards. Remote or freelance.",
         "eyebrow": "Service · Full-Stack Developer",
         "h1": "Hire a Full-Stack Developer in Pakistan",
@@ -1120,7 +1123,7 @@ def project_page(p):
         <h2>Work with me</h2>
         <p>Full-Stack Developer &amp; AI Engineer, available remotely.</p>
         <a class="btn primary" href="mailto:{EMAIL}">Email me</a>
-      </div>
+      </div>{related_posts_box(None, p.get("reading", []))}
     </aside>
   </div>
 

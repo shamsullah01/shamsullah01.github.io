@@ -250,10 +250,10 @@ DIAGRAMS = {
             ("Ask the AI tools", "See who ChatGPT and Perplexity cite"), ("Search Console & Bing", "Queries with impressions, few clicks"),
             ("Cluster & map", "One page per question group")]),
     "how-to-measure-aeo-geo-success": dict(
-        t="grid", title="6 metrics for AEO and GEO success", cols=3, items=[
-            ("AI referral traffic", "chatgpt.com, perplexity.ai, gemini in GA4"), ("Citation rate", "Cited for your target questions?"),
-            ("Share of voice", "Your mentions vs competitors"), ("Branded search", "More searches for your name"),
-            ("Search Console", "Impressions for question queries"), ("Leads via AI", "“How did you find us?”")]),
+        t="grid", title="6 KPIs for AEO and GEO success", cols=3, items=[
+            ("AI referral traffic", "chatgpt.com, perplexity.ai, gemini in GA4"), ("Google AI visibility", "AI impressions in Search Console"),
+            ("Copilot citations", "Bing Webmaster Tools AI report"), ("Citation rate", "Cited for your target questions?"),
+            ("Share of voice", "Your mentions vs competitors"), ("AI-sourced leads", "“How did you find us?”")]),
     "what-is-an-seo-audit": dict(
         t="grid", title="The 25-point SEO audit at a glance", cols=1, check=True, items=[
             ("Indexing (1-5)", "Search Console, sitemap, robots.txt, canonicals"),

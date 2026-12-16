@@ -104,24 +104,24 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [What Is AEO (Answer Engine Optimization) and How Does It Work?](https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/): What is AEO? A plain-English guide to answer engine optimization: how ChatGPT, Perplexity and AI Overviews choose sources, and what makes a page citable.
 - [What Is llms.txt, and Does Your Website Need One?](https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/): What is llms.txt? The Markdown file that guides AI agents to your best pages: who proposed it, the format, an example, what Google says, and how to add one.
 - [WordPress vs a Custom Website for Tour Operators: Which Is Better?](https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/): WordPress or a custom-coded website for your tour company? Speed, cost, SEO, bookings and AI compared, with lessons from rebuilding Exploria.pk in Next.js.
-- [How Do You Add an AI Chatbot Trained on Your Own Documents?](https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/): Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.
+- [How Do You Add an AI Chatbot Trained on Your Own Documents?](https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/): How to build a chatbot trained on your documents: what RAG does, the 7 build steps, rough costs, and how to stop wrong answers and protect your data.
 - [How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist](https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/): How to hire a full-stack developer in Pakistan: a 10-point checklist, interview questions, red flags, rough cost ranges and how to keep ownership of code.
-- [How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console](https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/): How to fix 'Duplicate, Google chose different canonical than user' in Search Console, plus 404s on Cloudflare's /cdn-cgi/l/email-protection URLs.
+- [How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console](https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/): Resolve a Google canonical conflict in 6 steps: find the URL Google chose, align redirects, canonicals and sitemap, and clear Cloudflare email 404s.
 - [AI Agent vs Chatbot: What Is the Difference, and Which Does Your Business Need?](https://shamsullahbaig.valour.ai/blog/ai-agent-vs-chatbot/): AI agent vs chatbot: how each works, a side-by-side comparison, rough costs, safety rules and a simple test to decide which one your business needs.
-- [How to Show Up in Google AI Overviews (and What Google Actually Says)](https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/): How to show up in Google AI Overviews: what Google officially says, which AEO myths to ignore, a step-by-step checklist and how to track it in Search Console.
-- [Schema Markup for Small Businesses: Which Structured Data Should You Add?](https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/): Which schema markup a small business site needs, which rich results you can still get, a LocalBusiness JSON-LD example, and how to test it without errors.
-- [How to Change Your Domain Without Losing SEO](https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/): How to change your domain without losing SEO: a step-by-step checklist for 301 redirects, canonicals, sitemaps and Google's Change of Address tool.
+- [How to Show Up in Google AI Overviews (and What Google Actually Says)](https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/): How to show up in Google AI Overviews: a 9-step checklist based on what Google officially says, the hacks to skip, and how to track your citations.
+- [Schema Markup for Small Businesses: Which Structured Data Should You Add?](https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/): Schema markup for small businesses: the 6 types to add, a copy-paste LocalBusiness JSON-LD example, which rich results still work, and how to test it.
+- [How to Change Domain Without Losing SEO: Step-by-Step Checklist](https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/): How to change your domain without losing SEO: a step-by-step checklist for 301 redirects, canonicals, sitemaps and Google's Change of Address tool.
 - [Next.js vs React for a Business Website: Which Should You Choose?](https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/): Next.js vs React for a business website: SEO, AI crawlers, speed, hosting and cost compared, plus a simple rule for choosing the right setup in 2026.
 - [AI Agents for Tour Operators: How to Answer Travellers 24/7](https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/): How tour operators use AI agents on their website and WhatsApp to answer travellers 24/7, recommend trips and capture enquiries. Setup steps, costs, risks.
 - [GEO vs AEO vs SEO: What Is the Difference, and Which Should You Do First?](https://shamsullahbaig.valour.ai/blog/geo-vs-aeo-vs-seo/): GEO vs AEO vs SEO (and AIO) compared side by side: goals, metrics, content shape and tactics, plus which one a small business should work on first.
 - [AEO Strategy: A Step-by-Step Plan to Get Cited by AI Search](https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/): A practical AEO strategy in 7 steps: a 90-day plan with checklists, a timeline and best practices to get your business cited by ChatGPT and AI Overviews.
-- [Keyword Research for AEO: How to Find the Questions AI Answers](https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/): Keyword research for AEO, step by step: find the questions buyers ask AI, pick ones you can win with free and paid tools, and map each one to the right page.
-- [How to Measure AEO and GEO Success: 6 Metrics That Matter](https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/): How to measure AEO and GEO success: AI referral traffic in GA4, Search Console AI reports, Bing citations, share of voice and leads, with free setup steps.
+- [How to Do Keyword Research for AEO: 6 Steps With an Example](https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/): How to do keyword research for AEO in 6 steps: collect real buyer questions, check who AI cites, score each one and map it to a page. With an example.
+- [How to Measure AEO and GEO Success: KPIs, Tools and ROI](https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/): How to measure AEO success: the 6 KPIs for AEO and GEO with formulas, free and paid AEO trackers, how long results take, and how to work out ROI.
 - [What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist](https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/): What an SEO audit is, what it checks, how long it takes and what drives the cost, plus a free 25-point SEO audit checklist you can run with free tools.
-- [Google Search Console vs Google Analytics: What Is the Difference?](https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics: what each tool measures, why their numbers never match, how to link them, and which one to set up first.
-- [What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use](https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/): Types of AI agents explained: the 5 classic types from Russell and Norvig, how modern LLM agents work, and which agent types businesses actually deploy.
-- [How to Structure a Website for AEO (Answer Engine Optimization)](https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/): Website structure for AEO: how to set up H1s, question headings, answer-first sections, page types, internal links and schema so AI tools quote your pages.
-- [Should a SaaS Startup Hire, Outsource or Build with AI?](https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/): Should a SaaS startup hire developers, outsource to a freelancer or agency, or build with AI coding tools? Costs, risks and a stage-by-stage plan that works.
+- [Google Search Console vs Google Analytics: What Is the Difference?](https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/): Google Search Console vs Google Analytics in one table: what each measures, why clicks and sessions never match, how to link them, and which to set up.
+- [What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use](https://shamsullahbaig.valour.ai/blog/types-of-ai-agents/): What are the types of AI agents? The 5 classic types compared in one table, 6 types of agentic AI systems, and the agents businesses actually use.
+- [How to Structure a Page and Website for AEO](https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/): How to structure a page for AEO: a copyable page template, question headings, answer-first sections, internal links and schema that AI tools can quote.
+- [SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?](https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/): Hire vs outsource vs AI for a SaaS startup: compare speed, cost and risk, then follow a stage-by-stage plan from prototype to in-house team.
 
 ## Optional
 
@@ -1133,15 +1133,15 @@ Step 2: Audit and fix the foundations. Make sure Google can crawl and index the 
 - What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist: https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/
 - Google Search Console vs Google Analytics: What Is the Difference?: https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/
 - How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console: https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/
-- How to Change Your Domain Without Losing SEO: https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/
+- How to Change Domain Without Losing SEO: Step-by-Step Checklist: https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/
 Step 3: Structure your site and content. Turn real customer questions into pages, headings and structured data that both people and machines can read.
-- Keyword Research for AEO: How to Find the Questions AI Answers: https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/
-- How to Structure a Website for AEO (Answer Engine Optimization): https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/
+- How to Do Keyword Research for AEO: 6 Steps With an Example: https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/
+- How to Structure a Page and Website for AEO: https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/
 - Schema Markup for Small Businesses: Which Structured Data Should You Add?: https://shamsullahbaig.valour.ai/blog/schema-markup-for-small-businesses/
 - What Is llms.txt, and Does Your Website Need One?: https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/
 Step 4: Plan, track and improve. Put it together into a 90-day plan and measure whether you are being found and cited.
 - AEO Strategy: A Step-by-Step Plan to Get Cited by AI Search: https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/
-- How to Measure AEO and GEO Success: 6 Metrics That Matter: https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/
+- How to Measure AEO and GEO Success: KPIs, Tools and ROI: https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/
 
 ## Guide: The AI Agents & Chatbots Guide for Businesses
 URL: https://shamsullahbaig.valour.ai/guides/ai-agents-chatbots/
@@ -1167,7 +1167,7 @@ Step 1: Choose the right platform. WordPress, React or Next.js: what each is goo
 - Next.js vs React for a Business Website: Which Should You Choose?: https://shamsullahbaig.valour.ai/blog/nextjs-vs-react-business-website/
 - WordPress vs a Custom Website for Tour Operators: Which Is Better?: https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/
 Step 2: Decide who builds it. Hiring, outsourcing or building with AI tools, and how to vet a developer before you pay.
-- Should a SaaS Startup Hire, Outsource or Build with AI?: https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/
+- SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?: https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/
 - How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist: https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/
 
 ## Article: What Is AEO (Answer Engine Optimization) and How Does It Work?
@@ -1596,9 +1596,9 @@ Key takeaways:
 - Rough costs are a one-time build plus modest monthly AI usage and hosting, growing with traffic and integrations.
 - The widget fits any existing website, and adding actions such as booking turns the chatbot into an AI agent.
 
-### What does "trained on your documents" actually mean?
+### What is a chatbot trained on your documents?
 
-In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is RAG, retrieval-augmented generation.
+A chatbot trained on your documents answers questions using your own files, such as FAQs, policies and price lists, instead of general internet knowledge. In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is RAG, retrieval-augmented generation.
 RAG beats training (fine-tuning) a model for this job for three reasons:
 
 - Updates are instant. Change a price in your document, re-index it, and the bot uses the new price on the next question. A fine-tuned model would need retraining.
@@ -1910,7 +1910,7 @@ The cause is almost always conflicting signals, or pages that genuinely look the
 
 ### How do you fix "Google chose different canonical"?
 
-Make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.
+To resolve a Google canonical conflict, make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.
 
 - Inspect an affected URL. In Search Console, run URL Inspection and compare "User-declared canonical" with "Google-selected canonical". The Google-selected one is the URL you need to redirect or differentiate.
 - Redirect every alternative version. Old domain, http, www and slash variants should each return a single 301 to the exact canonical URL. Test with curl -I and confirm there is one hop, not two or three.
@@ -2176,17 +2176,17 @@ Buying or seeding "mentions" | Inauthentic mentions are not as helpful as they s
 
 Special schema for AI | Not required; still useful for rich results
 
-This does not make llms.txt or schema pointless. They serve other AI tools and other Search features; see what llms.txt is and who reads it. They just will not get you into AI Overviews on their own. Google also warns that mass-producing pages for every fan-out variation to manipulate AI responses can violate its scaled content abuse policy.
+This does not make llms.txt or schema pointless. They serve other AI tools and other Search features; see which schema markup a small business needs and what llms.txt is and who reads it. They just will not get you into AI Overviews on their own. Google also warns that mass-producing pages for every fan-out variation to manipulate AI responses can violate its scaled content abuse policy.
 
-### How do you get your website cited in Google AI Overviews?
+### How do you appear in Google AI Overviews? A 9-step checklist
 
-You get cited by making pages that are eligible, easy to understand and genuinely more useful than the alternatives. Here is the checklist I work through:
+You appear in Google AI Overviews, and get cited as a source, by making pages that are eligible, easy to understand and genuinely more useful than the alternatives. Here is the checklist I work through:
 
 - Confirm indexing. Use URL Inspection in Search Console. Fix "Crawled, currently not indexed", wrong canonicals, redirects and 404s first; my Search Console canonical and 404 guide covers the common cases.
 - Allow snippets. Remove nosnippet or tight max-snippet values from pages you want cited, and check you have not excluded the site in Search Console's Search generative AI setting.
 - Check rendering. View the page source and make sure the main content is in the HTML, not only loaded later by JavaScript.
 - Answer the main question early. Put a direct one or two sentence answer near the top, under a clear heading.
-- Cover the follow-ups. Think like fan-out: cost, timeline, alternatives, mistakes, who it suits. Give each its own section.
+- Cover the follow-ups. Think like fan-out: cost, timeline, alternatives, mistakes, who it suits. Give each its own section. Keyword research for AEO shows how to find these questions.
 - Add what only you know. First-hand experience, real examples, your own photos or data. This is what Google calls non-commodity content.
 - Keep facts current. Review prices, dates and policies, because outdated facts may be repeated in AI answers.
 - Show who is behind it. Author name, about page and consistent business details; for local businesses, a complete Google Business Profile.
@@ -2226,6 +2226,9 @@ Mostly not. Google AI Overviews, ChatGPT search, Perplexity and Claude all rewar
 So the Google work comes first, and a few extra checks extend it to other assistants. I compare the approaches in GEO vs AEO vs SEO.
 
 ### FAQ
+Q: How do I show up in Google AI answers?
+A: Make sure the page is indexed and allowed to show a snippet, answer the exact question in the first one or two sentences, cover the likely follow-up questions, and add first-hand detail other pages lack. Google requires no special markup or files.
+
 Q: Do I need special schema to appear in Google AI Overviews?
 A: No. Google says no special schema.org markup is required for its generative AI features. Structured data is still worth using because it helps with rich results.
 
@@ -2278,7 +2281,7 @@ Schema markup helps search engines understand your pages and can make them eligi
 
 - Understanding: it states plainly that this is a business, this is its address and phone, these are its services and this person wrote this article. Google uses structured data to understand page content and the entities behind it.
 - Eligibility, not a guarantee: valid markup makes a page eligible for features such as product details, breadcrumbs or a business logo. Google decides whether to show them.
-- AI answers: AI search tools work best when facts are clear and consistent. Schema that matches your visible text, your Google Business Profile and your social profiles reinforces the same facts everywhere. It is one input, not a switch that gets you cited. For the wider picture, see how to show up in Google AI Overviews.
+- AI answers: AI search tools work best when facts are clear and consistent. Schema that matches your visible text, your Google Business Profile and your social profiles reinforces the same facts everywhere. It is one input, not a switch that gets you cited. For the wider picture, see how to show up in Google AI Overviews and how to measure AEO success.
 
 ### Which schema types should a small business add?
 
@@ -2357,6 +2360,15 @@ Use two free tools, because they answer different questions.
 
 Warnings about missing recommended properties are not errors. Fill them in when you genuinely have the data. Never invent values to clear a warning.
 
+### What does "site markup is abnormally small" mean?
+
+"Site markup is abnormally small" is a warning from Moz's Spam Score, not from Google. It means a page has a lot of visible text compared with its HTML, CSS and JavaScript. It refers to page code in general, not to schema markup, so adding JSON-LD is not the fix.
+Moz's reasoning was that established sites tend to invest in design and scripts, so a page that is almost all text looked unusual across the spam sites it studied. It was one of 17 flags in the original score, and Moz said a few flags on their own are no cause for concern.
+
+- If the page is a fast, clean, text-rich article: ignore it. Lean code is good for visitors, and you should never add code just to change a ratio.
+- If the page really is bare: add what visitors would expect anyway, such as navigation, contact details, images, an about page and internal links.
+- If your site shows several flags at once: look for real problems such as thin pages, missing contact information or poor-quality links.
+
 ### What schema mistakes should you avoid?
 
 The most serious mistake is marking up content that is not on the page. Google's structured data policies say markup must represent the visible content, and spammy or misleading structured data can lead to a manual action that removes rich result eligibility.
@@ -2372,10 +2384,13 @@ A schema check is part of every SEO audit I run, because these errors are easy t
 ### How I use schema markup on this site
 
 This site is built as a working example. Every page outputs JSON-LD generated from the same data that renders the page, so the markup cannot drift from the visible content. I use Person, WebSite, ProfilePage, Service, CreativeWork, BlogPosting, FAQPage and BreadcrumbList, all linked to a single Person @id, so every service page and article points to the same author.
-The FAQ sections you see on service pages and posts like this one are marked up as FAQPage. I do not expect FAQ rich results from them, since this is not a government or health site. They are there because they describe real questions clearly, and the same answers also appear in the site's llms.txt and llms-full.txt files for AI tools.
+The FAQ sections you see on service pages and posts like this one are marked up as FAQPage. I do not expect FAQ rich results from them, since this is not a government or health site. They are there because they describe real questions clearly (found through keyword research for AEO), and the same answers also appear in the site's llms.txt and llms-full.txt files for AI tools.
 On custom builds such as the Exploria.pk rebuild, a move from WordPress to Next.js, the SEO structure and the llms.txt file were planned with the pages from the start rather than bolted on with plugins afterwards. I treat structured data the same way: as part of the template, not an add-on. That approach is part of my tourism website development work and pairs well with an AEO-friendly site structure.
 
 ### FAQ
+Q: Is "site markup is abnormally small" a Google penalty?
+A: No. It is a Moz Spam Score flag for pages with far more visible text than code. Google does not use that score, and a fast, text-rich page can trigger it without having any problem.
+
 Q: What is the best format for schema markup?
 A: JSON-LD. Google recommends it where your setup allows, because it is easiest to add and maintain and keeps structured data separate from the visible HTML.
 
@@ -2398,6 +2413,7 @@ Q: Can you add schema markup to my website?
 A: Yes. I plan, write and test JSON-LD for each page template and fix existing errors. See my SEO and AEO services.
 
 Sources:
+- Search Engine Land: Moz adds spam analysis (the original 17 flags): https://searchengineland.com/moz-open-site-explorer-adds-spam-analysis-for-risky-links-217694
 - Google Search Central: Introduction to structured data: https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data
 - Google Search Central: General structured data guidelines: https://developers.google.com/search/docs/appearance/structured-data/sd-policies
 - Google Search Central: Local business structured data: https://developers.google.com/search/docs/appearance/structured-data/local-business
@@ -2405,7 +2421,7 @@ Sources:
 - Google Search Central Blog: Changes to HowTo and FAQ rich results: https://developers.google.com/search/blog/2023/08/howto-faq-changes
 - schema.org: Getting started with schema.org: https://schema.org/docs/gs.html
 
-## Article: How to Change Your Domain Without Losing SEO
+## Article: How to Change Domain Without Losing SEO: Step-by-Step Checklist
 URL: https://shamsullahbaig.valour.ai/blog/change-domain-without-losing-seo/
 By Shams Ullah Baig · 2026-12-09
 
@@ -2418,10 +2434,41 @@ Key takeaways:
 - Keep the redirects for at least one year, and longer if old URLs still get traffic or links.
 - Small and medium sites typically settle within a few weeks; a lasting drop usually means missing, chained or wrong redirects.
 
+### How to change domain without losing SEO: the checklist
+
+To change domain without losing SEO, map every old URL to a new one, redirect each with a single 301, switch every on-site reference to the new domain, then submit the move in Search Console. Work through the steps in this order; each is explained below.
+
+When | Step | Done when
+
+Before | 1. List every old URL | Sitemap, crawl and Search Console lists are merged
+
+Before | 2. Build the 301 redirect map | Every old URL has one new URL
+
+Before | 3. Verify both domains | Both show as verified in Search Console
+
+Before | 4. Save a traffic baseline | Top queries and pages are exported
+
+Move day | 5. Publish the site on the new domain | Pages return 200 and are not blocked or noindexed
+
+Move day | 6. Switch on the 301s | Each old URL reaches its new URL in one hop
+
+Move day | 7. Update canonicals, links, sitemap and schema | No page mentions the old domain
+
+Move day | 8. Submit Change of Address | Search Console shows the move in progress
+
+After | 9. Submit the new sitemap and recheck the map | No unexpected 404s in the Pages report
+
+After | 10. Keep redirects and the old domain | At least one year, ideally longer
+
+### Can you transfer SEO to a new domain?
+
+Yes. You can transfer most of a site's SEO to a new domain with permanent redirects. Google's documentation says 301 and other permanent redirects do not cause a loss in PageRank, and recommends keeping them for at least a year so all signals can move to the new URLs.
+What transfers is tied to pages, not to the domain as a whole, so a page without a redirect leaves its links and history behind. Reports do not transfer either: Search Console keeps the old domain's data in the old property, which is why you export a baseline first.
+
 ### Will changing your domain hurt SEO?
 
 A domain change done properly causes temporary ranking movement, not a permanent loss. Google documents site moves as a supported process: 301 redirects tell it the old URLs have moved, and it transfers signals to the new ones as it recrawls.
-Lasting damage almost always comes from mistakes: old pages redirected to the homepage, pages dropped during the move, redirect chains, or the new site blocked from crawling at launch. The checklist below is designed to avoid each of those.
+Lasting damage almost always comes from mistakes: old pages redirected to the homepage, pages dropped during the move, redirect chains, or the new site blocked from crawling at launch. The checklist above is designed to avoid each of those.
 
 ### What should you do before changing your domain?
 
@@ -2442,6 +2489,21 @@ Every old URL should return a 301 (permanent) redirect in one hop to its exact n
 - One hop. http://www.old.com/page should go straight to https://new.com/page/, not through http, then https, then the trailing slash.
 - Preserve paths and query strings where they matter, so deep links keep working.
 - Pages you removed: redirect to the closest relevant page. If none exists, a 404 or 410 is more honest than a redirect to an unrelated page.
+
+What does a 301 redirect map look like?
+A redirect map is a two-column list with a note on why each target was chosen. Most rows keep the same path; the exceptions are where mistakes happen.
+
+Old URL | New URL | Why
+
+old.com/ | new.com/ | Homepage to homepage
+
+old.com/tours/k2/ | new.com/tours/k2/ | Same path kept
+
+old.com/k2-trek-2019/ | new.com/tours/k2/ | Old page merged into the current one
+
+old.com/brochure.pdf | new.com/brochure.pdf | PDF with incoming links
+
+old.com/closed-offer/ | None (410) | No relevant replacement
 
 How you add redirects depends on your stack: server rules in Apache or Nginx, a redirect plugin in WordPress, redirect configuration in Next.js, or Redirect Rules at a CDN such as Cloudflare. On GitHub Pages, setting a custom domain makes GitHub redirect the old github.io address for you.
 
@@ -2505,9 +2567,18 @@ A short dip in clicks during that window is normal. If traffic has not recovered
 
 I moved this portfolio from shamsullah01.github.io to its own domain, with Cloudflare in front of GitHub Pages. GitHub handled the github.io redirect automatically, which made the move itself simple. The lessons came afterwards.
 First, Search Console reported "Google chose different canonical" for pages Google had known on the old address, even though every canonical tag pointed to the new domain. Google simply trusted the URLs it had known longer; consistent redirects, canonicals and sitemap entries are what move that choice over as it recrawls. Second, redirects generated by the origin, such as the one that adds a trailing slash, can point to http:// when Cloudflare connects to the origin over plain HTTP, which adds an extra hop. The fix is to use Cloudflare's Full or Full (strict) SSL mode with Always Use HTTPS, and to make every internal link use the final URL with its trailing slash so the redirect never fires.
-The same principles apply to bigger moves, such as my rebuild of Exploria.pk from WordPress as a custom Next.js site. There the rule is even stricter: every URL on the old site needs a mapped destination on the new one before launch, because a platform change alters URL patterns far more than a domain change does. If you are weighing that kind of rebuild, see WordPress vs a custom website and Next.js vs React for business websites.
+The same principles apply to bigger moves, such as my rebuild of Exploria.pk from WordPress as a custom Next.js site. There the rule is even stricter: every URL on the old site needs a mapped destination on the new one before launch, because a platform change alters URL patterns far more than a domain change does. If you are weighing that kind of rebuild, see WordPress vs a custom website and Next.js vs React for business websites. If the move is part of a rebuild, I handle both as custom web development.
 
 ### FAQ
+Q: Can you transfer SEO from one domain to another?
+A: Yes, page by page. A 301 redirect from each old URL to its equivalent passes its signals to the new one, and Google says permanent redirects do not cause a loss in PageRank. Pages without a redirect lose what they had earned.
+
+Q: How long does a domain migration take to recover?
+A: A small or medium site usually settles within a few weeks, and larger sites take longer. If traffic is still down after two to three months, check for missing redirects, chains, noindex tags or changed content.
+
+Q: How do I migrate a website without losing SEO?
+A: Keep the content and URL paths the same where you can, redirect every old URL with a single 301, update canonicals, links and sitemap, then watch Search Console for 404s. The same steps apply to a new domain or a new platform.
+
 Q: How long should I keep 301 redirects after a domain change?
 A: Google recommends keeping them for as long as possible, generally at least one year. Keep them longer if the old URLs still get traffic or backlinks.
 
@@ -2866,7 +2937,7 @@ They are more labels for the same field, none of them a formal standard. AIO is 
 ### What do SEO, AEO and GEO have in common?
 
 All three fail if search engines and AI crawlers cannot reach and index your pages. Most answer engines retrieve content from a search index before they write anything, so SEO hygiene is the price of entry for AEO and GEO.
-Google is explicit on this point. Its guidance on AI features says there are no extra technical requirements for AI Overviews or AI Mode: a page must simply be indexed and eligible to show a snippet in normal Search. Microsoft Copilot draws on Bing, which is why I submit sitemaps to Bing Webmaster Tools as well as Google Search Console.
+Google is explicit on this point. Its guidance on AI features says there are no extra technical requirements for AI Overviews or AI Mode: a page must simply be indexed and eligible to show a snippet in normal Search. My guide to showing up in AI Overviews turns that into a checklist. Microsoft Copilot draws on Bing, which is why I submit sitemaps to Bing Webmaster Tools as well as Google Search Console.
 The shared foundation includes:
 
 - Fast, server-rendered HTML that does not hide the main content behind heavy JavaScript.
@@ -2899,8 +2970,8 @@ Notice the work behind all three is the same page: clear facts about the trek, q
 Start with SEO foundations, because without them AEO and GEO work has nothing to stand on. Then layer answer-first content and off-site consistency on top. This order works for almost every small business I have worked with:
 
 - Fix technical SEO. Confirm your key pages are indexed in Google and Bing. An SEO audit finds the blockers.
-- Restructure your money pages. Rewrite the homepage, service pages and FAQs answer-first, with question headings.
-- Add structured data and llms.txt. Organization or Person, Service, FAQPage and BreadcrumbList schema, plus an llms.txt summary.
+- Restructure your money pages. Rewrite the homepage, service pages and FAQs answer-first, with question headings. See how to do keyword research for AEO and how to structure a page for AEO.
+- Add structured data and llms.txt. Organization or Person, Service, FAQPage and BreadcrumbList schema markup, plus an llms.txt summary.
 - Make your entity consistent. Same name, description, location and link on Google Business Profile, LinkedIn and directories.
 - Measure and iterate. Check monthly which prompts cite you and improve the pages that are missed.
 
@@ -3100,7 +3171,7 @@ Sources:
 - IndexNow: Instantly index your web content: https://www.indexnow.org/
 - llmstxt.org: The /llms.txt file proposal: https://llmstxt.org/
 
-## Article: Keyword Research for AEO: How to Find the Questions AI Answers
+## Article: How to Do Keyword Research for AEO: 6 Steps With an Example
 URL: https://shamsullahbaig.valour.ai/blog/keyword-research-for-aeo/
 By Shams Ullah Baig · 2026-12-09
 
@@ -3112,6 +3183,32 @@ Key takeaways:
 - Prioritize questions that already trigger AI Overviews or People Also Ask, have low difficulty and match something you actually sell or know first-hand.
 - Group questions that share an answer onto one page, using the main question as a heading and close variants as FAQs.
 - Search Console, the Insights report and Bing Webmaster Tools show which questions you already appear for, which makes them the fastest wins.
+
+### How do you do keyword research for AEO?
+
+To do keyword research for AEO, collect the full questions buyers ask, expand them with a keyword tool, check which ones already trigger AI answers, and assign each group of questions to one page. This is the process I follow:
+
+- List the questions buyers already ask you. Go through recent enquiries, proposals, WhatsApp chats and sales calls. Write each question exactly as the customer phrased it.
+- Expand with a keyword tool. Enter two or three seed topics and pull the question variants, difficulty and intent.
+- Check the live results. Search your top questions in Google and note whether an AI Overview or People Also Ask box appears, and which sites are shown.
+- Mine your own data. Pull question-style queries from Search Console and Bing Webmaster Tools that you already get impressions for.
+- Ask the AI assistants. Put the same questions into ChatGPT, Perplexity, Gemini and Copilot and record who they cite.
+- Score and cluster. Rate each question, group the ones with the same answer, and assign each group to one page.
+
+Using a keyword tool for question research
+In Semrush's Keyword Magic Tool (Ahrefs and similar tools have equivalents), enter a seed topic, then:
+
+- Switch to the Questions view to see how, what, why and which queries.
+- Filter SERP features for AI Overview and People Also Ask. These are queries where Google already shows a direct answer, so they are AEO targets by definition.
+- Set KD% low for a newer site, roughly 30 or under, so you start with questions you can realistically win.
+- Use the Intent filter to separate informational questions (blog posts) from commercial ones (service pages).
+- Pick the country database where your buyers are. For a Pakistani business selling abroad, run the research for each target market, not only Pakistan.
+
+Then cut the noise: competitor brand names, places you do not serve and topics you would never sell.
+
+Using Search Console and Bing Webmaster Tools
+The Search Console Performance report lists the queries your pages already appear for, with impressions, clicks, CTR and average position. Add a query filter with a custom regex such as ^(how|what|why|which|can|does|is)\b to isolate questions. Queries with many impressions but few clicks are quick wins: add a direct, quotable answer to the page that already ranks.
+Search Console's Insights report goes further for properties with enough traffic: it groups queries that led to your site appearing in AI Overviews and AI Mode, and shows trending-up groups, which are good ideas for new content. Bing Webmaster Tools adds a free Keyword Research tool and an AI Performance report (in public preview) showing the grounding queries behind your citations in Copilot and Bing's AI answers.
 
 ### Why is keyword research for AEO different from SEO keyword research?
 
@@ -3137,32 +3234,6 @@ ChatGPT, Perplexity, Gemini, Copilot | Who gets cited and what answers include |
 
 If budget is tight, the free sources alone are enough to build a solid first list of 30 to 60 questions for a small business.
 
-### How do you do keyword research for AEO, step by step?
-
-Work from your customers outward, then validate with data. This is the process I follow:
-
-- List the questions buyers already ask you. Go through recent enquiries, proposals, WhatsApp chats and sales calls. Write each question exactly as the customer phrased it.
-- Expand with a keyword tool. Enter two or three seed topics and pull the question variants, difficulty and intent.
-- Check the live results. Search your top questions in Google and note whether an AI Overview or People Also Ask box appears, and which sites are shown.
-- Mine your own data. Pull question-style queries from Search Console and Bing Webmaster Tools that you already get impressions for.
-- Ask the AI assistants. Put the same questions into ChatGPT, Perplexity, Gemini and Copilot and record who they cite.
-- Score and cluster. Rate each question, group the ones with the same answer, and assign each group to one page.
-
-Using a keyword tool for question research
-In Semrush's Keyword Magic Tool (Ahrefs and similar tools have equivalents), enter a seed topic, then:
-
-- Switch to the Questions view to see how, what, why and which queries.
-- Filter SERP features for AI Overview and People Also Ask. These are queries where Google already shows a direct answer, so they are AEO targets by definition.
-- Set KD% low for a newer site, roughly 30 or under, so you start with questions you can realistically win.
-- Use the Intent filter to separate informational questions (blog posts) from commercial ones (service pages).
-- Pick the country database where your buyers are. For a Pakistani business selling abroad, run the research for each target market, not only Pakistan.
-
-Then cut the noise: competitor brand names, places you do not serve and topics you would never sell.
-
-Using Search Console and Bing Webmaster Tools
-The Search Console Performance report lists the queries your pages already appear for, with impressions, clicks, CTR and average position. Add a query filter with a custom regex such as ^(how|what|why|which|can|does|is)\b to isolate questions. Queries with many impressions but few clicks are quick wins: add a direct, quotable answer to the page that already ranks.
-Search Console's Insights report goes further for properties with enough traffic: it groups queries that led to your site appearing in AI Overviews and AI Mode, and shows trending-up groups, which are good ideas for new content. Bing Webmaster Tools adds a free Keyword Research tool and an AI Performance report (in public preview) showing the grounding queries behind your citations in Copilot and Bing's AI answers.
-
 ### Which AEO keywords should you target first?
 
 Target questions that are real, winnable and close to revenue. A simple scoring pass keeps you from chasing questions that will never pay off.
@@ -3184,6 +3255,19 @@ Group questions that would get the same answer, then give each group exactly one
 - Use the main question as the H1 or an H2, and answer it in the first one or two sentences beneath.
 - Turn close variants into FAQ entries on the same page.
 - Link each informational post to the service page that solves the problem.
+
+Example: an AEO keyword map
+Here is how question clusters on the topics I write about map to single pages. Each row is one page, however many ways people phrase the question.
+
+Question cluster | Intent | One page that answers it
+
+"how to measure AEO success", "KPIs for AEO", "AEO tracker" | Informational | Measuring AEO and GEO success
+
+"how to appear in AI Overviews", "show up in Google AI answers" | Informational | Showing up in AI Overviews
+
+"AEO page structure", "how to structure a page for AEO" | Informational | Website structure for AEO
+
+"AEO services", "hire someone for AEO" | Commercial | SEO and AEO services
 
 The way you lay out the page matters as much as the keyword choice. See website structure for AEO for how to build pages that answer first, and schema markup for small businesses for the structured data that helps machines read them.
 
@@ -3238,7 +3322,7 @@ Sources:
 - Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools: https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
 - Bing Webmaster Tools: https://www.bing.com/webmasters/about
 
-## Article: How to Measure AEO and GEO Success: 6 Metrics That Matter
+## Article: How to Measure AEO and GEO Success: KPIs, Tools and ROI
 URL: https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/
 By Shams Ullah Baig · 2026-12-09
 
@@ -3251,30 +3335,31 @@ Key takeaways:
 - A fixed list of 20 to 50 questions, tested the same way each month, gives you a citation rate and share of voice you can compare over time.
 - Ask every new lead how they found you, because enquiries that came through AI assistants are the metric that pays the bills.
 
+### What are the KPIs for AEO and GEO?
+
+The six KPIs for AEO and GEO are AI referral traffic, Google AI visibility, Bing and Copilot citations, citation rate, share of voice, and AI-sourced leads. The first three come from free tools, the next two from a monthly question test and the last from your sales process.
+
+KPI | How to calculate it | Where to find it | Good sign
+
+1. AI referral traffic | Sessions from AI assistants | GA4 traffic acquisition | Rising month on month
+
+2. Google AI visibility | Impressions and clicks from AI features | Search Console AI report | More pages shown
+
+3. Bing and Copilot citations | Total citations, cited pages | Bing Webmaster Tools | More pages cited
+
+4. Citation rate | Questions citing you ÷ questions asked | Monthly question test | Above your baseline
+
+5. Share of voice | Your mentions ÷ all business mentions | Same test, or a paid tracker | Closing on competitors
+
+6. AI-sourced leads | Leads who name an AI assistant | Contact form, sales calls | Any, then growing
+
+If you only have time for two, track citation rate and AI-sourced leads: one shows whether the work is landing, the other whether it pays.
+Branded search is a useful supporting signal too. When AI assistants recommend a business, people often search its name next, so rising branded impressions in Search Console usually move with rising AI visibility.
+
 ### Why is AEO and GEO success harder to measure than SEO?
 
-AEO and GEO are harder to measure because there is no stable ranking to check. AI answers vary by person, wording, location and conversation history, and many people read the answer without clicking. So you measure a set of signals and watch the trend, not a single position.
+AEO and GEO are harder to measure because there is no stable ranking to check. AI answers vary by person, wording, location and conversation history, and many people read the answer without clicking. So you measure a set of signals and watch the trend, not a single position. If the terms are new to you, start with GEO vs AEO vs SEO.
 The good news is that first-party data has improved a lot. Google now reports AI Overview and AI Mode performance in Search Console, Bing reports citations in Copilot, and analytics tools can isolate visits from AI assistants. Combined with a simple monthly test, that is enough to know whether your AEO strategy is working.
-
-### Which metrics show AEO and GEO success?
-
-Six metrics cover visibility, traffic and business results. Three come from tools, two from a manual test and one from your sales process.
-
-Metric | Where to find it | Check
-
-1. AI referral traffic | GA4 traffic acquisition | Monthly
-
-2. Google AI visibility | Search Console AI reports | Monthly
-
-3. Bing and Copilot citations | Bing Webmaster Tools | Monthly
-
-4. Citation rate | Manual question test | Monthly
-
-5. Share of voice | Same test, or a paid tool | Monthly
-
-6. AI-sourced leads | Contact form, sales calls | Every lead
-
-Branded search is a useful supporting signal too. When AI assistants recommend a business, people often search its name next, so rising branded impressions in Search Console usually move with rising AI visibility.
 
 ### How do you track AI referral traffic in Google Analytics 4?
 
@@ -3293,7 +3378,7 @@ One limitation: some AI visits arrive with no referrer at all, for example from 
 
 Search Console has a Generative AI performance report, rolled out to all properties worldwide by August 2026, that shows clicks, impressions and CTR from AI Overviews and AI Mode. You can break the data down by page, country, device and date, and compare periods. It does not include the Gemini app or other non-Search Google products.
 The Insights report adds query groups: clusters of searches that led to your site appearing in AI Overviews and AI Mode, marked as top, trending up or trending down. For groups with at least 100 impressions it shows your impression share, the percentage of AI responses for that group that linked to your site, as a range such as 20 to 40 percent. That is the closest thing Google offers to an AI share-of-voice metric.
-If you do not see the AI report, your property may not have enough AI impressions yet, or it may be excluded from Search generative AI features in its settings. Google's guide to generative AI features covers eligibility and how to read this data.
+If you do not see the AI report, your property may not have enough AI impressions yet, or it may be excluded from Search generative AI features in its settings. Google's guide to generative AI features covers eligibility and how to read this data, and my checklist for showing up in Google AI Overviews covers what to change on the page.
 
 ### How do you see if Copilot and Bing cite your site?
 
@@ -3312,22 +3397,70 @@ A manual test fills the gap for ChatGPT, Perplexity and Gemini, which do not giv
 
 For a small business this takes an hour or two a month. Paid tools such as Semrush's AI visibility features automate the same idea across hundreds of prompts, which helps once you track many products or markets.
 
+### Which AEO tracker should you use?
+
+Start with the free trackers, because they hold the only first-party data, and pay for an AEO tracker only when testing questions by hand stops being practical.
+
+Tracker | Cost | Best for
+
+Search Console | Free | AI Overviews and AI Mode
+
+Bing Webmaster Tools | Free | Copilot and Bing AI citations
+
+GA4 | Free | Visits and key events from assistants
+
+Spreadsheet test | Free, plus your time | 20 to 50 fixed questions
+
+Semrush, Ahrefs Brand Radar, Peec AI, Profound | Paid | Many prompts, brands or markets
+
+Paid trackers differ in which assistants they cover, and coverage can depend on the plan, so check the vendor's current list before you buy. Their numbers are samples of prompts, not a count of what real people asked.
+
 ### How do you connect AI visibility to leads?
 
 Ask every lead how they found you. Add a "How did you hear about us?" field to your contact form with an option like "AI assistant (ChatGPT, Perplexity, Gemini...)", and ask the same question on first calls.
 In GA4, mark form submissions or WhatsApp clicks as key events, then filter by your AI assistants channel to see which AI visits convert. Visitors from AI answers can arrive further along in their decision, because the assistant may already have compared options for them. Leads are the metric that justifies the work; the other five explain why they are rising or falling.
+
+### How do you measure the ROI of AEO and GEO work?
+
+AEO ROI is the profit from customers who found you through AI assistants, minus what the work cost, divided by that cost. You need three numbers: AI-sourced leads, your normal close rate and your average profit per customer.
+
+- Count AI-sourced leads from the "How did you hear about us?" field and GA4 key events.
+- Multiply by close rate and profit per customer to estimate the return.
+- Subtract the cost of content, development and tools, then divide by that cost.
+
+An invented example to show the arithmetic: 10 AI-sourced leads, a 20% close rate and $500 profit per customer give $1,000. If the work cost $600, ROI is (1,000 − 600) ÷ 600, or about 67%. Judge it over six to twelve months, because pages keep working after you have paid for them, and treat it as a minimum, since many people who saw you in an AI answer arrive later by searching your name.
 
 ### How I track AEO and GEO on this site
 
 I use this site as a working example of the setup I recommend. Every page answers first, carries FAQPage, Service, BreadcrumbList or BlogPosting JSON-LD as appropriate, and the site publishes llms.txt and llms-full.txt, allows AI crawlers and pings Bing through IndexNow when content changes. Measurement then follows the six metrics above: an AI assistants channel in GA4, the Search Console and Bing AI reports, and a fixed question list tested monthly.
 The same approach applies to client builds. Exploria.pk, a Pakistan tour operator I moved from WordPress to custom Next.js, ships with llms.txt, and for a site like that the questions travellers ask about tours become the monthly test list. I do not report results I cannot verify, and neither should anyone selling you AEO.
 
-### How long before AEO and GEO results show?
+### How long does AEO/GEO take to see results?
 
-Expect early signals within one to three months and clearer trends within three to six. Pages need to be crawled and indexed first, and AI systems refresh their sources at different speeds. A site with existing authority moves faster than a new one.
-Healthy progress looks like this: more target questions where you are cited, a growing AI assistants channel in GA4, rising AI impressions and impression share in Search Console, more branded searches, and enquiries that mention AI. If citations stay flat after three months, the usual causes are pages that do not answer the question directly enough, weak site structure, or too few other sites mentioning you. That diagnosis is part of my SEO and AEO services.
+AEO and GEO usually take one to three months to show early signals and three to six months to show a clear trend. Pages need to be crawled and indexed first, and AI systems refresh their sources at different speeds. A site with existing authority moves faster than a new one.
+
+Period | What to expect | What to check
+
+Weeks 1 to 4 | Pages crawled and indexed | URL Inspection, sitemap status
+
+Months 1 to 3 | First AI impressions and citations | Search Console and Bing AI reports
+
+Months 3 to 6 | A readable trend | Citation rate, share of voice
+
+Month 6 onward | Enough leads to judge ROI | AI-sourced leads and their value
+
+Healthy progress looks like this: more target questions where you are cited, a growing AI assistants channel in GA4, rising AI impressions and impression share in Search Console, more branded searches, and enquiries that mention AI. If citations stay flat after three months, the usual causes are pages that do not answer the question directly enough, weak site structure, missing schema markup, or too few other sites mentioning you. That diagnosis is part of my SEO and AEO services.
 
 ### FAQ
+Q: How can I measure AEO success?
+A: Track six KPIs each month: AI referral traffic in GA4, Google AI impressions in Search Console, Copilot citations in Bing Webmaster Tools, citation rate, share of voice and AI-sourced leads. Compare each with your own baseline.
+
+Q: How long does AEO or GEO take to see results?
+A: Usually one to three months for early signals such as first citations, and three to six months for a clear trend. New sites with little authority take longer.
+
+Q: How do you measure the ROI of AEO and GEO?
+A: Estimate the profit from customers who found you through AI assistants, subtract the cost of the work and divide by that cost. Ask every lead how they found you, because analytics alone misses many of them.
+
 Q: How do I track traffic from ChatGPT in Google Analytics?
 A: In GA4, open the Traffic acquisition report and look for chatgpt.com in Session source. Group it with perplexity.ai, gemini.google.com and other assistants in a custom channel group to follow the trend.
 
@@ -3541,6 +3674,38 @@ Key takeaways:
 - Linking the two in GA4 under Admin, Product links, Search Console links puts queries next to engagement data in two extra reports.
 - Set up Search Console first because it needs no tracking code and tells you whether Google can index your site at all.
 
+### Google Search Console vs Google Analytics: side-by-side comparison
+
+The main difference is timing: Search Console measures what happens in Google Search before the click, and Google Analytics measures what visitors do after it. Search Console answers "How does Google show my site?" and Analytics answers "What do visitors do on my site?" The table compares them point by point.
+
+Point | Search Console | Google Analytics 4
+
+Measures | Before the click | After the click
+
+Traffic sources | Google Search only | Every source
+
+Search queries | Yes | Only when linked
+
+Indexing and errors | Yes | No
+
+Conversions | No | Yes
+
+AI Overviews data | Yes | No
+
+ChatGPT referrals | No | Yes
+
+Main metrics | Impressions, clicks, CTR, position | Sessions, engagement, key events
+
+Time zone | Pacific Time | Your property's setting
+
+Cost | Free | Free (standard version)
+
+Setup | Verify ownership | Install a tag
+
+Best for | Getting found | Turning visits into enquiries
+
+In practice, Search Console tells you what to fix to get more search visibility, and GA4 tells you which pages and channels actually bring enquiries.
+
 ### What does Google Search Console measure?
 
 Google Search Console measures how Google Search sees and shows your site. It is a free tool from Google that reports what happens on the search results page, before anyone clicks, plus whether Google can crawl and index your pages.
@@ -3563,30 +3728,6 @@ Google Analytics 4 (GA4) measures what people do on your site once they arrive, 
 - Audience: country, device, language and new versus returning users, in aggregate.
 
 Standard GA4 is free. Because it relies on cookies and JavaScript, many regions require a consent banner, and visitors who block tracking do not appear.
-
-### Search Console vs Google Analytics: what is the difference at a glance?
-
-The short version: Search Console answers "How does Google show my site?" and Analytics answers "What do visitors do on my site?" The table compares them point by point.
-
-Point | Search Console | Google Analytics 4
-
-Measures | Before the click | After the click
-
-Traffic sources | Google Search only | Every source
-
-Search queries | Yes | Only when linked
-
-Indexing and errors | Yes | No
-
-Conversions | No | Yes
-
-AI Overviews data | Yes | No
-
-ChatGPT referrals | No | Yes
-
-Setup | Verify ownership | Install a tag
-
-In practice, Search Console tells you what to fix to get more search visibility, and GA4 tells you which pages and channels actually bring enquiries.
 
 ### Why don't Search Console clicks match GA4 sessions?
 
@@ -3694,17 +3835,17 @@ The textbook also describes any agent task with PEAS: Performance measure, Envir
 
 The five classic types are ordered by how much they "think" before acting: from reacting to the current input, to remembering, planning, weighing trade-offs and learning.
 
-Type | How it decides | Everyday example
+Type | How it decides | Memory | Plans ahead | Everyday example
 
-Simple reflex | If-then rules on current input | Thermostat
+Simple reflex | If-then rules on current input | No | No | Thermostat
 
-Model-based reflex | Rules plus memory of the world | Robot vacuum
+Model-based reflex | Rules plus memory of the world | Yes | No | Robot vacuum
 
-Goal-based | Plans actions to reach a goal | Route planner
+Goal-based | Plans actions to reach a goal | Yes | Yes | Route planner
 
-Utility-based | Scores outcomes, picks the best | Cheapest, fastest delivery
+Utility-based | Scores outcomes, picks the best | Yes | Yes | Cheapest, fastest delivery
 
-Learning | Improves from feedback | Spam filter
+Learning | Improves from feedback | Yes | Depends on design | Spam filter
 
 1. Simple reflex agents
 A simple reflex agent acts only on what it perceives right now, using condition-action rules, with no memory. It works when the right action depends only on the current input. A website auto-reply that says "We're closed, we will reply at 9 am" outside office hours is a simple reflex agent. It breaks as soon as context matters.
@@ -3741,6 +3882,26 @@ Most business agents also use RAG (retrieval-augmented generation): they search 
 A typical LLM business agent is not a "learning agent" in the textbook sense. The model's weights do not change from your conversations. Improvement comes from people reviewing logs and updating instructions, documents and tools.
 Workflows vs agents
 Anthropic's guide on building effective agents draws a useful line. In a workflow, your code fixes the steps and the LLM fills in each one. In an agent, the LLM chooses the steps and tools itself. Workflows are more predictable and cheaper; agents handle messier, open-ended requests. Many good "agents" in production are mostly workflows with one agentic step.
+
+### What are the types of agentic AI?
+
+There is no official list of agentic AI types, but most systems built on language models follow one of six patterns. The first five are workflows described in Anthropic's guide, where code controls the path; the sixth is a true agent, where the model does.
+
+Agentic AI type | How it works | Example use
+
+Prompt chaining | Fixed steps, each using the last output | Draft, check, then translate a page
+
+Routing | Classifies a request, sends it to the right handler | Sales, support or billing enquiries
+
+Parallelization | Several calls run at once, results combined | Checking a contract for separate risks
+
+Orchestrator-workers | One model splits the task for others | Research across many sources
+
+Evaluator-optimizer | One model writes, another critiques, then repeat | Improving a translation
+
+Autonomous agent | Model picks its own steps and tools until done | Handling an enquiry through to a booking
+
+The two lists answer different questions. The classic types describe how an agent decides; the agentic types describe how a system is built. A booking assistant can be goal-based in the first list and an autonomous agent in the second.
 
 ### Which types of AI agents do businesses actually use?
 
@@ -3787,6 +3948,9 @@ Start with the narrowest agent that removes real, repeated work, usually a custo
 If you want to start with answers only, see how to add an AI chatbot trained on your own documents. If you are ready for actions, my AI agent development service covers scoping, building and integrating the agent with your systems.
 
 ### FAQ
+Q: What are the types of agentic AI?
+A: Six common patterns are prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer and autonomous agents. There is no official list; the first five are workflows controlled by code, while an autonomous agent chooses its own steps.
+
 Q: What are the 5 types of AI agents?
 A: Simple reflex, model-based reflex, goal-based, utility-based and learning agents, as described in Russell and Norvig's Artificial Intelligence: A Modern Approach.
 
@@ -3815,7 +3979,7 @@ Sources:
 - Anthropic: Tool use with Claude: https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview
 - OpenAI: Embeddings guide: https://platform.openai.com/docs/guides/embeddings
 
-## Article: How to Structure a Website for AEO (Answer Engine Optimization)
+## Article: How to Structure a Page and Website for AEO
 URL: https://shamsullahbaig.valour.ai/blog/website-structure-for-aeo/
 By Shams Ullah Baig · 2026-12-09
 
@@ -3827,6 +3991,22 @@ Key takeaways:
 - Give each service, case study and question its own page, and link them together with descriptive anchor text.
 - Make sure important content is in the server-rendered HTML, because many AI crawlers do not run JavaScript reliably.
 - Google says no chunking or special markup is required, so structure pages for readers first; clear structure serves both.
+
+### How do you structure a page for AEO?
+
+To structure a page for AEO, put one H1 that names the topic at the top, answer the main question directly under it, then give each follow-up question its own H2 with the answer in the first one or two sentences. Finish with a short FAQ and links to related pages.
+This is the AEO page structure I use for articles, as a template you can copy:
+H1: the topic, in the words people search
+  Short answer: 40 to 70 words that stand alone
+  Key takeaways: 3 to 5 bullets
+H2: the main question
+  Direct answer, then a table, list or steps
+H2: the next question a reader would ask
+  Direct answer, then detail and an example
+H2: your own experience or data
+H2: FAQ (4 to 8 short questions)
+Links: the matching service page and related articles
+Service pages follow the same order, with the offer, process and proof in place of the middle sections.
 
 ### Why does website structure matter for AEO?
 
@@ -3900,15 +4080,18 @@ The fix is server-side rendering or static generation, which frameworks such as 
 ### Do FAQ sections and schema still matter for AEO?
 
 Yes, but for understanding rather than rich results. Since 2023 Google shows FAQ rich results only for a small set of well-known government and health sites, yet a short FAQ still captures follow-up questions in a format both readers and AI tools can quote.
-End important pages with four to eight FAQs covering cost, timelines, how it works, who it is for and how to start. If you add FAQPage schema, the marked-up questions and answers must match the visible text. Google states that structured data is not required for its AI features, so treat schema as clarification of a well-built page, not a substitute for one.
+End important pages with four to eight FAQs covering cost, timelines, how it works, who it is for and how to start. If you add FAQPage schema, the marked-up questions and answers must match the visible text. Google states that structured data is not required for its AI features, so treat schema as clarification of a well-built page, not a substitute for one. The same goes for appearing in AI Overviews.
 
 ### How I structure websites for AEO
 
 This site is my working example. Every page has one H1, service pages open with a direct answer and end with an FAQ, and each page carries JSON-LD for its type: Service and FAQPage on services, BlogPosting and BreadcrumbList on articles. Articles link to the matching service page, and the newest ones are listed automatically on the homepage. llms.txt, llms-full.txt and an RSS feed sit alongside, and new URLs are pinged to Bing through IndexNow.
 I applied the same approach when moving Exploria.pk from WordPress to a custom Next.js site: server-rendered pages per tour and region, clear headings, and an llms.txt from launch. For a content-heavy project like the Ismaili Books digital library, with 314 books in 9 languages, the same principle shows up as one clear page per item with consistent headings and search, so both people and machines can find the right record.
-To plan what fills this structure, see my step-by-step AEO strategy.
+To plan what fills this structure, see my step-by-step AEO strategy. To check whether it works, see how to measure AEO success.
 
 ### FAQ
+Q: What is the best page structure for AEO?
+A: One H1, a 40 to 70 word direct answer, question-style H2s that each open with their own answer, then a short FAQ and links to related pages. Readers can skim it and AI tools can quote any section on its own.
+
 Q: How many H1 tags should a page have for AEO?
 A: One. A single H1 that names the page topic in the words people search is clearest for readers, screen readers and AI tools.
 
@@ -3938,7 +4121,7 @@ Sources:
 - MDN Web Docs: HTML heading elements: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements
 - Google Search Central: FAQPage structured data: https://developers.google.com/search/docs/appearance/structured-data/faqpage
 
-## Article: Should a SaaS Startup Hire, Outsource or Build with AI?
+## Article: SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?
 URL: https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/
 By Shams Ullah Baig · 2026-12-09
 
@@ -3951,7 +4134,7 @@ Key takeaways:
 - The strongest early setup is one senior full-stack developer who uses AI tools daily and keeps the codebase ready for a future team.
 - Match the option to your stage: prototype, MVP, early revenue and scaling each call for a different mix.
 
-### What are the options for building a SaaS product?
+### Hire vs outsource vs AI: how do the options compare?
 
 A SaaS startup has four realistic ways to get its product built: hire developers in-house, outsource to a freelancer or agency, build it yourself with AI coding tools or no-code platforms, or combine an experienced developer with AI tools. Each trades off cost, speed, control and risk differently, and the right answer changes as the company grows.
 
@@ -3968,7 +4151,7 @@ Senior dev plus AI | Fast | Depends on one person
 ### When should a SaaS startup hire in-house developers?
 
 Hire in-house once the product has paying customers, a roadmap that will keep engineers busy for a year or more, and funding or revenue to cover salaries. Before that point, a permanent team is usually a premature fixed cost.
-The benefits are real: full-time focus, deep product knowledge and long-term ownership of the codebase. The costs are also real. Hiring good engineers takes weeks or months, salaries continue when work is uneven, and a wrong early hire can set the product back significantly. Founders without a technical background also struggle to judge candidates, which is where a structured process like my checklist for hiring a full-stack developer helps.
+The benefits are real: full-time focus, deep product knowledge and long-term ownership of the codebase. The costs are also real. Hiring good engineers takes weeks or months, salaries continue when work is uneven, and a wrong early hire can set the product back significantly. Founders without a technical background also struggle to judge candidates, which is where a structured process like my checklist for hiring a full-stack developer helps. If you want one person to start with, see hiring a full-stack developer remotely.
 
 ### Should a startup outsource SaaS development?
 
@@ -4071,4 +4254,4 @@ Sources:
 - Stripe Docs: Billing: https://docs.stripe.com/billing
 - GitHub Docs: GitHub Copilot: https://docs.github.com/en/copilot
 
-Last updated: 2026-12-10
+Last updated: 2026-12-16

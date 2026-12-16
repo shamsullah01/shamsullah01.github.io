@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to Add an AI Chatbot Trained on Your Own Documents</title>
-<meta name="description" content="Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.">
+<title>AI Chatbot Trained on Your Documents: How to Build One</title>
+<meta name="description" content="How to build a chatbot trained on your documents: what RAG does, the 7 build steps, rough costs, and how to stop wrong answers and protect your data.">
 <meta name="author" content="Shams Ullah Baig">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#03070d">
@@ -14,14 +14,14 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Shams Ullah Baig">
-<meta property="og:title" content="How to Add an AI Chatbot Trained on Your Own Documents">
-<meta property="og:description" content="Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.">
+<meta property="og:title" content="AI Chatbot Trained on Your Documents: How to Build One">
+<meta property="og:description" content="How to build a chatbot trained on your documents: what RAG does, the 7 build steps, rough costs, and how to stop wrong answers and protect your data.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/">
 <meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg">
 <meta property="og:image:alt" content="A typed business document on a clipboard on a desk">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How to Add an AI Chatbot Trained on Your Own Documents">
-<meta name="twitter:description" content="Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.">
+<meta name="twitter:title" content="AI Chatbot Trained on Your Documents: How to Build One">
+<meta name="twitter:description" content="How to build a chatbot trained on your documents: what RAG does, the 7 build steps, rough costs, and how to stop wrong answers and protect your data.">
 <meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg">
 <meta name="twitter:image:alt" content="A typed business document on a clipboard on a desk">
 <meta name="twitter:site" content="@Shamsullah999">
@@ -42,8 +42,8 @@
       "@type": "BlogPosting",
       "@id": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/#post",
       "headline": "How Do You Add an AI Chatbot Trained on Your Own Documents?",
-      "name": "How to Add an AI Chatbot Trained on Your Own Documents",
-      "description": "Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.",
+      "name": "AI Chatbot Trained on Your Documents: How to Build One",
+      "description": "How to build a chatbot trained on your documents: what RAG does, the 7 build steps, rough costs, and how to stop wrong answers and protect your data.",
       "abstract": "To add an AI chatbot trained on your own documents, collect your FAQs, policies, price lists and PDFs, split them into short chunks, convert each chunk into an embedding and store them in a vector index. For each question, the bot retrieves the closest chunks and a model such as GPT or Claude answers only from them. This is called RAG. Then add a chat widget, human hand-off and testing.",
       "url": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/",
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/",
@@ -71,7 +71,7 @@
         }
       ],
       "datePublished": "2026-12-09T09:00:00+05:00",
-      "dateModified": "2026-12-10T15:25:27+05:00",
+      "dateModified": "2026-12-16T16:52:54+05:00",
       "inLanguage": "en",
       "keywords": "AI chatbots, RAG, Embeddings, AI agents",
       "articleSection": "AI chatbots",
@@ -83,7 +83,7 @@
         "https://genai.owasp.org/llm-top-10/",
         "https://platform.openai.com/docs/pricing"
       ],
-      "wordCount": 1398,
+      "wordCount": 1422,
       "author": {
         "@id": "https://shamsullahbaig.valour.ai/#person",
         "@type": "Person",
@@ -218,7 +218,7 @@
     <div class="hero">
     <span class="eyebrow">AI chatbots · RAG · Embeddings · AI agents</span>
     <h1 class="title-font metal post-title">How Do You Add an AI Chatbot Trained on Your Own Documents?</h1>
-    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · Updated <time datetime="2026-12-10">10 December 2026</time> · 6 min read</p>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · Updated <time datetime="2026-12-16">16 December 2026</time> · 6 min read</p>
   </div>
   </section>
   <section class="slide body-slide">
@@ -229,9 +229,9 @@
       <p class="summary"><strong>Short answer:</strong> To add an AI chatbot trained on your own documents, collect your FAQs, policies, price lists and PDFs, split them into short chunks, convert each chunk into an embedding and store them in a vector index. For each question, the bot retrieves the closest chunks and a model such as GPT or Claude answers only from them. This is called RAG. Then add a chat widget, human hand-off and testing.</p>
       <div class="takeaways"><strong>Key takeaways</strong><ul><li>A chatbot &quot;trained on your documents&quot; usually uses RAG: it retrieves relevant passages and answers only from them, without retraining the model.</li><li>The build is collect, chunk, embed, store, retrieve, instruct and test, and clean content matters more than the model choice.</li><li>Wrong answers are reduced by grounding instructions, source links, one source of truth, blocked topics and a test set of real questions.</li><li>Rough costs are a one-time build plus modest monthly AI usage and hosting, growing with traffic and integrations.</li><li>The widget fits any existing website, and adding actions such as booking turns the chatbot into an AI agent.</li></ul></div>
       <figure class="post-photo"><picture><source srcset="/assets/blog/add-ai-chatbot-trained-on-your-documents.webp" type="image/webp"><img src="/assets/blog/add-ai-chatbot-trained-on-your-documents.jpg" alt="A typed business document on a clipboard on a desk" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/office-work-UP9J4EZYNJ" rel="nofollow noopener" target="_blank">Châu Thông Phan / StockSnap</a> (CC0)</figcaption></figure>
-      <nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-does-trained-on-your-documents-actually-mean">What does &quot;trained on your documents&quot; actually mean?</a></li><li><a href="#how-does-a-rag-chatbot-work">How does a RAG chatbot work?</a></li><li><a href="#how-do-you-build-one-step-by-step">How do you build one, step by step?</a></li><li><a href="#which-tools-and-models-should-you-use">Which tools and models should you use?</a></li><li><a href="#how-do-you-stop-the-chatbot-giving-wrong-answers">How do you stop the chatbot giving wrong answers?</a></li><li><a href="#how-much-does-a-document-chatbot-cost">How much does a document chatbot cost?</a></li><li><a href="#is-my-business-data-safe-with-an-ai-chatbot">Is my business data safe with an AI chatbot?</a></li><li><a href="#can-i-add-this-chatbot-to-my-existing-website">Can I add this chatbot to my existing website?</a></li><li><a href="#how-i-build-document-chatbots">How I build document chatbots</a></li></ol></nav>
-      <h2 id="what-does-trained-on-your-documents-actually-mean">What does "trained on your documents" actually mean?</h2>
-<p>In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is <strong>RAG</strong>, retrieval-augmented generation.</p>
+      <nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-is-a-chatbot-trained-on-your-documents">What is a chatbot trained on your documents?</a></li><li><a href="#how-does-a-rag-chatbot-work">How does a RAG chatbot work?</a></li><li><a href="#how-do-you-build-one-step-by-step">How do you build one, step by step?</a></li><li><a href="#which-tools-and-models-should-you-use">Which tools and models should you use?</a></li><li><a href="#how-do-you-stop-the-chatbot-giving-wrong-answers">How do you stop the chatbot giving wrong answers?</a></li><li><a href="#how-much-does-a-document-chatbot-cost">How much does a document chatbot cost?</a></li><li><a href="#is-my-business-data-safe-with-an-ai-chatbot">Is my business data safe with an AI chatbot?</a></li><li><a href="#can-i-add-this-chatbot-to-my-existing-website">Can I add this chatbot to my existing website?</a></li><li><a href="#how-i-build-document-chatbots">How I build document chatbots</a></li></ol></nav>
+      <h2 id="what-is-a-chatbot-trained-on-your-documents">What is a chatbot trained on your documents?</h2>
+<p>A chatbot trained on your documents answers questions using your own files, such as FAQs, policies and price lists, instead of general internet knowledge. In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is <strong>RAG</strong>, retrieval-augmented generation.</p>
 <p>RAG beats training (fine-tuning) a model for this job for three reasons:</p>
 <ul>
 <li><strong>Updates are instant.</strong> Change a price in your document, re-index it, and the bot uses the new price on the next question. A fine-tuned model would need retraining.</li>

@@ -1,10 +1,10 @@
 POST = {
     'slug': 'types-of-ai-agents',
-    'title': 'Types of AI Agents: 5 Classic Types and Business Examples',
-    'desc': 'Types of AI agents explained: the 5 classic types from Russell and Norvig, how modern LLM agents work, and which agent types businesses actually deploy.',
+    'title': 'Types of AI Agents and Agentic AI: Examples Compared',
+    'desc': 'What are the types of AI agents? The 5 classic types compared in one table, 6 types of agentic AI systems, and the agents businesses actually use.',
     'h1': 'What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['AI agents', 'Agentic AI', 'AI', 'LLM'],
     'service': 'ai-agent-development',
     'answer': 'The five classic types of AI agents, from Russell and Norvig\'s textbook, are simple reflex, model-based reflex, goal-based, utility-based and learning agents. Multi-agent and hierarchical systems combine several agents. Modern business agents use a large language model that calls tools; the most common are customer-service, lead-qualification and booking, research, data-processing and workflow-automation agents.',
@@ -25,14 +25,14 @@ POST = {
 <p>The five classic types are ordered by how much they "think" before acting: from reacting to the current input, to remembering, planning, weighing trade-offs and learning.</p>
 <table>
 <thead>
-<tr><th>Type</th><th>How it decides</th><th>Everyday example</th></tr>
+<tr><th>Type</th><th>How it decides</th><th>Memory</th><th>Plans ahead</th><th>Everyday example</th></tr>
 </thead>
 <tbody>
-<tr><td>Simple reflex</td><td>If-then rules on current input</td><td>Thermostat</td></tr>
-<tr><td>Model-based reflex</td><td>Rules plus memory of the world</td><td>Robot vacuum</td></tr>
-<tr><td>Goal-based</td><td>Plans actions to reach a goal</td><td>Route planner</td></tr>
-<tr><td>Utility-based</td><td>Scores outcomes, picks the best</td><td>Cheapest, fastest delivery</td></tr>
-<tr><td>Learning</td><td>Improves from feedback</td><td>Spam filter</td></tr>
+<tr><td>Simple reflex</td><td>If-then rules on current input</td><td>No</td><td>No</td><td>Thermostat</td></tr>
+<tr><td>Model-based reflex</td><td>Rules plus memory of the world</td><td>Yes</td><td>No</td><td>Robot vacuum</td></tr>
+<tr><td>Goal-based</td><td>Plans actions to reach a goal</td><td>Yes</td><td>Yes</td><td>Route planner</td></tr>
+<tr><td>Utility-based</td><td>Scores outcomes, picks the best</td><td>Yes</td><td>Yes</td><td>Cheapest, fastest delivery</td></tr>
+<tr><td>Learning</td><td>Improves from feedback</td><td>Yes</td><td>Depends on design</td><td>Spam filter</td></tr>
 </tbody>
 </table>
 
@@ -69,6 +69,23 @@ POST = {
 <p>A typical LLM business agent is not a "learning agent" in the textbook sense. The model's weights do not change from your conversations. Improvement comes from people reviewing logs and updating instructions, documents and tools.</p>
 <h3>Workflows vs agents</h3>
 <p>Anthropic's guide on <a href="https://www.anthropic.com/engineering/building-effective-agents" rel="noopener" target="_blank">building effective agents</a> draws a useful line. In a <strong>workflow</strong>, your code fixes the steps and the LLM fills in each one. In an <strong>agent</strong>, the LLM chooses the steps and tools itself. Workflows are more predictable and cheaper; agents handle messier, open-ended requests. Many good "agents" in production are mostly workflows with one agentic step.</p>
+
+<h2>What are the types of agentic AI?</h2>
+<p>There is no official list of agentic AI types, but most systems built on language models follow one of six patterns. The first five are workflows described in Anthropic's guide, where code controls the path; the sixth is a true agent, where the model does.</p>
+<table>
+<thead>
+<tr><th>Agentic AI type</th><th>How it works</th><th>Example use</th></tr>
+</thead>
+<tbody>
+<tr><td>Prompt chaining</td><td>Fixed steps, each using the last output</td><td>Draft, check, then translate a page</td></tr>
+<tr><td>Routing</td><td>Classifies a request, sends it to the right handler</td><td>Sales, support or billing enquiries</td></tr>
+<tr><td>Parallelization</td><td>Several calls run at once, results combined</td><td>Checking a contract for separate risks</td></tr>
+<tr><td>Orchestrator-workers</td><td>One model splits the task for others</td><td>Research across many sources</td></tr>
+<tr><td>Evaluator-optimizer</td><td>One model writes, another critiques, then repeat</td><td>Improving a translation</td></tr>
+<tr><td>Autonomous agent</td><td>Model picks its own steps and tools until done</td><td>Handling an enquiry through to a booking</td></tr>
+</tbody>
+</table>
+<p>The two lists answer different questions. The classic types describe how an agent <em>decides</em>; the agentic types describe how a system is <em>built</em>. A booking assistant can be goal-based in the first list and an autonomous agent in the second.</p>
 
 <h2>Which types of AI agents do businesses actually use?</h2>
 <p>Businesses mostly deploy narrow, goal-based LLM agents that remove one repetitive job. These are the common ones:</p>
@@ -116,6 +133,7 @@ POST = {
         ('OpenAI: Embeddings guide', 'https://platform.openai.com/docs/guides/embeddings'),
     ],
     'faq': [
+        ('What are the types of agentic AI?', 'Six common patterns are prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer and autonomous agents. There is no official list; the first five are workflows controlled by code, while an autonomous agent chooses its own steps.'),
         ('What are the 5 types of AI agents?', "Simple reflex, model-based reflex, goal-based, utility-based and learning agents, as described in Russell and Norvig's Artificial Intelligence: A Modern Approach."),
         ('What is an example of a simple reflex agent?', 'A thermostat, or an auto-reply that sends your opening hours when someone writes outside them. It reacts to the current input only, with no memory.'),
         ('Is ChatGPT an AI agent?', 'On its own it is mainly a conversational assistant. When it uses tools such as web search or connected apps to complete a task, it behaves as a goal-based agent.'),

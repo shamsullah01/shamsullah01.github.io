@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fix “Google Chose Different Canonical” &amp; Cloudflare 404s</title>
-<meta name="description" content="How to fix &#x27;Duplicate, Google chose different canonical than user&#x27; in Search Console, plus 404s on Cloudflare&#x27;s /cdn-cgi/l/email-protection URLs.">
+<title>Fix “Google Chose Different Canonical” in Search Console</title>
+<meta name="description" content="Resolve a Google canonical conflict in 6 steps: find the URL Google chose, align redirects, canonicals and sitemap, and clear Cloudflare email 404s.">
 <meta name="author" content="Shams Ullah Baig">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#03070d">
@@ -14,14 +14,14 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Shams Ullah Baig">
-<meta property="og:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
-<meta property="og:description" content="How to fix &#x27;Duplicate, Google chose different canonical than user&#x27; in Search Console, plus 404s on Cloudflare&#x27;s /cdn-cgi/l/email-protection URLs.">
+<meta property="og:title" content="Fix “Google Chose Different Canonical” in Search Console">
+<meta property="og:description" content="Resolve a Google canonical conflict in 6 steps: find the URL Google chose, align redirects, canonicals and sitemap, and clear Cloudflare email 404s.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/">
 <meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg">
 <meta property="og:image:alt" content="A laptop showing charts and reports on a desk">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fix “Google Chose Different Canonical” &amp; Cloudflare 404s">
-<meta name="twitter:description" content="How to fix &#x27;Duplicate, Google chose different canonical than user&#x27; in Search Console, plus 404s on Cloudflare&#x27;s /cdn-cgi/l/email-protection URLs.">
+<meta name="twitter:title" content="Fix “Google Chose Different Canonical” in Search Console">
+<meta name="twitter:description" content="Resolve a Google canonical conflict in 6 steps: find the URL Google chose, align redirects, canonicals and sitemap, and clear Cloudflare email 404s.">
 <meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/fix-search-console-canonical-cloudflare-404.jpg">
 <meta name="twitter:image:alt" content="A laptop showing charts and reports on a desk">
 <meta name="twitter:site" content="@Shamsullah999">
@@ -42,8 +42,8 @@
       "@type": "BlogPosting",
       "@id": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/#post",
       "headline": "How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console",
-      "name": "Fix “Google Chose Different Canonical” & Cloudflare 404s",
-      "description": "How to fix 'Duplicate, Google chose different canonical than user' in Search Console, plus 404s on Cloudflare's /cdn-cgi/l/email-protection URLs.",
+      "name": "Fix “Google Chose Different Canonical” in Search Console",
+      "description": "Resolve a Google canonical conflict in 6 steps: find the URL Google chose, align redirects, canonicals and sitemap, and clear Cloudflare email 404s.",
       "abstract": "“Duplicate, Google chose different canonical than user” means Google treats your page as a duplicate and indexed another URL instead of the one your canonical tag names. Fix it by 301-redirecting every duplicate version to your preferred URL and making canonicals, sitemaps and internal links all agree. 404s on /cdn-cgi/l/email-protection come from Cloudflare Email Address Obfuscation; turn it off or wrap emails in email_off comments.",
       "url": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
       "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/fix-search-console-canonical-cloudflare-404/",
@@ -71,7 +71,7 @@
         }
       ],
       "datePublished": "2026-12-09T09:00:00+05:00",
-      "dateModified": "2026-12-10T15:25:27+05:00",
+      "dateModified": "2026-12-16T16:52:54+05:00",
       "inLanguage": "en",
       "keywords": "Search Console, Canonical URLs, Cloudflare",
       "articleSection": "Search Console",
@@ -83,7 +83,7 @@
         "https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/",
         "https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/"
       ],
-      "wordCount": 1332,
+      "wordCount": 1338,
       "author": {
         "@id": "https://shamsullahbaig.valour.ai/#person",
         "@type": "Person",
@@ -218,7 +218,7 @@
     <div class="hero">
     <span class="eyebrow">Search Console · Canonical URLs · Cloudflare</span>
     <h1 class="title-font metal post-title">How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console</h1>
-    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · Updated <time datetime="2026-12-10">10 December 2026</time> · 6 min read</p>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · Updated <time datetime="2026-12-16">16 December 2026</time> · 6 min read</p>
   </div>
   </section>
   <section class="slide body-slide">
@@ -256,7 +256,7 @@
 </ul>
 
 <h2 id="how-do-you-fix-google-chose-different-canonical">How do you fix "Google chose different canonical"?</h2>
-<p>Make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.</p>
+<p>To resolve a Google canonical conflict, make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.</p>
 <ol>
 <li><strong>Inspect an affected URL.</strong> In Search Console, run URL Inspection and compare "User-declared canonical" with "Google-selected canonical". The Google-selected one is the URL you need to redirect or differentiate.</li>
 <li><strong>Redirect every alternative version.</strong> Old domain, http, www and slash variants should each return a single 301 to the exact canonical URL. Test with <code>curl -I</code> and confirm there is one hop, not two or three.</li>
@@ -316,7 +316,7 @@
       <div class="box"><h2>Part of a guide</h2><p><a href="/guides/seo-aeo/">The SEO &amp; AEO Guide: Rank on Google and Get Cited by AI</a></p><p class="author-links">Read the articles in order, from basics to results.</p></div>
       <div class="box">
         <h2>Related articles</h2>
-        <ul class="links"><li><a href="/blog/change-domain-without-losing-seo/">How to Change Your Domain Without Losing SEO</a></li><li><a href="/blog/how-to-measure-aeo-geo-success/">How to Measure AEO and GEO Success: 6 Metrics That Matter</a></li><li><a href="/blog/what-is-an-seo-audit/">What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist</a></li></ul>
+        <ul class="links"><li><a href="/blog/change-domain-without-losing-seo/">How to Change Domain Without Losing SEO: Step-by-Step Checklist</a></li><li><a href="/blog/how-to-measure-aeo-geo-success/">How to Measure AEO and GEO Success: KPIs, Tools and ROI</a></li><li><a href="/blog/what-is-an-seo-audit/">What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist</a></li></ul>
       </div>
     </aside>
   </div>

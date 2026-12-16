@@ -1,10 +1,10 @@
 POST = {
     'slug': 'website-structure-for-aeo',
-    'title': 'Website Structure for AEO: Headings, Pages and Links',
-    'desc': 'Website structure for AEO: how to set up H1s, question headings, answer-first sections, page types, internal links and schema so AI tools quote your pages.',
-    'h1': 'How to Structure a Website for AEO (Answer Engine Optimization)',
+    'title': 'How to Structure a Page for AEO: Website Structure Guide',
+    'desc': 'How to structure a page for AEO: a copyable page template, question headings, answer-first sections, internal links and schema that AI tools can quote.',
+    'h1': 'How to Structure a Page and Website for AEO',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['AEO', 'Website structure', 'SEO'],
     'service': 'seo-aeo-services',
     'answer': 'A website structured for AEO gives every page one clear H1 naming its topic, uses the questions customers ask as H2 headings, answers each question in the first one or two sentences below it, and organizes the site into distinct page types (home, about, one page per service, case studies, articles) connected by descriptive internal links, with schema that matches the visible content.',
@@ -16,6 +16,21 @@ POST = {
         'Google says no chunking or special markup is required, so structure pages for readers first; clear structure serves both.',
     ],
     "body": """
+<h2>How do you structure a page for AEO?</h2>
+<p>To structure a page for AEO, put one H1 that names the topic at the top, answer the main question directly under it, then give each follow-up question its own H2 with the answer in the first one or two sentences. Finish with a short FAQ and links to related pages.</p>
+<p>This is the AEO page structure I use for articles, as a template you can copy:</p>
+<pre><code>H1: the topic, in the words people search
+  Short answer: 40 to 70 words that stand alone
+  Key takeaways: 3 to 5 bullets
+H2: the main question
+  Direct answer, then a table, list or steps
+H2: the next question a reader would ask
+  Direct answer, then detail and an example
+H2: your own experience or data
+H2: FAQ (4 to 8 short questions)
+Links: the matching service page and related articles</code></pre>
+<p>Service pages follow the same order, with the offer, process and proof in place of the middle sections.</p>
+
 <h2>Why does website structure matter for AEO?</h2>
 <p>Website structure matters for AEO because AI answer engines quote passages, not whole pages. When a heading asks a question and the paragraph under it answers that question directly, the passage can be lifted and cited with little risk of being misread.</p>
 <p>Google explains that its AI features use retrieval from its Search index plus <strong>query fan-out</strong>: the model runs several related searches to answer one question. ChatGPT search, Perplexity and Claude do something similar when they browse. A site that answers the main question and the obvious follow-ups, each in a clearly labelled section, gives all of them more usable passages.</p>
@@ -81,12 +96,12 @@ POST = {
 
 <h2>Do FAQ sections and schema still matter for AEO?</h2>
 <p>Yes, but for understanding rather than rich results. Since 2023 Google shows FAQ rich results only for a small set of well-known government and health sites, yet a short FAQ still captures follow-up questions in a format both readers and AI tools can quote.</p>
-<p>End important pages with four to eight FAQs covering cost, timelines, how it works, who it is for and how to start. If you add FAQPage schema, the marked-up questions and answers must match the visible text. Google states that structured data is not required for its AI features, so treat schema as clarification of a well-built page, not a substitute for one.</p>
+<p>End important pages with four to eight FAQs covering cost, timelines, how it works, who it is for and how to start. If you add FAQPage schema, the marked-up questions and answers must match the visible text. Google states that structured data is not required for its AI features, so treat schema as clarification of a well-built page, not a substitute for one. The same goes for <a href="/blog/how-to-show-up-in-google-ai-overviews/">appearing in AI Overviews</a>.</p>
 
 <h2>How I structure websites for AEO</h2>
 <p>This site is my working example. Every page has one H1, service pages open with a direct answer and end with an FAQ, and each page carries JSON-LD for its type: Service and FAQPage on services, BlogPosting and BreadcrumbList on articles. Articles link to the matching service page, and the newest ones are listed automatically on the homepage. llms.txt, llms-full.txt and an RSS feed sit alongside, and new URLs are pinged to Bing through IndexNow.</p>
 <p>I applied the same approach when moving <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a> from WordPress to a custom Next.js site: server-rendered pages per tour and region, clear headings, and an llms.txt from launch. For a content-heavy project like the <a href="/projects/ismaili-books-digital-library/">Ismaili Books digital library</a>, with 314 books in 9 languages, the same principle shows up as one clear page per item with consistent headings and search, so both people and machines can find the right record.</p>
-<p>To plan what fills this structure, see my <a href="/blog/aeo-strategy-step-by-step/">step-by-step AEO strategy</a>.</p>
+<p>To plan what fills this structure, see my <a href="/blog/aeo-strategy-step-by-step/">step-by-step AEO strategy</a>. To check whether it works, see <a href="/blog/how-to-measure-aeo-geo-success/">how to measure AEO success</a>.</p>
 """,
     'sources': [
         ('Google Search Central: Optimizing for generative AI features (AI features and your website)', 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide'),
@@ -97,6 +112,7 @@ POST = {
         ('Google Search Central: FAQPage structured data', 'https://developers.google.com/search/docs/appearance/structured-data/faqpage'),
     ],
     'faq': [
+        ('What is the best page structure for AEO?', 'One H1, a 40 to 70 word direct answer, question-style H2s that each open with their own answer, then a short FAQ and links to related pages. Readers can skim it and AI tools can quote any section on its own.'),
         ('How many H1 tags should a page have for AEO?', 'One. A single H1 that names the page topic in the words people search is clearest for readers, screen readers and AI tools.'),
         ('Should every heading be a question?', 'No. Use question headings where they match how customers ask, and plain labels where a question would sound forced. The outline should read naturally.'),
         ('How long should an answer paragraph be for AEO?', 'Aim for a 40 to 60 word direct answer at the start of each section, then as much detail as the topic needs.'),

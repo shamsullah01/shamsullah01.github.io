@@ -1,10 +1,10 @@
 POST = {
     'slug': 'fix-search-console-canonical-cloudflare-404',
-    'title': 'Fix “Google Chose Different Canonical” & Cloudflare 404s',
-    'desc': "How to fix 'Duplicate, Google chose different canonical than user' in Search Console, plus 404s on Cloudflare's /cdn-cgi/l/email-protection URLs.",
+    'title': 'Fix “Google Chose Different Canonical” in Search Console',
+    'desc': 'Resolve a Google canonical conflict in 6 steps: find the URL Google chose, align redirects, canonicals and sitemap, and clear Cloudflare email 404s.',
     'h1': 'How to Fix “Google Chose Different Canonical” and Cloudflare /cdn-cgi/ 404s in Search Console',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['Search Console', 'Canonical URLs', 'Cloudflare'],
     'service': 'seo-aeo-services',
     'answer': "“Duplicate, Google chose different canonical than user” means Google treats your page as a duplicate and indexed another URL instead of the one your canonical tag names. Fix it by 301-redirecting every duplicate version to your preferred URL and making canonicals, sitemaps and internal links all agree. 404s on /cdn-cgi/l/email-protection come from Cloudflare Email Address Obfuscation; turn it off or wrap emails in email_off comments.",
@@ -40,7 +40,7 @@ POST = {
 </ul>
 
 <h2>How do you fix "Google chose different canonical"?</h2>
-<p>Make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.</p>
+<p>To resolve a Google canonical conflict, make every signal point to the same URL, then ask Google to recrawl. Work through these steps in order.</p>
 <ol>
 <li><strong>Inspect an affected URL.</strong> In Search Console, run URL Inspection and compare "User-declared canonical" with "Google-selected canonical". The Google-selected one is the URL you need to redirect or differentiate.</li>
 <li><strong>Redirect every alternative version.</strong> Old domain, http, www and slash variants should each return a single 301 to the exact canonical URL. Test with <code>curl -I</code> and confirm there is one hop, not two or three.</li>

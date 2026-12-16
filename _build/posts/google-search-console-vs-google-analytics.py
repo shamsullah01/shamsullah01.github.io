@@ -1,10 +1,10 @@
 POST = {
     'slug': 'google-search-console-vs-google-analytics',
     'title': 'Google Search Console vs Google Analytics: Key Differences',
-    'desc': 'Google Search Console vs Google Analytics: what each tool measures, why their numbers never match, how to link them, and which one to set up first.',
+    'desc': 'Google Search Console vs Google Analytics in one table: what each measures, why clicks and sessions never match, how to link them, and which to set up.',
     'h1': 'Google Search Console vs Google Analytics: What Is the Difference?',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['SEO', 'Search Console', 'Google Analytics', 'GA4'],
     'service': 'seo-aeo-services',
     'answer': 'Google Search Console shows how your site performs in Google Search before anyone clicks: the queries you appear for, impressions, clicks, average position, AI Overview visibility and indexing problems. Google Analytics 4 shows what visitors do after they arrive from any source: pages viewed, engagement, conversions and traffic channels. They answer different questions, so most sites need both, linked together.',
@@ -16,6 +16,27 @@ POST = {
         'Set up Search Console first because it needs no tracking code and tells you whether Google can index your site at all.',
     ],
     "body": """
+<h2>Google Search Console vs Google Analytics: side-by-side comparison</h2>
+<p>The main difference is timing: Search Console measures what happens in Google Search before the click, and Google Analytics measures what visitors do after it. Search Console answers "How does Google show my site?" and Analytics answers "What do visitors do on my site?" The table compares them point by point.</p>
+<table>
+<thead><tr><th>Point</th><th>Search Console</th><th>Google Analytics 4</th></tr></thead>
+<tbody>
+<tr><td>Measures</td><td>Before the click</td><td>After the click</td></tr>
+<tr><td>Traffic sources</td><td>Google Search only</td><td>Every source</td></tr>
+<tr><td>Search queries</td><td>Yes</td><td>Only when linked</td></tr>
+<tr><td>Indexing and errors</td><td>Yes</td><td>No</td></tr>
+<tr><td>Conversions</td><td>No</td><td>Yes</td></tr>
+<tr><td>AI Overviews data</td><td>Yes</td><td>No</td></tr>
+<tr><td>ChatGPT referrals</td><td>No</td><td>Yes</td></tr>
+<tr><td>Main metrics</td><td>Impressions, clicks, CTR, position</td><td>Sessions, engagement, key events</td></tr>
+<tr><td>Time zone</td><td>Pacific Time</td><td>Your property's setting</td></tr>
+<tr><td>Cost</td><td>Free</td><td>Free (standard version)</td></tr>
+<tr><td>Setup</td><td>Verify ownership</td><td>Install a tag</td></tr>
+<tr><td>Best for</td><td>Getting found</td><td>Turning visits into enquiries</td></tr>
+</tbody>
+</table>
+<p>In practice, Search Console tells you what to fix to get more search visibility, and GA4 tells you which pages and channels actually bring enquiries.</p>
+
 <h2>What does Google Search Console measure?</h2>
 <p>Google Search Console measures how Google Search sees and shows your site. It is a free tool from Google that reports what happens on the search results page, before anyone clicks, plus whether Google can crawl and index your pages.</p>
 <ul>
@@ -36,23 +57,6 @@ POST = {
 <li><strong>Audience:</strong> country, device, language and new versus returning users, in aggregate.</li>
 </ul>
 <p>Standard GA4 is free. Because it relies on cookies and JavaScript, many regions require a consent banner, and visitors who block tracking do not appear.</p>
-
-<h2>Search Console vs Google Analytics: what is the difference at a glance?</h2>
-<p>The short version: Search Console answers "How does Google show my site?" and Analytics answers "What do visitors do on my site?" The table compares them point by point.</p>
-<table>
-<thead><tr><th>Point</th><th>Search Console</th><th>Google Analytics 4</th></tr></thead>
-<tbody>
-<tr><td>Measures</td><td>Before the click</td><td>After the click</td></tr>
-<tr><td>Traffic sources</td><td>Google Search only</td><td>Every source</td></tr>
-<tr><td>Search queries</td><td>Yes</td><td>Only when linked</td></tr>
-<tr><td>Indexing and errors</td><td>Yes</td><td>No</td></tr>
-<tr><td>Conversions</td><td>No</td><td>Yes</td></tr>
-<tr><td>AI Overviews data</td><td>Yes</td><td>No</td></tr>
-<tr><td>ChatGPT referrals</td><td>No</td><td>Yes</td></tr>
-<tr><td>Setup</td><td>Verify ownership</td><td>Install a tag</td></tr>
-</tbody>
-</table>
-<p>In practice, Search Console tells you what to fix to get more search visibility, and GA4 tells you which pages and channels actually bring enquiries.</p>
 
 <h2>Why don't Search Console clicks match GA4 sessions?</h2>
 <p>They will never match exactly, because they measure different events in different ways. Search Console counts clicks on Google results. GA4 counts sessions in which its tag loaded and the visitor allowed tracking.</p>

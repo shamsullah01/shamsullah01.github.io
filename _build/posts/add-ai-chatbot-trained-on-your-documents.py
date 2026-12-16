@@ -1,10 +1,10 @@
 POST = {
     'slug': 'add-ai-chatbot-trained-on-your-documents',
-    'title': 'How to Add an AI Chatbot Trained on Your Own Documents',
-    'desc': 'Add an AI chatbot trained on your own documents: how RAG works, a step-by-step build, rough costs, how to stop wrong answers and keep business data safe.',
+    'title': 'AI Chatbot Trained on Your Documents: How to Build One',
+    'desc': 'How to build a chatbot trained on your documents: what RAG does, the 7 build steps, rough costs, and how to stop wrong answers and protect your data.',
     'h1': 'How Do You Add an AI Chatbot Trained on Your Own Documents?',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2026-12-16',
     'tags': ['AI chatbots', 'RAG', 'Embeddings', 'AI agents'],
     'service': 'ai-chatbot-development',
     'answer': "To add an AI chatbot trained on your own documents, collect your FAQs, policies, price lists and PDFs, split them into short chunks, convert each chunk into an embedding and store them in a vector index. For each question, the bot retrieves the closest chunks and a model such as GPT or Claude answers only from them. This is called RAG. Then add a chat widget, human hand-off and testing.",
@@ -16,8 +16,8 @@ POST = {
         'The widget fits any existing website, and adding actions such as booking turns the chatbot into an AI agent.',
     ],
     "body": """
-<h2>What does "trained on your documents" actually mean?</h2>
-<p>In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is <strong>RAG</strong>, retrieval-augmented generation.</p>
+<h2>What is a chatbot trained on your documents?</h2>
+<p>A chatbot trained on your documents answers questions using your own files, such as FAQs, policies and price lists, instead of general internet knowledge. In almost every business chatbot, the AI model is not retrained on your files. Instead, the bot looks up the relevant parts of your documents for each question and gives them to the model with an instruction such as "answer only from this information". That method is <strong>RAG</strong>, retrieval-augmented generation.</p>
 <p>RAG beats training (fine-tuning) a model for this job for three reasons:</p>
 <ul>
 <li><strong>Updates are instant.</strong> Change a price in your document, re-index it, and the bot uses the new price on the next question. A fine-tuned model would need retraining.</li>
