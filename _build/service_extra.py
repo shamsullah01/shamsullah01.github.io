@@ -58,7 +58,7 @@ EXTRA = {
 <p>For ongoing ranking work, including showing up in ChatGPT and Google AI answers, see my <a href="/seo-aeo-services/">SEO and AEO service</a>.</p>
 
 <h2>Projects built from Islamabad</h2>
-<p>At uExel Foundation in Islamabad I work on four live platforms: the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS portal</a> for the Gilgit-Baltistan tourism department, with online payments, renewals and digital certificates; <a href="/projects/promis-product-management-system/">PROMIS</a> for a diagnostics company; <a href="/projects/ims-ai-enterprise-platform/">IMS</a> for USS Group, where AI data processing cut manual data entry by about 30%; and the <a href="/projects/uxl-pos-point-of-sale/">UXL POS</a> multi-tenant point-of-sale system.</p>
+<p>At uExel Solutions (Pvt.) Ltd. in Islamabad I work on four live platforms: the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS portal</a> for the Gilgit-Baltistan tourism department, with online payments, renewals and digital certificates; <a href="/projects/promis-product-management-system/">PROMIS</a> for a diagnostics company; <a href="/projects/ims-ai-enterprise-platform/">IMS</a> for USS Group, where AI data processing cut manual data entry by about 30%; and the <a href="/projects/uxl-pos-point-of-sale/">UXL POS</a> multi-tenant point-of-sale system.</p>
 <p>For local tour operators I rebuilt <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>, a company with offices in Islamabad and Hunza, moving it from WordPress to a fast custom Next.js site, and built the website for <a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a>, a licensed Islamabad tour operator.</p>
 
 <h2>What you get when your website is finished</h2>

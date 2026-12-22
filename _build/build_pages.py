@@ -45,13 +45,13 @@ PROJECTS = [
         "title": "LevelUpSkills.io: AI Learning Platform + Apps | Case Study",
         "desc": "Case study: LevelUpSkills.io, an AI-powered, SFIA-aligned skills platform and LMS for training institutes, with Android and iOS apps live in the stores.",
         "lead": "An AI-powered learning platform that maps learners' skills to real industry roles using SFIA, the global framework for IT skills, with skill tracks, roadmaps and bootcamps, an LMS for training institutes, and apps for Android and iOS.",
-        "client": "LevelUpSkills.io (via uExel Foundation)",
+        "client": "LevelUpSkills.io (via uExel)",
         "role": "Developer: web platform and Android & iOS apps",
         "industry": "Education / EdTech",
         "stack": ["React", "Android app", "iOS app", "AI personalization", "REST APIs", "LMS"],
         "overview": [
             "LevelUpSkills.io prepares learners for real jobs. It is built on SFIA (Skills Framework for the Information Age), so a learner's skills are assessed, placed at a level and matched to industry roles, and the platform suggests AI-personalized learning paths, skill tracks, roadmaps, bootcamps and sponsored courses.",
-            "For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform as part of the uExel Foundation team and launched its Android and iOS apps.",
+            "For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform as part of the uExel team and launched its Android and iOS apps.",
         ],
         "built": [
             "Work on the React web platform at levelupskills.io",
@@ -204,13 +204,13 @@ PROJECTS = [
         "title": "DTS Gilgit-Baltistan Tourism Portal | Full-Stack Case Study",
         "desc": "Case study: the Gilgit-Baltistan government portal for tourism licensing, with online payments, renewals, digital certificates and mountaineering permits.",
         "lead": "A government portal that moves tourism licensing in Gilgit-Baltistan online: tour operators, hotels, camping sites and tourist guides register, pay, renew and receive official certificates in one place.",
-        "client": "Government of Gilgit-Baltistan (via uExel Foundation)",
+        "client": "Government of Gilgit-Baltistan (via uExel)",
         "role": "Front-end owner (React)",
         "industry": "Government / Tourism",
         "stack": ["React", "TypeScript", "NestJS", "REST APIs", "Online Payments", "AWS"],
         "overview": [
             "DTS is the Gilgit-Baltistan portal for tourism licensing. It replaces paper-based applications with an online system for every licence type the department issues, plus permits for mountaineering and trekking in restricted areas.",
-            "I owned the React front end of this production system for a public-sector user base, working within the uExel Foundation team that also delivered PROMIS, IMS and UXL POS.",
+            "I owned the React front end of this production system for a public-sector user base, working within the uExel team that also delivered PROMIS, IMS and UXL POS.",
         ],
         "built": [
             "The React front end: sign-in, account creation and applicant dashboards",
@@ -242,7 +242,7 @@ PROJECTS = [
         "title": "PROMIS Healthcare Product Management System | Case Study",
         "desc": "Case study: PROMIS, a React and NestJS product management system for a diagnostics company, covering products, orders and clinical data workflows.",
         "lead": "A one-stop Product Management Information System for a diagnostics company, used to manage products, access order details and run clinical data workflows.",
-        "client": "Precipio Diagnostics (via uExel Foundation)",
+        "client": "Precipio Diagnostics (via uExel)",
         "role": "Full-stack developer, module owner",
         "industry": "Healthcare / Diagnostics",
         "stack": ["React", "TypeScript", "NestJS", "Node.js", "REST APIs", "SQL"],
@@ -279,7 +279,7 @@ PROJECTS = [
         "title": "IMS AI Enterprise Platform for USS Group | AI Case Study",
         "desc": "Case study: IMS, an AI-integrated enterprise platform for USS Group built with React and NestJS. Its AI data processing cut manual data entry by about 30%.",
         "lead": "An enterprise information management platform for USS Group, with AI data processing that takes repetitive data entry off staff.",
-        "client": "USS Group (via uExel Foundation)",
+        "client": "USS Group (via uExel)",
         "role": "Full-stack developer, AI integration",
         "industry": "Enterprise",
         "stack": ["React", "NestJS", "Node.js", "AI Data Processing", "REST APIs", "AWS"],
@@ -315,7 +315,7 @@ PROJECTS = [
         "title": "UXL POS: Multi-Tenant Point-of-Sale System | Case Study",
         "desc": "Case study: UXL POS, a multi-tenant point-of-sale SaaS built with React and NestJS: real-time sales, inventory, invoicing and online payments.",
         "lead": "A multi-tenant point-of-sale system where each business gets its own space for sales, inventory and invoices, updated in real time.",
-        "client": "uExel Foundation (SaaS product)",
+        "client": "uExel (SaaS product)",
         "role": "Full-stack developer",
         "industry": "Retail / SaaS",
         "stack": ["React", "NestJS", "Node.js", "MySQL", "Payment Gateway", "AWS"],
@@ -337,7 +337,7 @@ PROJECTS = [
         ],
         "results": [
             "Live SaaS product at app.uxlpos.com",
-            "Payment-gateway integration cut manual billing overhead by about 40% (uExel Foundation)",
+            "Payment-gateway integration cut manual billing overhead by about 40% (uExel)",
             "Hosted on AWS with 99%+ uptime",
         ],
     },
@@ -447,7 +447,7 @@ SERVICES = [
         ],
         "projects": ["uxl-pos-point-of-sale", "promis-product-management-system", "dts-gilgit-baltistan-tourism-portal", "ims-ai-enterprise-platform"],
         "faq": [
-            ("How much experience do you have as a full-stack developer?", "Over 3 years of professional full-stack work: at uExel Foundation (DTS, PROMIS, IMS and UXL POS), at ValourAI for an international client, and at Execudea. I hold a B.S. in Computer Science from SZABIST University, Islamabad."),
+            ("How much experience do you have as a full-stack developer?", "Over 3 years of professional full-stack work: at uExel Solutions (Pvt.) Ltd. (DTS, PROMIS, IMS and UXL POS), at ValourAI for an international client, and at Execudea. I hold a B.S. in Computer Science from SZABIST University, Islamabad."),
             ("Which stack do you use?", "Mainly React and TypeScript on the front end, Node.js with NestJS or Express on the back end, MongoDB or MySQL for data, and AWS for hosting. I pick what fits the project rather than forcing one stack."),
             ("Do you work remotely with clients outside Pakistan?", "Yes. I have worked remotely with an international client across time zones, using code reviews, async standups and agile sprints. I'm available for remote, freelance and full-time roles."),
             ("Can I hire you as a dedicated developer?", "Yes. I work as a dedicated remote developer on a monthly basis, joining your sprints, code reviews and standups, or on a fixed-scope project. See <a href=\"/custom-web-application-development/\">custom web application and SaaS development</a>."),
@@ -563,7 +563,7 @@ SERVICES = [
         ],
         "projects": ["promis-product-management-system", "uxl-pos-point-of-sale", "agentra-ai-agents", "dts-gilgit-baltistan-tourism-portal"],
         "faq": [
-            ("How many years of React experience do you have?", "I have used React professionally for over 3 years, at Execudea, at ValourAI with an international client, and at uExel Foundation on the DTS, PROMIS, IMS and UXL POS platforms."),
+            ("How many years of React experience do you have?", "I have used React professionally for over 3 years, at Execudea, at ValourAI with an international client, and at uExel Solutions (Pvt.) Ltd. on the DTS, PROMIS, IMS and UXL POS platforms."),
             ("Are you a MERN stack developer?", "Yes. I work across the MERN stack (MongoDB, Express, React, Node.js), and I also use NestJS, Next.js, TypeScript, MySQL and PostgreSQL."),
             ("Do you offer Node.js development services?", "Yes. I build Node.js back ends with NestJS or Express: REST APIs, authentication, payments, real-time features and integrations, deployed on AWS or Azure."),
             ("Can you join our team remotely?", "Yes. I have worked in a remote team across time zones, using code reviews, async standups and agile sprints. I'm open to freelance, contract and full-time remote roles."),
@@ -1034,6 +1034,8 @@ def project_faq(p):
 
 
 def project_page(p):
+    employer = (f'<div><dt>Built at</dt><dd><a href="{UEXEL_TEAM}" target="_blank" rel="noopener">uExel</a>, as an employee</dd></div>\n          '
+                if p["slug"] in UEXEL_PROJECTS else "")
     path = f"/projects/{p['slug']}/"
     image = f"{SITE}/assets/shots/{p['shot']}.jpg" if p["shot"] else f"{SITE}/assets/og.jpg"
     trail = [("Home", "/"), ("Projects", "/#projects"), (p["name"], path)]
@@ -1110,7 +1112,7 @@ def project_page(p):
         <h2>Project facts</h2>
         <dl class="facts">
           <div><dt>Client</dt><dd>{escape(p["client"])}</dd></div>
-          <div><dt>My role</dt><dd>{escape(p["role"])}</dd></div>
+          {employer}<div><dt>My role</dt><dd>{escape(p["role"])}</dd></div>
           <div><dt>Industry</dt><dd>{escape(p["industry"])}</dd></div>
           <div><dt>Type</dt><dd>{escape(p["kind"])}</dd></div>
         </dl>
@@ -1152,7 +1154,7 @@ def service_page(s):
                 "description": s["desc"],
                 "url": f"{SITE}{path}",
                 "provider": {"@id": PERSON_ID, "@type": "Person", "name": "Shams Ullah Baig", "url": f"{SITE}/",
-                             "jobTitle": ["Full-Stack Developer", "AI Engineer"]},
+                             "jobTitle": ["Software Engineer", "Full-Stack Developer", "AI Engineer"]},
                 "areaServed": [{"@type": "Country", "name": "Pakistan"}, {"@type": "Place", "name": "Worldwide (remote)"}],
                 "availableChannel": {"@type": "ServiceChannel", "serviceUrl": f"{SITE}/#contact"},
             },
@@ -1238,11 +1240,18 @@ def service_page(s):
     return write(path, head(s["title"], s["desc"], path, f"{SITE}/assets/og.jpg", ld) + body + footer())
 
 
+# Projects done as a uExel employee; the case study pages say so.
+UEXEL_TEAM = "https://uexel.com/company/team"
+UEXEL_PROJECTS = {
+    "dts-gilgit-baltistan-tourism-portal", "promis-product-management-system",
+    "levelupskills-ai-learning-platform", "ims-ai-enterprise-platform", "uxl-pos-point-of-sale",
+}
+
 ABOUT_FAQ = [
     ("Who is Shams Ullah Baig?",
      "Shams Ullah Baig is a Full-Stack Developer and AI Engineer based in Islamabad, Pakistan. He has 3+ years of experience building web applications with React, Node.js and NestJS, and AI agents, chatbots and RAG systems with LangChain, OpenAI and Claude."),
     ("Where does Shams Ullah Baig work?",
-     "He works as a Web Developer at uExel Foundation in Islamabad, building the DTS, PROMIS, IMS and UXL POS platforms. Before that he was a Full-Stack Developer at ValourAI, working remotely for an international client, and a Front-End Developer at Execudea in Rawalpindi."),
+     f"He works as a Software Engineer at uExel Solutions (Pvt.) Ltd. in Islamabad and is listed on the <a href=\"{UEXEL_TEAM}\" target=\"_blank\" rel=\"noopener\">uExel team page</a>. As an employee there he has worked on the DTS, PROMIS, LevelUpSkills.io, IMS and UXL POS projects. Before that he was a Full-Stack Developer at ValourAI, working remotely for an international client, and a Front-End Developer at Execudea in Rawalpindi."),
     ("What does Shams Ullah Baig do?",
      "He builds complete web applications, from database and REST API to React front end and AWS deployment, and adds AI features on top: AI agents that answer customers and book appointments, chatbots trained on a company's documents, and AI data processing."),
     ("Where did Shams Ullah Baig study?",
@@ -1252,8 +1261,8 @@ ABOUT_FAQ = [
 ]
 
 EXPERIENCE = [
-    ("Web Developer", "uExel Foundation", "Islamabad, Pakistan", "Jun 2025 to present",
-     "React and NestJS features across four live platforms (DTS, PROMIS, IMS, UXL POS), payment-gateway integration and AWS deployment."),
+    ("Software Engineer", "uExel Solutions (Pvt.) Ltd.", "Islamabad, Pakistan", "Jun 2025 to present",
+     "React and NestJS features across the DTS, PROMIS, IMS and UXL POS platforms, web and mobile app work on LevelUpSkills.io, payment-gateway integration and AWS deployment."),
     ("Full-Stack Developer", "ValourAI", "Remote, international client", "Mar 2022 to Jan 2025",
      "Automated trading platform from database design to deployed REST API, NestJS/Node.js API optimisation, and work on the Agentra AI agents product."),
     ("Front-End Developer", "Execudea", "Rawalpindi, Pakistan", "Sep 2021 to Feb 2022",
@@ -1282,8 +1291,8 @@ def about_page():
                 "name": "Shams Ullah Baig",
                 "url": f"{SITE}/",
                 "image": f"{SITE}/assets/shams.jpg",
-                "jobTitle": ["Full-Stack Developer", "AI Engineer"],
-                "worksFor": {"@type": "Organization", "name": "uExel Foundation"},
+                "jobTitle": ["Software Engineer", "Full-Stack Developer", "AI Engineer"],
+                "worksFor": {"@type": "Organization", "name": "uExel Solutions (Pvt.) Ltd.", "url": "https://uexel.com/"},
                 "alumniOf": {"@type": "CollegeOrUniversity", "name": "SZABIST University, Islamabad"},
                 "address": {"@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK"},
                 "knowsLanguage": ["English", "Urdu", "Shina"],
@@ -1312,7 +1321,7 @@ def about_page():
   <section class="hero">
     <span class="eyebrow">About</span>
     <h1 class="title-font metal">Who is Shams Ullah Baig?</h1>
-    <p class="lead"><strong>Shams Ullah Baig is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</strong> He has 3+ years of experience building web applications with React, Node.js and NestJS, and AI agents, chatbots and RAG systems with LangChain, OpenAI and Claude. He works at uExel Foundation and is available for remote, freelance and full-time work.</p>
+    <p class="lead"><strong>Shams Ullah Baig is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</strong> He has 3+ years of experience building web applications with React, Node.js and NestJS, and AI agents, chatbots and RAG systems with LangChain, OpenAI and Claude. He works at uExel Solutions (Pvt.) Ltd. (<a href="{UEXEL_TEAM}" target="_blank" rel="noopener">see the team page</a>) and is available for remote, freelance and full-time work.</p>
     <div class="cta-row">
       <a class="btn primary" href="mailto:{EMAIL}">Email me</a>
       <a class="btn ghost" href="/assets/Shams_Ullah_Baig_CV.pdf" download>Download CV</a>
@@ -1355,7 +1364,7 @@ def about_page():
           <div><dt>Role</dt><dd>Full-Stack Developer &amp; AI Engineer</dd></div>
           <div><dt>Location</dt><dd>Islamabad, Pakistan</dd></div>
           <div><dt>Experience</dt><dd>3+ years</dd></div>
-          <div><dt>Current job</dt><dd>uExel Foundation</dd></div>
+          <div><dt>Current job</dt><dd><a href="{UEXEL_TEAM}" target="_blank" rel="noopener">uExel Solutions (Pvt.) Ltd.</a></dd></div>
           <div><dt>Education</dt><dd>B.S. CS, SZABIST</dd></div>
           <div><dt>Languages</dt><dd>English, Urdu, Shina</dd></div>
           <div><dt>Work type</dt><dd>Remote · Freelance · Full-time</dd></div>

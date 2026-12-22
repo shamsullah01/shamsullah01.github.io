@@ -48,7 +48,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Experience
 
-- Web Developer, uExel Foundation (Islamabad), 2025 to present: React and NestJS features across the DTS, PROMIS, IMS and POS platforms; payment-gateway integration; AWS deployment
+- Software Engineer, uExel Solutions (Pvt.) Ltd. (Islamabad), 2025 to present: React and NestJS features across the DTS, PROMIS, IMS and UXL POS platforms, plus LevelUpSkills.io web and mobile apps, all as a uExel employee (listed on the [uExel team page](https://uexel.com/company/team)); payment-gateway integration; AWS deployment
 - Full-Stack Developer, ValourAI (remote, international client), 2022 to 2025: automated trading platform and AI agents; NestJS/Node.js API optimization
 - Frontend Developer, Execudea (Rawalpindi), 2021 to 2022: responsive UI and cross-browser fixes
 
@@ -59,7 +59,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
 - [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
-- [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store (via uExel Foundation)
+- [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store (via uExel)
 - [Ismaili Books](https://ismailibooks.org/): free multilingual digital library of 314 books in 9 languages, with right-to-left scripts, search and Q&A
 - [Exploria.pk](https://www.exploria.pk/): Pakistan tour operator website moved from WordPress to custom Next.js (about 100 tours, treks and group departures), with AI agents being added for traveller enquiries
 - [Elham Asia](https://www.elhamasia.com/): website for a licensed Islamabad tour operator offering K2 Base Camp treks and expeditions
@@ -140,7 +140,7 @@ URL: https://shamsullahbaig.valour.ai/about/
 Shams Ullah Baig is a Full-Stack Developer and AI Engineer based in Islamabad, Pakistan. He has 3+ years of experience building web applications with React, Node.js and NestJS, and AI agents, chatbots and RAG systems with LangChain, OpenAI and Claude.
 
 ### Where does Shams Ullah Baig work?
-He works as a Web Developer at uExel Foundation in Islamabad, building the DTS, PROMIS, IMS and UXL POS platforms. Before that he was a Full-Stack Developer at ValourAI, working remotely for an international client, and a Front-End Developer at Execudea in Rawalpindi.
+He works as a Software Engineer at uExel Solutions (Pvt.) Ltd. in Islamabad and is listed on the uExel team page. As an employee there he has worked on the DTS, PROMIS, LevelUpSkills.io, IMS and UXL POS projects. Before that he was a Full-Stack Developer at ValourAI, working remotely for an international client, and a Front-End Developer at Execudea in Rawalpindi.
 
 ### What does Shams Ullah Baig do?
 He builds complete web applications, from database and REST API to React front end and AWS deployment, and adds AI features on top: AI agents that answer customers and book appointments, chatbots trained on a company's documents, and AI data processing.
@@ -152,7 +152,7 @@ He holds a B.S. in Computer Science from SZABIST University, Islamabad (2021 to 
 Yes. He is open to remote, freelance and full-time work. Contact him at shamsullahbaig999@gmail.com or on WhatsApp.
 
 ### Experience
-- Web Developer, uExel Foundation (Islamabad, Pakistan), Jun 2025 to present: React and NestJS features across four live platforms (DTS, PROMIS, IMS, UXL POS), payment-gateway integration and AWS deployment.
+- Software Engineer, uExel Solutions (Pvt.) Ltd. (Islamabad, Pakistan), Jun 2025 to present: React and NestJS features across the DTS, PROMIS, IMS and UXL POS platforms, web and mobile app work on LevelUpSkills.io, payment-gateway integration and AWS deployment.
 - Full-Stack Developer, ValourAI (Remote, international client), Mar 2022 to Jan 2025: Automated trading platform from database design to deployed REST API, NestJS/Node.js API optimisation, and work on the Agentra AI agents product.
 - Front-End Developer, Execudea (Rawalpindi, Pakistan), Sep 2021 to Feb 2022: Responsive UI components with HTML, CSS and JavaScript, and cross-browser bug fixing.
 
@@ -212,7 +212,7 @@ Tech: React, Next.js, TypeScript, JavaScript, Node.js, NestJS, Express, Python, 
 
 ### FAQ
 Q: How much experience do you have as a full-stack developer?
-A: Over 3 years of professional full-stack work: at uExel Foundation (DTS, PROMIS, IMS and UXL POS), at ValourAI for an international client, and at Execudea. I hold a B.S. in Computer Science from SZABIST University, Islamabad.
+A: Over 3 years of professional full-stack work: at uExel Solutions (Pvt.) Ltd. (DTS, PROMIS, IMS and UXL POS), at ValourAI for an international client, and at Execudea. I hold a B.S. in Computer Science from SZABIST University, Islamabad.
 
 Q: Which stack do you use?
 A: Mainly React and TypeScript on the front end, Node.js with NestJS or Express on the back end, MongoDB or MySQL for data, and AWS for hosting. I pick what fits the project rather than forcing one stack.
@@ -322,7 +322,7 @@ For ongoing ranking work, including showing up in ChatGPT and Google AI answers,
 
 ### Projects built from Islamabad
 
-At uExel Foundation in Islamabad I work on four live platforms: the DTS portal for the Gilgit-Baltistan tourism department, with online payments, renewals and digital certificates; PROMIS for a diagnostics company; IMS for USS Group, where AI data processing cut manual data entry by about 30%; and the UXL POS multi-tenant point-of-sale system.
+At uExel Solutions (Pvt.) Ltd. in Islamabad I work on four live platforms: the DTS portal for the Gilgit-Baltistan tourism department, with online payments, renewals and digital certificates; PROMIS for a diagnostics company; IMS for USS Group, where AI data processing cut manual data entry by about 30%; and the UXL POS multi-tenant point-of-sale system.
 For local tour operators I rebuilt Exploria.pk, a company with offices in Islamabad and Hunza, moving it from WordPress to a fast custom Next.js site, and built the website for Elham Asia, a licensed Islamabad tour operator.
 
 ### What you get when your website is finished
@@ -498,7 +498,7 @@ Before you hire anyone, run through this hiring checklist.
 
 ### FAQ
 Q: How many years of React experience do you have?
-A: I have used React professionally for over 3 years, at Execudea, at ValourAI with an international client, and at uExel Foundation on the DTS, PROMIS, IMS and UXL POS platforms.
+A: I have used React professionally for over 3 years, at Execudea, at ValourAI with an international client, and at uExel Solutions (Pvt.) Ltd. on the DTS, PROMIS, IMS and UXL POS platforms.
 
 Q: Are you a MERN stack developer?
 A: Yes. I work across the MERN stack (MongoDB, Express, React, Node.js), and I also use NestJS, Next.js, TypeScript, MySQL and PostgreSQL.
@@ -864,13 +864,13 @@ A: Email shamsullahbaig999@gmail.com or message me on WhatsApp with your website
 ## Project: LevelUpSkills.io
 Case study: https://shamsullahbaig.valour.ai/projects/levelupskills-ai-learning-platform/
 Live site: https://levelupskills.io/
-Type: AI-powered learning platform with Android & iOS apps · Client: LevelUpSkills.io (via uExel Foundation) · Role: Developer: web platform and Android & iOS apps · Industry: Education / EdTech
+Type: AI-powered learning platform with Android & iOS apps · Client: LevelUpSkills.io (via uExel) · Role: Developer: web platform and Android & iOS apps · Industry: Education / EdTech
 Tech: React, Android app, iOS app, AI personalization, REST APIs, LMS
 
 An AI-powered learning platform that maps learners' skills to real industry roles using SFIA, the global framework for IT skills, with skill tracks, roadmaps and bootcamps, an LMS for training institutes, and apps for Android and iOS.
 
 LevelUpSkills.io prepares learners for real jobs. It is built on SFIA (Skills Framework for the Information Age), so a learner's skills are assessed, placed at a level and matched to industry roles, and the platform suggests AI-personalized learning paths, skill tracks, roadmaps, bootcamps and sponsored courses.
-For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform as part of the uExel Foundation team and launched its Android and iOS apps.
+For training providers it is a white-label LMS covering student registration, cohorts, payments with instalments and refunds, progress dashboards and automated certificates with verification links. Partner institutions listed on the site include SDA Technology Hub, uExel, uConnect and NorthNext. I worked on the platform as part of the uExel team and launched its Android and iOS apps.
 
 What he built:
 - Work on the React web platform at levelupskills.io
@@ -973,13 +973,13 @@ Results:
 ## Project: DTS Gilgit-Baltistan Tourism Portal
 Case study: https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/
 Live site: https://app.dtsgb.gog.pk/
-Type: Government licensing portal · Client: Government of Gilgit-Baltistan (via uExel Foundation) · Role: Front-end owner (React) · Industry: Government / Tourism
+Type: Government licensing portal · Client: Government of Gilgit-Baltistan (via uExel) · Role: Front-end owner (React) · Industry: Government / Tourism
 Tech: React, TypeScript, NestJS, REST APIs, Online Payments, AWS
 
 A government portal that moves tourism licensing in Gilgit-Baltistan online: tour operators, hotels, camping sites and tourist guides register, pay, renew and receive official certificates in one place.
 
 DTS is the Gilgit-Baltistan portal for tourism licensing. It replaces paper-based applications with an online system for every licence type the department issues, plus permits for mountaineering and trekking in restricted areas.
-I owned the React front end of this production system for a public-sector user base, working within the uExel Foundation team that also delivered PROMIS, IMS and UXL POS.
+I owned the React front end of this production system for a public-sector user base, working within the uExel team that also delivered PROMIS, IMS and UXL POS.
 
 What he built:
 - The React front end: sign-in, account creation and applicant dashboards
@@ -999,7 +999,7 @@ Results:
 ## Project: PROMIS
 Case study: https://shamsullahbaig.valour.ai/projects/promis-product-management-system/
 Live site: https://promis.precipiodx.com/
-Type: Product management information system · Client: Precipio Diagnostics (via uExel Foundation) · Role: Full-stack developer, module owner · Industry: Healthcare / Diagnostics
+Type: Product management information system · Client: Precipio Diagnostics (via uExel) · Role: Full-stack developer, module owner · Industry: Healthcare / Diagnostics
 Tech: React, TypeScript, NestJS, Node.js, REST APIs, SQL
 
 A one-stop Product Management Information System for a diagnostics company, used to manage products, access order details and run clinical data workflows.
@@ -1024,7 +1024,7 @@ Results:
 ## Project: IMS for USS Group
 Case study: https://shamsullahbaig.valour.ai/projects/ims-ai-enterprise-platform/
 Live site: https://ims.ussgroup.pk/
-Type: AI-integrated enterprise platform · Client: USS Group (via uExel Foundation) · Role: Full-stack developer, AI integration · Industry: Enterprise
+Type: AI-integrated enterprise platform · Client: USS Group (via uExel) · Role: Full-stack developer, AI integration · Industry: Enterprise
 Tech: React, NestJS, Node.js, AI Data Processing, REST APIs, AWS
 
 An enterprise information management platform for USS Group, with AI data processing that takes repetitive data entry off staff.
@@ -1048,7 +1048,7 @@ Results:
 ## Project: UXL POS
 Case study: https://shamsullahbaig.valour.ai/projects/uxl-pos-point-of-sale/
 Live site: https://app.uxlpos.com/
-Type: Multi-tenant point-of-sale SaaS · Client: uExel Foundation (SaaS product) · Role: Full-stack developer · Industry: Retail / SaaS
+Type: Multi-tenant point-of-sale SaaS · Client: uExel (SaaS product) · Role: Full-stack developer · Industry: Retail / SaaS
 Tech: React, NestJS, Node.js, MySQL, Payment Gateway, AWS
 
 A multi-tenant point-of-sale system where each business gets its own space for sales, inventory and invoices, updated in real time.
@@ -1068,7 +1068,7 @@ Key features:
 - Online payments
 Results:
 - Live SaaS product at app.uxlpos.com
-- Payment-gateway integration cut manual billing overhead by about 40% (uExel Foundation)
+- Payment-gateway integration cut manual billing overhead by about 40% (uExel)
 - Hosted on AWS with 99%+ uptime
 
 ## Project: Elham Asia
@@ -1839,7 +1839,7 @@ The same applies to the domain registrar, hosting or cloud account, DNS provider
 
 ### How I work with clients as a full-stack developer
 
-I am Shams Ullah Baig, a full-stack developer and AI engineer in Islamabad with 3+ years of production work and a B.S. in Computer Science from SZABIST Islamabad. I currently work as a web developer at uExel Foundation, and before that spent nearly three years as a full-stack developer for an international client at ValourAI.
+I am Shams Ullah Baig, a full-stack developer and AI engineer in Islamabad with 3+ years of production work and a B.S. in Computer Science from SZABIST Islamabad. I currently work as a software engineer at uExel Solutions (Pvt.) Ltd., and before that spent nearly three years as a full-stack developer for an international client at ValourAI.
 My projects include the DTS Gilgit-Baltistan tourism portal with online payments and digital certificates, PROMIS for a diagnostics company, UXL POS, a multi-tenant point-of-sale SaaS, and the IMS platform, where AI data processing cut manual data entry by about 30%. On client projects, I work in the client's repository, show working demos regularly and hand over accounts and documentation at the end. If you need AI features as well, see adding an AI chatbot trained on your documents.
 
 ### FAQ
@@ -4254,4 +4254,4 @@ Sources:
 - Stripe Docs: Billing: https://docs.stripe.com/billing
 - GitHub Docs: GitHub Copilot: https://docs.github.com/en/copilot
 
-Last updated: 2026-12-16
+Last updated: 2026-12-22
