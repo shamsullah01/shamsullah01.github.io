@@ -57,7 +57,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Agentra by Valour AI](https://agents.valour.ai/): custom AI business agents that answer customers, screen prospects and schedule appointments 24/7
 - [DTS Gilgit-Baltistan](https://app.dtsgb.gog.pk/): government tourism portal for licensing tour operators, hotels and guides, with online payments and mountaineering permits
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
-- [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
+- [IMS, USS Group](https://ims.ussgroup.pk/): incident management system for security teams, live with USS Group Pakistan: live incident map, advisories, one-tap SOS app, and AI that classifies incidents and drafts advisories; its AI data processing reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
 - [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store (via uExel)
 - [Ismaili Books](https://ismailibooks.org/): free multilingual digital library of 314 books in 9 languages, with right-to-left scripts, search and Q&A
@@ -181,7 +181,7 @@ AI / LLM: OpenAI, Claude, LangChain, LlamaIndex, RAG (retrieval-augmented genera
 Yes. He worked on Agentra by Valour AI, which builds AI agents trained on a business's own documents (price lists, hours and policies). The agents work 24/7, answer customers, screen prospects and schedule appointments directly into the calendar.
 
 ### What projects has he delivered?
-Live projects include the DTS Gilgit-Baltistan government tourism licensing portal, PROMIS (a product management information system for a diagnostics company), IMS for USS Group, the multi-tenant UXL POS system, the LevelUpSkills.io AI learning platform with its Android and iOS apps, the Ismaili Books multilingual digital library (314 books in 9 languages), the Exploria.pk tour operator website (moved from WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, the Agentra AI agent platform and EVRAAH, his own EV charger locator and route planner for Pakistan.
+Live projects include the DTS Gilgit-Baltistan government tourism licensing portal, PROMIS (a product management information system for a diagnostics company), IMS (incident management for USS Group's security teams), the multi-tenant UXL POS system, the LevelUpSkills.io AI learning platform with its Android and iOS apps, the Ismaili Books multilingual digital library (314 books in 9 languages), the Exploria.pk tour operator website (moved from WordPress to custom Next.js, with AI agents being added), the Elham Asia tour operator website, the Agentra AI agent platform and EVRAAH, his own EV charger locator and route planner for Pakistan.
 
 ### Does he work remotely with international clients?
 Yes. He worked remotely with an international client at ValourAI, collaborating across time zones through code reviews, async standups and agile sprints. He is open to remote, freelance and full-time roles.
@@ -402,7 +402,7 @@ Q: Custom software or an off-the-shelf tool: which should I choose?
 A: Use an off-the-shelf tool when it fits your process with small changes. Build custom software when your process is your advantage, when you are paying for many tools that do not talk to each other, or when you are building a product to sell.
 
 Q: Which industries have you built web apps for?
-A: Diagnostics and healthcare (PROMIS for Precipio Diagnostics), enterprise operations (IMS for USS Group), retail (UXL POS), government (the DTS tourism licensing portal), tourism, education and AI products.
+A: Diagnostics and healthcare (PROMIS for Precipio Diagnostics), security services (IMS, incident management for USS Group), retail (UXL POS), government (the DTS tourism licensing portal), tourism, education and AI products.
 
 Q: How much does a custom web application cost?
 A: It depends on the number of user types, features and integrations. After a short free call I give a fixed quote for a defined first version, so you know the cost before any code is written.
@@ -1024,13 +1024,14 @@ Results:
 ## Project: IMS for USS Group
 Case study: https://shamsullahbaig.valour.ai/projects/ims-ai-enterprise-platform/
 Live site: https://ims.ussgroup.pk/
-Type: AI-integrated enterprise platform · Client: USS Group (via uExel) · Role: Full-stack developer, AI integration · Industry: Enterprise
+Type: Incident management platform for security teams · Client: USS Group Pakistan (via uExel) · Role: Full-stack developer, AI integration · Industry: Security services
 Tech: React, NestJS, Node.js, AI Data Processing, REST APIs, AWS
 
-An enterprise information management platform for USS Group, with AI data processing that takes repetitive data entry off staff.
+An incident management system for security teams, live with USS Group Pakistan: incidents on a live map, alerts and advisories, response coordination and a one-tap SOS app, with AI that classifies incidents and drafts advisories.
 
-IMS is USS Group's internal platform for managing operational data across the business.
-I built features across the React front end and NestJS back end, including the AI data processing that reads and structures information so staff no longer type it in by hand.
+IMS is uExel's incident management product for security teams, and it is live with USS Group Pakistan, a security services company. Incidents are logged on a live map by location, type and severity, so the team can see what is happening and where.
+From there, advisories go out to clients and field teams, the response is coordinated in the same system, and people in the field can call for help with a one-tap SOS that sends their location. AI helps classify incidents, spot patterns and draft advisories.
+I worked on IMS as part of the uExel team, building features across the React front end and NestJS back end, including the AI data processing that turns incoming information into structured records so staff no longer type it in by hand.
 
 What he built:
 - AI-assisted data processing that turns incoming information into structured records
@@ -1038,12 +1039,14 @@ What he built:
 - NestJS APIs and database models behind them
 - Deployment on AWS
 Key features:
-- AI data processing for intake
-- Central dashboard for operational data
-- Role-based access for staff
+- Live incident map by location, type and severity
+- Alerts and advisories sent to clients and field teams
+- AI that helps classify incidents, spot patterns and draft advisories
+- Response coordination
+- One-tap SOS app that shares location
 Results:
+- Live with USS Group Pakistan
 - Manual data entry reduced by about 30%
-- Live production platform for an enterprise client
 
 ## Project: UXL POS
 Case study: https://shamsullahbaig.valour.ai/projects/uxl-pos-point-of-sale/
@@ -4254,4 +4257,4 @@ Sources:
 - Stripe Docs: Billing: https://docs.stripe.com/billing
 - GitHub Docs: GitHub Copilot: https://docs.github.com/en/copilot
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23

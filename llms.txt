@@ -57,7 +57,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Agentra by Valour AI](https://agents.valour.ai/): custom AI business agents that answer customers, screen prospects and schedule appointments 24/7
 - [DTS Gilgit-Baltistan](https://app.dtsgb.gog.pk/): government tourism portal for licensing tour operators, hotels and guides, with online payments and mountaineering permits
 - [PROMIS](https://promis.precipiodx.com/): product management information system for a diagnostics company (React, NestJS)
-- [IMS, USS Group](https://ims.ussgroup.pk/): enterprise platform with AI data processing that reduced manual data entry by about 30%
+- [IMS, USS Group](https://ims.ussgroup.pk/): incident management system for security teams, live with USS Group Pakistan: live incident map, advisories, one-tap SOS app, and AI that classifies incidents and drafts advisories; its AI data processing reduced manual data entry by about 30%
 - [UXL POS](https://app.uxlpos.com/): multi-tenant point-of-sale system with real-time transactions, inventory and invoicing
 - [LevelUpSkills.io](https://levelupskills.io/): AI-powered, SFIA-aligned learning platform and LMS for training institutes, with Android and iOS apps he launched on Google Play and the App Store (via uExel)
 - [Ismaili Books](https://ismailibooks.org/): free multilingual digital library of 314 books in 9 languages, with right-to-left scripts, search and Q&A

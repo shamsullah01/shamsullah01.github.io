@@ -271,21 +271,22 @@ PROJECTS = [
         "slug": "ims-ai-enterprise-platform",
         "name": "IMS for USS Group",
         "short": "IMS",
-        "kind": "AI-integrated enterprise platform",
-        "tag": "AI + ERP",
+        "kind": "Incident management platform for security teams",
+        "tag": "Security + AI",
         "shot": None,
         "url": "https://ims.ussgroup.pk/",
         "c": ("#3a2a66", "#0a0716"),
-        "title": "IMS AI Enterprise Platform for USS Group | AI Case Study",
-        "desc": "Case study: IMS, an AI-integrated enterprise platform for USS Group built with React and NestJS. Its AI data processing cut manual data entry by about 30%.",
-        "lead": "An enterprise information management platform for USS Group, with AI data processing that takes repetitive data entry off staff.",
-        "client": "USS Group (via uExel)",
+        "title": "IMS: AI Incident Management for USS Group | Case Study",
+        "desc": "Case study: IMS, incident management for security teams, live at USS Group Pakistan: live incident map, AI-drafted advisories and a one-tap SOS app.",
+        "lead": "An incident management system for security teams, live with USS Group Pakistan: incidents on a live map, alerts and advisories, response coordination and a one-tap SOS app, with AI that classifies incidents and drafts advisories.",
+        "client": "USS Group Pakistan (via uExel)",
         "role": "Full-stack developer, AI integration",
-        "industry": "Enterprise",
+        "industry": "Security services",
         "stack": ["React", "NestJS", "Node.js", "AI Data Processing", "REST APIs", "AWS"],
         "overview": [
-            "IMS is USS Group's internal platform for managing operational data across the business.",
-            "I built features across the React front end and NestJS back end, including the AI data processing that reads and structures information so staff no longer type it in by hand.",
+            "IMS is uExel's incident management product for security teams, and it is live with USS Group Pakistan, a security services company. Incidents are logged on a live map by location, type and severity, so the team can see what is happening and where.",
+            "From there, advisories go out to clients and field teams, the response is coordinated in the same system, and people in the field can call for help with a one-tap SOS that sends their location. AI helps classify incidents, spot patterns and draft advisories.",
+            "I worked on IMS as part of the uExel team, building features across the React front end and NestJS back end, including the AI data processing that turns incoming information into structured records so staff no longer type it in by hand.",
         ],
         "built": [
             "AI-assisted data processing that turns incoming information into structured records",
@@ -294,13 +295,15 @@ PROJECTS = [
             "Deployment on AWS",
         ],
         "features": [
-            "AI data processing for intake",
-            "Central dashboard for operational data",
-            "Role-based access for staff",
+            "Live incident map by location, type and severity",
+            "Alerts and advisories sent to clients and field teams",
+            "AI that helps classify incidents, spot patterns and draft advisories",
+            "Response coordination",
+            "One-tap SOS app that shares location",
         ],
         "results": [
+            "Live with USS Group Pakistan",
             "Manual data entry reduced by about 30%",
-            "Live production platform for an enterprise client",
         ],
     },
     {
@@ -527,7 +530,7 @@ SERVICES = [
             ("What is custom web application development?", "Building web software designed around your business, such as a portal, dashboard, booking system or SaaS product, instead of adapting an off-the-shelf tool. You own the code and it does exactly what your workflow needs."),
             ("Do you offer SaaS development services?", "Yes. I build SaaS products end to end, including multi-tenant data, sign-up and roles, subscriptions and payments, admin dashboards and cloud deployment. UXL POS is a multi-tenant SaaS I built with React and NestJS."),
             ("Custom software or an off-the-shelf tool: which should I choose?", "Use an off-the-shelf tool when it fits your process with small changes. Build custom software when your process is your advantage, when you are paying for many tools that do not talk to each other, or when you are building a product to sell."),
-            ("Which industries have you built web apps for?", "Diagnostics and healthcare (PROMIS for Precipio Diagnostics), enterprise operations (IMS for USS Group), retail (UXL POS), government (the DTS tourism licensing portal), tourism, education and AI products."),
+            ("Which industries have you built web apps for?", "Diagnostics and healthcare (PROMIS for Precipio Diagnostics), security services (IMS, incident management for USS Group), retail (UXL POS), government (the DTS tourism licensing portal), tourism, education and AI products."),
             ("How much does a custom web application cost?", "It depends on the number of user types, features and integrations. After a short free call I give a fixed quote for a defined first version, so you know the cost before any code is written."),
             ("How long does it take to build a web app or SaaS MVP?", "A focused first version (MVP) usually takes six to twelve weeks. It is delivered in working pieces every week or two, so you can show it to users early."),
             ("Who owns the code?", "You do. The code lives in your GitHub, and the hosting, domain and third-party accounts are in your name."),
@@ -1004,17 +1007,26 @@ def project_service(p):
         return "tourism-website-development", "tourism website and AI agent"
     if p["tag"] == "EdTech + Mobile":
         return "mobile-app-development", "Android and iOS app development"
-    if p["tag"] in ("AI", "AI + ERP"):
+    if p["tag"] in ("AI", "Security + AI"):
         return "ai-agent-development", "AI agent development"
     if p["tag"] in ("SaaS", "HealthTech"):
         return "custom-web-application-development", "custom web application and SaaS development"
     return "hire-full-stack-developer", "full-stack development"
 
 
+def lower_first(s):
+    """Lowercase the first letter for use mid-sentence, unless the first word is a name or acronym."""
+    word = s.split()[0]
+    if word in ("React", "Android", "LevelUp") or any(c.isupper() for c in word[1:]):
+        return s
+    return s[0].lower() + s[1:]
+
+
 def project_summary(p):
     """One self-contained, quotable sentence pair: what it is, who for, Shams's role, stack, where it lives."""
     kind = p["kind"] if p["kind"][:2].isupper() else p["kind"][0].lower() + p["kind"][1:]
-    return (f"{p['name']} is a {kind}. Client: {p['client']}. Shams Ullah Baig's role: {p['role']}. "
+    article = "an" if kind[0].lower() in "aeio" else "a"
+    return (f"{p['name']} is {article} {kind}. Client: {p['client']}. Shams Ullah Baig's role: {p['role']}. "
             f"Built with {join_and(p['stack'])}. Live at {domain(p['url'])}.")
 
 
@@ -1024,7 +1036,7 @@ def project_faq(p):
     return [
         (f"What is {p['name']}?", escape(p["lead"])),
         (f"What did Shams Ullah Baig do on {p['short']}?",
-         escape(f"His role was {p['role']}. He worked on: " + "; ".join(b[0].lower() + b[1:] for b in p["built"]) + ".")),
+         escape(f"His role was {p['role']}. He worked on: " + "; ".join(lower_first(b) for b in p["built"]) + ".")),
         (f"What technology is {p['short']} built with?", escape(join_and(p["stack"]) + ".")),
         (f"What results did {p['short']} achieve?", escape(" ".join(r.rstrip(".") + "." for r in p["results"]))),
         (f"Can Shams Ullah Baig build something similar for me?",
