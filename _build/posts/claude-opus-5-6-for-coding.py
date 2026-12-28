@@ -19,6 +19,8 @@ POST = {
 <p>Claude Opus 5.6 is Anthropic's model for long-running agentic coding and knowledge work. Anthropic <a href="https://www.anthropic.com/news/claude-opus-5-6" rel="noopener" target="_blank">announced it on 21 December 2026</a> together with <strong>Claude Sonnet 5.6</strong>, a faster, cheaper model. Opus 5.6 replaces Opus 5.5 at the same price.</p>
 <p>Anthropic's <a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">models overview</a> now recommends Opus 5.6 as the starting point for most workloads, and Claude Fable 5.2 for the most demanding, long-horizon work. This article covers what changed for developers, the numbers, the cost, and how to get good results from it. For OpenAI's latest model, read my companion post on <a href="/blog/gpt-6-3-astra-for-coding/">GPT-6.3 Astra for coding</a>.</p>
 
+<p style="display:flex;align-items:center;gap:14px"><img src="/assets/logos/claude.svg" alt="Claude logo" width="48" height="48" style="display:inline-block;flex:none;border-radius:11px"><span>Claude Opus 5.6 is available in the Claude apps, Claude Code and the Claude API.</span></p>
+
 <h2>What are the key specs of Claude Opus 5.6?</h2>
 <table>
 <thead>
@@ -118,11 +120,13 @@ POST = {
 </ul>
 
 <h2>Claude Opus 5.6 or GPT-6.3 Astra: which should you choose?</h2>
+<p style="display:flex;align-items:center;gap:12px"><img src="/assets/logos/claude.svg" alt="Claude logo" width="40" height="40" style="display:inline-block;flex:none;border-radius:9px"><span>vs</span><img src="/assets/logos/chatgpt.svg" alt="ChatGPT logo" width="40" height="40" style="display:inline-block;flex:none;border-radius:9px"></p>
 <ul>
 <li>Choose <strong>Claude Opus 5.6</strong> if you work in Claude Code, want half the per-token price of GPT-6.3 Astra, or need a 1M-token context for large codebases and documents.</li>
 <li>Choose <strong>GPT-6.3 Astra</strong> if your team lives in ChatGPT and Codex, needs native audio and video input, or wants persistent mode for very long, measurable tasks. See <a href="/blog/gpt-6-3-astra-for-coding/">GPT-6.3 Astra for coding</a>.</li>
 </ul>
 <p>The best choice is the one that does better on your own tasks, so run both on the same five or ten real tickets. If you want this applied to a real product, see my <a href="/hire-full-stack-developer/">full-stack development service</a>, or <a href="/ai-agent-development/">AI agent development</a> for agents built on Claude.</p>
+<p><small>ChatGPT and OpenAI are trademarks of OpenAI. Claude is a trademark of Anthropic. Logos are shown only to identify the products.</small></p>
 """,
     'sources': [
         ('Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6 announcement', 'https://www.anthropic.com/news/claude-opus-5-6'),

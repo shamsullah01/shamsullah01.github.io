@@ -284,6 +284,11 @@ DIAGRAMS = {
         t="flow", title="Who should build your SaaS, stage by stage", items=[
             ("Idea", "AI or no-code prototype to test demand"), ("MVP", "One senior full-stack developer using AI tools"),
             ("Early revenue", "Keep them, add one or two developers"), ("Scaling", "Build the in-house team on a clean codebase")]),
+    "aeo-troubleshooting-not-cited-by-ai": dict(
+        t="flow", title="AEO troubleshooting: check in this order", items=[
+            ("Access", "AI crawlers allowed: robots.txt, Cloudflare"), ("Indexing", "Indexed in Google and Bing"),
+            ("Answer", "Direct answer under a question heading"), ("Ranking", "Page ranks in normal search"),
+            ("Authority", "Other sites mention you")]),
     "gpt-6-3-astra-for-coding": dict(
         t="grid", title="What GPT-6.3 Astra adds for developers", cols=3, items=[
             ("Persistent mode", "One task can run up to 24 hours"), ("Your conventions", "Follows existing project patterns"),

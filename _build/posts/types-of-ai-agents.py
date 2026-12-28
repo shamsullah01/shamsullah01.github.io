@@ -4,7 +4,7 @@ POST = {
     'desc': 'What are the types of AI agents? The 5 classic types compared in one table, 6 types of agentic AI systems, and the agents businesses actually use.',
     'h1': 'What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use',
     'date': '2026-12-09',
-    'updated': '2026-12-16',
+    'updated': '2026-12-28',
     'tags': ['AI agents', 'Agentic AI', 'AI', 'LLM'],
     'service': 'ai-agent-development',
     'answer': 'The five classic types of AI agents, from Russell and Norvig\'s textbook, are simple reflex, model-based reflex, goal-based, utility-based and learning agents. Multi-agent and hierarchical systems combine several agents. Modern business agents use a large language model that calls tools; the most common are customer-service, lead-qualification and booking, research, data-processing and workflow-automation agents.',
@@ -54,6 +54,19 @@ POST = {
 <h2>What are multi-agent and hierarchical agents?</h2>
 <p>A multi-agent system has several agents working in the same environment, cooperating or competing. A hierarchical agent system has a manager agent that breaks a task into parts and hands them to specialist agents.</p>
 <p>In modern AI products this usually looks like an <strong>orchestrator</strong> plus <strong>workers</strong>: one model plans a research task, several sub-agents each investigate one part, and the orchestrator merges the results. It is powerful for broad, open-ended tasks, but it costs more (more model calls) and is harder to debug, so it is rarely the right first project for a small business.</p>
+
+<h2>What are the 7 types of AI agents?</h2>
+<p>When people list seven types of AI agents (also called types of intelligent agents), they usually mean the five classic types plus the two ways agents are combined:</p>
+<ol>
+<li><strong>Simple reflex agents:</strong> act on the current input with if-then rules.</li>
+<li><strong>Model-based reflex agents:</strong> keep a memory of what they cannot currently see.</li>
+<li><strong>Goal-based agents:</strong> plan actions that reach a goal.</li>
+<li><strong>Utility-based agents:</strong> choose the best of several ways to reach a goal.</li>
+<li><strong>Learning agents:</strong> improve from feedback.</li>
+<li><strong>Multi-agent systems:</strong> several agents that cooperate or compete.</li>
+<li><strong>Hierarchical agents:</strong> a manager agent that hands parts of a task to specialist agents.</li>
+</ol>
+<p>The first five describe how one agent decides. The last two describe how several agents are organized, so a hierarchical system can be built from goal-based or learning agents.</p>
 
 <h2>How do modern LLM agents fit into these types?</h2>
 <p>Modern business agents use a large language model (LLM), such as OpenAI's GPT models or Anthropic's Claude, as the decision-maker, connected to tools. Most are goal-based agents with model-based memory, and a few utility-style rules added in code.</p>
@@ -133,6 +146,7 @@ POST = {
         ('OpenAI: Embeddings guide', 'https://platform.openai.com/docs/guides/embeddings'),
     ],
     'faq': [
+        ('What are the 7 types of AI agents?', 'Simple reflex, model-based reflex, goal-based, utility-based and learning agents, plus multi-agent systems and hierarchical agents. The first five describe how one agent decides; the last two describe how several agents work together.'),
         ('What are the types of agentic AI?', 'Six common patterns are prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer and autonomous agents. There is no official list; the first five are workflows controlled by code, while an autonomous agent chooses its own steps.'),
         ('What are the 5 types of AI agents?', "Simple reflex, model-based reflex, goal-based, utility-based and learning agents, as described in Russell and Norvig's Artificial Intelligence: A Modern Approach."),
         ('What is an example of a simple reflex agent?', 'A thermostat, or an auto-reply that sends your opening hours when someone writes outside them. It reacts to the current input only, with no memory.'),

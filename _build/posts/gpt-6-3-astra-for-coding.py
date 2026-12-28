@@ -20,6 +20,8 @@ POST = {
 <p>OpenAI <a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener" target="_blank">released GPT-6.3 Astra on 11 December 2026</a>, less than a month after GPT-6.2 Astra. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as <code>gpt-6.3-astra</code>.</p>
 <p>This article covers what changed for developers, what OpenAI's own numbers show, how much it costs, and a workflow for getting good code out of it. For the Anthropic side, read my companion post on <a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6 for coding</a>.</p>
 
+<p style="display:flex;align-items:center;gap:14px"><img src="/assets/logos/chatgpt.svg" alt="ChatGPT logo" width="48" height="48" style="display:inline-block;flex:none;border-radius:11px"><span>GPT-6.3 Astra is available in ChatGPT, Codex and the OpenAI API.</span></p>
+
 <h2>What is new in GPT-6.3 Astra compared with GPT-6.2 Astra?</h2>
 <p>The update is less about raw intelligence and more about how long the model can work, how fast it answers and what it can perceive.</p>
 <table>
@@ -110,12 +112,14 @@ POST = {
 </ul>
 
 <h2>GPT-6.3 Astra or Claude Opus 5.6: which should you use?</h2>
+<p style="display:flex;align-items:center;gap:12px"><img src="/assets/logos/chatgpt.svg" alt="ChatGPT logo" width="40" height="40" style="display:inline-block;flex:none;border-radius:9px"><span>vs</span><img src="/assets/logos/claude.svg" alt="Claude logo" width="40" height="40" style="display:inline-block;flex:none;border-radius:9px"></p>
 <p>Both are top-tier coding models released in December 2026, and the honest answer is to test both on your own work. As a starting point:</p>
 <ul>
 <li>Choose <strong>GPT-6.3 Astra</strong> if you already work in ChatGPT and Codex, need audio or video input, or want persistent mode for long, measurable tasks.</li>
 <li>Choose <strong>Claude Opus 5.6</strong> if you work in Claude Code, want the lower per-token price, or need a 1-million-token context window for a large codebase. See <a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6 for coding</a>.</li>
 </ul>
 <p>Many teams use both: one for daily coding, the other as a second reviewer on important changes. If you want this built into a real product, see my <a href="/hire-full-stack-developer/">full-stack development service</a>, or <a href="/ai-agent-development/">AI agent development</a> for agents that use these models.</p>
+<p><small>ChatGPT and OpenAI are trademarks of OpenAI. Claude is a trademark of Anthropic. Logos are shown only to identify the products.</small></p>
 """,
     'sources': [
         ('OpenAI: Introducing GPT-6.3 Astra', 'https://openai.com/index/introducing-gpt-6-3-astra/'),

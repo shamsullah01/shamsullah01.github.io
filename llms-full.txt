@@ -103,6 +103,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 - [GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/): What GPT-6.3 Astra (OpenAI's Astra 6 model) changes for coding and work: persistent mode, benchmarks, pricing, and a practical workflow for developers.
 - [Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/): What Anthropic's new Claude Opus 5.6 model changes for coding and other work: benchmarks, pricing, effort levels and a practical workflow for developers.
+- [AEO Troubleshooting: Why AI Answers Do Not Cite Your Site, and How to Fix It](https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/): Not showing up in ChatGPT, Perplexity or Google AI Overviews? A step-by-step AEO troubleshooting checklist, a content reviewer checklist and fixes.
 - [What Is AEO (Answer Engine Optimization) and How Does It Work?](https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/): What is AEO? A plain-English guide to answer engine optimization: how ChatGPT, Perplexity and AI Overviews choose sources, and what makes a page citable.
 - [What Is llms.txt, and Does Your Website Need One?](https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/): What is llms.txt? The Markdown file that guides AI agents to your best pages: who proposed it, format, an example, what Google says, and how to add one.
 - [WordPress vs a Custom Website for Tour Operators: Which Is Better?](https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/): WordPress or a custom-coded website for your tour company? Speed, cost, SEO, bookings and AI compared, with lessons from rebuilding Exploria.pk in Next.js.
@@ -1147,6 +1148,7 @@ Step 3: Structure your site and content. Turn real customer questions into pages
 Step 4: Plan, track and improve. Put it together into a 90-day plan and measure whether you are being found and cited.
 - AEO Strategy: A Step-by-Step Plan to Get Cited by AI Search: https://shamsullahbaig.valour.ai/blog/aeo-strategy-step-by-step/
 - How to Measure AEO and GEO Success: KPIs, Tools and ROI: https://shamsullahbaig.valour.ai/blog/how-to-measure-aeo-geo-success/
+- AEO Troubleshooting: Why AI Answers Do Not Cite Your Site, and How to Fix It: https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/
 
 ## Guide: The AI Agents & Chatbots Guide for Businesses
 URL: https://shamsullahbaig.valour.ai/guides/ai-agents-chatbots/
@@ -1196,6 +1198,8 @@ Key takeaways:
 GPT-6.3 Astra is OpenAI's most capable model for professional work, coding and agents at the time of writing. It is the third update to the GPT-6 Astra family, which OpenAI launched in September 2026. Many people search for it as "Astra 6"; the official names are GPT-6 Astra, GPT-6.2 Astra and now GPT-6.3 Astra.
 OpenAI released GPT-6.3 Astra on 11 December 2026, less than a month after GPT-6.2 Astra. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra.
 This article covers what changed for developers, what OpenAI's own numbers show, how much it costs, and a workflow for getting good code out of it. For the Anthropic side, read my companion post on Claude Opus 5.6 for coding.
+
+GPT-6.3 Astra is available in ChatGPT, Codex and the OpenAI API.
 
 ### What is new in GPT-6.3 Astra compared with GPT-6.2 Astra?
 
@@ -1294,12 +1298,14 @@ To move an existing project from an older model, OpenAI's Codex docs suggest the
 
 ### GPT-6.3 Astra or Claude Opus 5.6: which should you use?
 
+vs
 Both are top-tier coding models released in December 2026, and the honest answer is to test both on your own work. As a starting point:
 
 - Choose GPT-6.3 Astra if you already work in ChatGPT and Codex, need audio or video input, or want persistent mode for long, measurable tasks.
 - Choose Claude Opus 5.6 if you work in Claude Code, want the lower per-token price, or need a 1-million-token context window for a large codebase. See Claude Opus 5.6 for coding.
 
 Many teams use both: one for daily coding, the other as a second reviewer on important changes. If you want this built into a real product, see my full-stack development service, or AI agent development for agents that use these models.
+ChatGPT and OpenAI are trademarks of OpenAI. Claude is a trademark of Anthropic. Logos are shown only to identify the products.
 
 ### FAQ
 Q: What is Astra 6?
@@ -1351,6 +1357,8 @@ Key takeaways:
 
 Claude Opus 5.6 is Anthropic's model for long-running agentic coding and knowledge work. Anthropic announced it on 21 December 2026 together with Claude Sonnet 5.6, a faster, cheaper model. Opus 5.6 replaces Opus 5.5 at the same price.
 Anthropic's models overview now recommends Opus 5.6 as the starting point for most workloads, and Claude Fable 5.2 for the most demanding, long-horizon work. This article covers what changed for developers, the numbers, the cost, and how to get good results from it. For OpenAI's latest model, read my companion post on GPT-6.3 Astra for coding.
+
+Claude Opus 5.6 is available in the Claude apps, Claude Code and the Claude API.
 
 ### What are the key specs of Claude Opus 5.6?
 
@@ -1459,10 +1467,13 @@ If you call it through the API, note two changes from older Claude models: think
 
 ### Claude Opus 5.6 or GPT-6.3 Astra: which should you choose?
 
+vs
+
 - Choose Claude Opus 5.6 if you work in Claude Code, want half the per-token price of GPT-6.3 Astra, or need a 1M-token context for large codebases and documents.
 - Choose GPT-6.3 Astra if your team lives in ChatGPT and Codex, needs native audio and video input, or wants persistent mode for very long, measurable tasks. See GPT-6.3 Astra for coding.
 
 The best choice is the one that does better on your own tasks, so run both on the same five or ten real tickets. If you want this applied to a real product, see my full-stack development service, or AI agent development for agents built on Claude.
+ChatGPT and OpenAI are trademarks of OpenAI. Claude is a trademark of Anthropic. Logos are shown only to identify the products.
 
 ### FAQ
 Q: When was Claude Opus 5.6 released?
@@ -1497,6 +1508,158 @@ Sources:
 - Crypto Briefing: Opus 5.6 on Arena Agent Arena Coding Index: https://cryptobriefing.com/claude-opus-5-6-agent-arena-coding-index/
 - Silicon Report: Opus 5.6 at coding and office work: https://www.siliconreport.com/claude-opus-5-6-effort-settings-office-work-tests
 - OpenAI: Introducing GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
+
+## Article: AEO Troubleshooting: Why AI Answers Do Not Cite Your Site, and How to Fix It
+URL: https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/
+By Shams Ullah Baig · 2026-12-28
+
+Short answer: When AI answers do not cite your site, check five things in order: AI crawlers can reach the page, the page is indexed in Google and Bing, it answers the exact question in its first lines, it ranks reasonably in normal search, and other trusted sites mention you. Most problems are the first two, and they are the quickest to fix.
+
+Key takeaways:
+- Troubleshoot AEO in order: access, indexing, answer quality, search ranking, then authority. Fix the earliest failing step first.
+- AI assistants mostly find pages through search indexes, so a page that ranks on page five rarely gets cited.
+- An AEO content review checks that each page answers one question directly, with specifics, sources, an author and a date.
+- Track a fixed set of 20 to 50 questions across 5 to 10 topics, and test each one the same way every month.
+- Change one thing at a time and wait for a recrawl, or you will not know which change worked.
+
+### Why is my site not showing up in AI answers?
+
+AI assistants such as ChatGPT, Perplexity, Microsoft Copilot and Google's AI Overviews build answers from pages they can fetch and trust. If your site is missing, one of five things is usually wrong. Work through them in this order, because each step depends on the one before:
+
+Step | Symptom | Likely cause | First fix
+
+1. Access | Not cited anywhere, even for your own brand | AI crawlers blocked in robots.txt, a firewall or Cloudflare | Allow OAI-SearchBot, PerplexityBot, Bingbot and Googlebot
+
+2. Indexing | Page not found with a site: search | Not indexed in Google or Bing | Fix errors, submit the sitemap, request indexing
+
+3. Answer | Indexed, but competitors are quoted instead | The page does not answer the question directly | Put a 40 to 60 word answer under a question heading
+
+4. Ranking | Cited for easy questions, not competitive ones | The page ranks too low in normal search | Improve the page and internal links for that query
+
+5. Authority | Cited sometimes, never recommended | Few other sites mention you | Earn mentions on directories, partners and press
+
+### Step 1: Can AI crawlers reach your pages?
+
+Each AI service uses its own crawler. If it is blocked, nothing else matters. Check three places:
+
+- robots.txt. Open yoursite.com/robots.txt and make sure you are not disallowing Googlebot, Bingbot, OAI-SearchBot (ChatGPT search), PerplexityBot or ClaudeBot. OpenAI's crawler documentation says sites that block OAI-SearchBot will not appear in ChatGPT search answers.
+- Cloudflare and firewalls. Cloudflare has changed its AI crawler defaults more than once since 2025, and new domains can block some AI crawlers without the owner noticing. Check the bot and AI crawler settings in your dashboard.
+- Snippet controls. A nosnippet or max-snippet:0 robots meta tag stops Google using the page in AI Overviews. Google lists these controls in its guide to snippets.
+
+### Step 2: Is the page indexed in Google and Bing?
+
+Google says there is no special setup for AI Overviews and AI Mode: a page must be indexed and eligible to show with a snippet, the same as for normal results (Google's AI features guide). Copilot relies on Bing's index, and other assistants use search indexes too.
+
+- In Google Search Console, run URL Inspection on the page. "URL is on Google" is what you want.
+- In Bing Webmaster Tools, check the page is indexed. Many sites set up Search Console and forget Bing.
+- Submit your sitemap to both, and use IndexNow if your platform supports it so Bing hears about changes quickly.
+
+Canonical mistakes are a common hidden cause: Google indexes a different version of the page than the one you edited. I cover that in fixing Search Console canonical and 404 errors.
+
+### Step 3: Does the page answer the question directly?
+
+AI answers quote passages, not whole pages. A page can be indexed and still never quoted if the answer is buried under an introduction. Check that:
+
+- The question appears as a heading, in the words people use.
+- The first one or two sentences under it answer the question on their own.
+- The answer includes specifics: numbers, steps, prices, names, dates.
+- Follow-up questions are answered on the same page, so it covers the topic fully.
+
+The page template in website structure for AEO shows how to lay this out.
+
+### Step 4: Does the page rank in normal search?
+
+Because AI assistants search before they answer, pages that rank well are much more likely to be read. In Search Console, open Performance, filter by the page and look at its average position for the question you care about. If it is beyond the first two pages, work on normal SEO first: a clearer title, better internal links from related pages, and content that covers the question better than what ranks now.
+
+### Step 5: Do other sites mention you?
+
+When an assistant recommends a business rather than explaining a topic, it leans on what other sources say. A site nobody else mentions is a weak candidate. Keep your name, services and location consistent on your Google Business Profile, LinkedIn, directories and partner sites, and earn genuine mentions in industry articles.
+
+### What does an AEO content reviewer check?
+
+An AEO content review is an editor's pass over a page before or after publishing. This is the checklist I use:
+
+Check | Pass when
+
+One main question | The page targets one question or a tight group of related ones
+
+Direct answer | A 40 to 60 word answer appears near the top
+
+Question headings | H2s are real questions people ask, not clever labels
+
+Specifics | Numbers, examples and steps instead of general claims
+
+Sources | Claims link to official or primary sources
+
+Author and date | A named author with a bio, and a visible published or updated date
+
+Freshness | Prices, versions and dates are still correct
+
+Structure | Lists and tables for steps and comparisons
+
+Schema | Article, breadcrumb and author markup that matches the visible page
+
+Internal links | Links to the related service page and to deeper articles
+
+### Do FAQ sections still help with AI answers?
+
+Yes, but not for the reason they used to. Google limited FAQ rich results in August 2023 to well-known government and health sites, so most businesses no longer get the expandable FAQ in search results. FAQ sections still help AEO because each one is a clean question and answer pair that an assistant can quote. Write them from real customer questions, keep answers short and do not repeat the same FAQ on every page.
+
+### Does comparison content help AEO?
+
+Often, yes. People ask AI assistants to compare options ("X vs Y", "best tool for..."), and a fair comparison table with clear criteria is easy to quote. Two cautions: compare on criteria the reader cares about, and be honest about where competitors are better. One-sided comparisons read as advertising, and assistants increasingly cross-check claims against other sources.
+
+### How many topics and questions should you track for AEO?
+
+For a small business, track 20 to 50 questions across 5 to 10 topics. Pick questions that lead to a sale or enquiry, add a few brand questions ("Who is [your business]?") and a few competitor comparisons. Fewer than 20 is too noisy to show a trend; more than 50 becomes a job nobody keeps up. My guide to measuring AEO and GEO success explains how to turn this list into a citation rate.
+
+### Why do AI rankings change from day to day?
+
+AI answers are generated fresh each time, so the same question can cite different sources on different days, for different users and in different locations. That is normal. Do not react to one test. Run each question a few times, note how often you are cited, and judge the monthly trend.
+
+### How do you build a repeatable AEO process?
+
+- Baseline. Test your question list once and record which sites are cited.
+- Diagnose. For each question you lose, find the first failing step from the table above.
+- Change one thing per page. Rewrite the answer, add a table or fix indexing, not all at once.
+- Log it. Keep a simple changelog: date, page, what changed and why.
+- Wait for a recrawl. Request indexing, then give it two to four weeks.
+- Retest and compare. Keep what worked, undo what did not, and repeat monthly.
+
+On this site, Search Console's Generative AI features report showed only 10 AI impressions over three months to late December 2026, against about 400 normal search impressions. That is typical for a young site: AI visibility follows search visibility, so most of my effort still goes into steps 2 to 4.
+
+### FAQ
+Q: Why is my website not showing in ChatGPT answers?
+A: Usually because OAI-SearchBot is blocked, the page is not indexed, or the page does not answer the question directly. Check robots.txt and your firewall first, then indexing, then the content.
+
+Q: Why does Google AI Overviews not show my site?
+A: Google uses pages that are indexed and eligible for a snippet, and that rank for the question. Check URL Inspection in Search Console, remove nosnippet tags and improve the page for that query.
+
+Q: What does an AEO content reviewer check?
+A: That each page answers one main question directly near the top, uses question headings, includes specifics and sources, shows an author and date, is up to date, and has matching schema and internal links.
+
+Q: How many topics should I track for AEO?
+A: Track 20 to 50 questions across 5 to 10 topics, chosen from questions that lead to sales, plus a few brand and comparison questions.
+
+Q: How long does it take to fix AEO problems?
+A: Access and indexing fixes can show within days to a few weeks after a recrawl. Content and authority improvements usually take one to three months.
+
+Q: Do FAQ sections help AEO?
+A: Yes. They give assistants clean question and answer pairs to quote, even though Google now shows FAQ rich results only for well-known government and health sites.
+
+Q: Why do AI citations change every day?
+A: Answers are generated fresh each time and vary by user, location and wording. Test each question several times and judge the monthly trend.
+
+Q: Can you find out why my site is not cited by AI?
+A: Yes. See my SEO and AEO service. I check access, indexing, content and authority, and give you a prioritized fix list.
+
+Sources:
+- Google Search Central: AI features and your website: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- Google Search Central: Control your snippets in search results: https://developers.google.com/search/docs/appearance/snippet
+- Google Search Central Blog: Changes to HowTo and FAQ rich results (August 2023): https://developers.google.com/search/blog/2023/08/howto-faq-changes
+- OpenAI: Overview of OpenAI crawlers: https://platform.openai.com/docs/bots
+- Cloudflare: Changes to how AI crawlers access websites (2025): https://www.cloudflare.com/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/
+- IndexNow: Instantly index your web content: https://www.indexnow.org/
 
 ## Article: What Is AEO (Answer Engine Optimization) and How Does It Work?
 URL: https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/
@@ -4195,6 +4358,20 @@ A learning agent improves its behavior from feedback. The textbook splits it int
 A multi-agent system has several agents working in the same environment, cooperating or competing. A hierarchical agent system has a manager agent that breaks a task into parts and hands them to specialist agents.
 In modern AI products this usually looks like an orchestrator plus workers: one model plans a research task, several sub-agents each investigate one part, and the orchestrator merges the results. It is powerful for broad, open-ended tasks, but it costs more (more model calls) and is harder to debug, so it is rarely the right first project for a small business.
 
+### What are the 7 types of AI agents?
+
+When people list seven types of AI agents (also called types of intelligent agents), they usually mean the five classic types plus the two ways agents are combined:
+
+- Simple reflex agents: act on the current input with if-then rules.
+- Model-based reflex agents: keep a memory of what they cannot currently see.
+- Goal-based agents: plan actions that reach a goal.
+- Utility-based agents: choose the best of several ways to reach a goal.
+- Learning agents: improve from feedback.
+- Multi-agent systems: several agents that cooperate or compete.
+- Hierarchical agents: a manager agent that hands parts of a task to specialist agents.
+
+The first five describe how one agent decides. The last two describe how several agents are organized, so a hierarchical system can be built from goal-based or learning agents.
+
 ### How do modern LLM agents fit into these types?
 
 Modern business agents use a large language model (LLM), such as OpenAI's GPT models or Anthropic's Claude, as the decision-maker, connected to tools. Most are goal-based agents with model-based memory, and a few utility-style rules added in code.
@@ -4276,6 +4453,9 @@ Start with the narrowest agent that removes real, repeated work, usually a custo
 If you want to start with answers only, see how to add an AI chatbot trained on your own documents. If you are ready for actions, my AI agent development service covers scoping, building and integrating the agent with your systems.
 
 ### FAQ
+Q: What are the 7 types of AI agents?
+A: Simple reflex, model-based reflex, goal-based, utility-based and learning agents, plus multi-agent systems and hierarchical agents. The first five describe how one agent decides; the last two describe how several agents work together.
+
 Q: What are the types of agentic AI?
 A: Six common patterns are prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer and autonomous agents. There is no official list; the first five are workflows controlled by code, while an autonomous agent chooses its own steps.
 

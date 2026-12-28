@@ -71,7 +71,7 @@
         }
       ],
       "datePublished": "2026-12-28T09:00:00+05:00",
-      "dateModified": "2026-12-28T16:31:16+05:00",
+      "dateModified": "2026-12-28T16:38:21+05:00",
       "inLanguage": "en",
       "keywords": "AI coding, Claude, LLM, AI",
       "articleSection": "AI coding",
@@ -84,7 +84,7 @@
         "https://www.siliconreport.com/claude-opus-5-6-effort-settings-office-work-tests",
         "https://openai.com/index/introducing-gpt-6-3-astra/"
       ],
-      "wordCount": 1384,
+      "wordCount": 1421,
       "author": {
         "@id": "https://shamsullahbaig.valour.ai/#person",
         "@type": "Person",
@@ -243,6 +243,8 @@
 <p>Claude Opus 5.6 is Anthropic's model for long-running agentic coding and knowledge work. Anthropic <a href="https://www.anthropic.com/news/claude-opus-5-6" rel="noopener" target="_blank">announced it on 21 December 2026</a> together with <strong>Claude Sonnet 5.6</strong>, a faster, cheaper model. Opus 5.6 replaces Opus 5.5 at the same price.</p>
 <p>Anthropic's <a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">models overview</a> now recommends Opus 5.6 as the starting point for most workloads, and Claude Fable 5.2 for the most demanding, long-horizon work. This article covers what changed for developers, the numbers, the cost, and how to get good results from it. For OpenAI's latest model, read my companion post on <a href="/blog/gpt-6-3-astra-for-coding/">GPT-6.3 Astra for coding</a>.</p>
 
+<p style="display:flex;align-items:center;gap:14px"><img src="/assets/logos/claude.svg" alt="Claude logo" width="48" height="48" style="display:inline-block;flex:none;border-radius:11px"><span>Claude Opus 5.6 is available in the Claude apps, Claude Code and the Claude API.</span></p>
+
 <figure class="post-diagram"><a href="/assets/blog/claude-opus-5-6-for-coding-diagram.svg" target="_blank"><img src="/assets/blog/claude-opus-5-6-for-coding-diagram.svg" alt="Diagram: A safe coding workflow with Claude Opus 5.6. Plan first (Read the code, agree the approach); Ticket-sized task (One feature or bug, clear done); Give it a check (Failing test, build or screenshot); Set the effort (Medium by default, xhigh for hard bugs); Review the diff (Run it, check auth, payments, data)." width="960" height="540" loading="lazy" decoding="async"></a><figcaption>A safe coding workflow with Claude Opus 5.6</figcaption></figure>
 
 <h2 id="what-are-the-key-specs-of-claude-opus-5-6">What are the key specs of Claude Opus 5.6?</h2>
@@ -344,11 +346,13 @@
 </ul>
 
 <h2 id="claude-opus-5-6-or-gpt-6-3-astra-which-should-you-choose">Claude Opus 5.6 or GPT-6.3 Astra: which should you choose?</h2>
+<p style="display:flex;align-items:center;gap:12px"><img src="/assets/logos/claude.svg" alt="Claude logo" width="40" height="40" style="display:inline-block;flex:none;border-radius:9px"><span>vs</span><img src="/assets/logos/chatgpt.svg" alt="ChatGPT logo" width="40" height="40" style="display:inline-block;flex:none;border-radius:9px"></p>
 <ul>
 <li>Choose <strong>Claude Opus 5.6</strong> if you work in Claude Code, want half the per-token price of GPT-6.3 Astra, or need a 1M-token context for large codebases and documents.</li>
 <li>Choose <strong>GPT-6.3 Astra</strong> if your team lives in ChatGPT and Codex, needs native audio and video input, or wants persistent mode for very long, measurable tasks. See <a href="/blog/gpt-6-3-astra-for-coding/">GPT-6.3 Astra for coding</a>.</li>
 </ul>
 <p>The best choice is the one that does better on your own tasks, so run both on the same five or ten real tickets. If you want this applied to a real product, see my <a href="/hire-full-stack-developer/">full-stack development service</a>, or <a href="/ai-agent-development/">AI agent development</a> for agents built on Claude.</p>
+<p><small>ChatGPT and OpenAI are trademarks of OpenAI. Claude is a trademark of Anthropic. Logos are shown only to identify the products.</small></p>
       <h2 id="faq">Frequently asked questions</h2>
       <details class="faq" open><summary><h3>When was Claude Opus 5.6 released?</h3></summary><p>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026.</p></details><details class="faq"><summary><h3>Is Claude Opus 5.6 good for coding?</h3></summary><p>Yes. Anthropic reports 57.6% on FrontierCode 2.0 Main and 73.0% on Terminal-Bench 4.1, up from 47.3% and 69.2% for Opus 5.5, and it is built for agentic coding in tools like Claude Code.</p></details><details class="faq"><summary><h3>How much does Claude Opus 5.6 cost?</h3></summary><p>$4 per million input tokens and $20 per million output tokens in the API, the same as Opus 5.5. Claude Sonnet 5.6 costs $2 and $10.</p></details><details class="faq"><summary><h3>What is the context window of Claude Opus 5.6?</h3></summary><p>1 million tokens, with up to 128K output tokens per response.</p></details><details class="faq"><summary><h3>Should I use Claude Opus 5.6 or Sonnet 5.6?</h3></summary><p>Use Sonnet 5.6 for everyday coding where speed and cost matter, and Opus 5.6 for hard bugs, large refactors and long agent tasks.</p></details><details class="faq"><summary><h3>Can I turn off thinking in Claude Opus 5.6?</h3></summary><p>No. Thinking is always on. Use a lower effort level, such as low, for quick tasks.</p></details><details class="faq"><summary><h3>Is Claude Opus 5.6 better than GPT-6.3 Astra?</h3></summary><p>On Terminal-Bench 4.1, Anthropic reports 73.0% for Opus 5.6 and OpenAI reports 67.3% for GPT-6.3 Astra, but each lab ran its own test. Compare both on your own tasks.</p></details><details class="faq"><summary><h3>Can you build software with Claude for my business?</h3></summary><p>Yes. See my <a href="/hire-full-stack-developer/">full-stack development service</a> or <a href="/ai-agent-development/">AI agent development</a>.</p></details>
       <h2 id="sources">Sources and further reading</h2><ul class="sources"><li><a href="https://www.anthropic.com/news/claude-opus-5-6" rel="noopener" target="_blank">Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6 announcement</a></li><li><a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener" target="_blank">Claude docs: Models overview</a></li><li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">Claude docs: Pricing</a></li><li><a href="https://platform.claude.com/docs/en/build-with-claude/effort" rel="noopener" target="_blank">Claude docs: Effort</a></li><li><a href="https://cryptobriefing.com/claude-opus-5-6-agent-arena-coding-index/" rel="noopener" target="_blank">Crypto Briefing: Opus 5.6 on Arena Agent Arena Coding Index</a></li><li><a href="https://www.siliconreport.com/claude-opus-5-6-effort-settings-office-work-tests" rel="noopener" target="_blank">Silicon Report: Opus 5.6 at coding and office work</a></li><li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener" target="_blank">OpenAI: Introducing GPT-6.3 Astra</a></li></ul>

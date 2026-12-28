@@ -26,7 +26,7 @@ GUIDES = [
              ["keyword-research-for-aeo", "website-structure-for-aeo", "schema-markup-for-small-businesses", "what-is-llms-txt"]),
             ("Plan, track and improve",
              "Put it together into a 90-day plan and measure whether you are being found and cited.",
-             ["aeo-strategy-step-by-step", "how-to-measure-aeo-geo-success"]),
+             ["aeo-strategy-step-by-step", "how-to-measure-aeo-geo-success", "aeo-troubleshooting-not-cited-by-ai"]),
         ],
         "faq": [
             ("Where should a beginner start with SEO and AEO?", "Start with an audit: confirm Google can crawl and index your pages in Search Console, fix errors, then improve the pages that matter most for customers. Clear, answer-first content comes next."),
