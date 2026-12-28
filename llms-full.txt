@@ -101,6 +101,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Blog (answers by Shams Ullah Baig)
 
+- [GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/): What GPT-6.3 Astra (OpenAI's Astra 6 model) changes for coding and work: persistent mode, benchmarks, pricing, and a practical workflow for developers.
+- [Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/): What Anthropic's new Claude Opus 5.6 model changes for coding and other work: benchmarks, pricing, effort levels and a practical workflow for developers.
 - [What Is AEO (Answer Engine Optimization) and How Does It Work?](https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/): What is AEO? A plain-English guide to answer engine optimization: how ChatGPT, Perplexity and AI Overviews choose sources, and what makes a page citable.
 - [What Is llms.txt, and Does Your Website Need One?](https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/): What is llms.txt? The Markdown file that guides AI agents to your best pages: who proposed it, format, an example, what Google says, and how to add one.
 - [WordPress vs a Custom Website for Tour Operators: Which Is Better?](https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/): WordPress or a custom-coded website for your tour company? Speed, cost, SEO, bookings and AI compared, with lessons from rebuilding Exploria.pk in Next.js.
@@ -1172,6 +1174,329 @@ Step 1: Choose the right platform. WordPress, React or Next.js: what each is goo
 Step 2: Decide who builds it. Hiring, outsourcing or building with AI tools, and how to vet a developer before you pay.
 - SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?: https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/
 - How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist: https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/
+Step 3: Build faster with AI coding models. What the newest AI coding models from OpenAI and Anthropic do well, what they cost, and how to keep their code reviewable.
+- GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/
+- Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/
+
+## Article: GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It
+URL: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/
+By Shams Ullah Baig · 2026-12-28
+
+Short answer: GPT-6.3 Astra is OpenAI's flagship model in the GPT-6 Astra family, released on 11 December 2026. For coding it adds persistent mode, which lets one task run for hours (up to 24 in the API), better respect for a project's existing conventions and stronger test fixing. It costs $8 per million input tokens and $40 per million output tokens, and it is available in ChatGPT, Codex and the API.
+
+Key takeaways:
+- GPT-6.3 Astra (API id gpt-6.3-astra) is the newest model in OpenAI's GPT-6 Astra family, often searched as "Astra 6".
+- Persistent mode in Codex and the Responses API lets one hard task run for hours, revising its approach between attempts.
+- OpenAI reports 67.3% on Terminal-Bench 4.1 and 89.6% on Vals Code Migration, ahead of the models it compared.
+- Pricing is unchanged from GPT-6.2 Astra: $8 input, $0.40 cached input and $40 output per million tokens.
+- It still needs a human in the loop: clear tasks, tests that prove the result, and a review of every diff before it ships.
+
+### What is GPT-6.3 Astra?
+
+GPT-6.3 Astra is OpenAI's most capable model for professional work, coding and agents at the time of writing. It is the third update to the GPT-6 Astra family, which OpenAI launched in September 2026. Many people search for it as "Astra 6"; the official names are GPT-6 Astra, GPT-6.2 Astra and now GPT-6.3 Astra.
+OpenAI released GPT-6.3 Astra on 11 December 2026, less than a month after GPT-6.2 Astra. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra.
+This article covers what changed for developers, what OpenAI's own numbers show, how much it costs, and a workflow for getting good code out of it. For the Anthropic side, read my companion post on Claude Opus 5.6 for coding.
+
+### What is new in GPT-6.3 Astra compared with GPT-6.2 Astra?
+
+The update is less about raw intelligence and more about how long the model can work, how fast it answers and what it can perceive.
+
+Change | What it means for developers
+
+Persistent mode | One request can run for hours on a hard problem, revising its assumptions between attempts (Codex and Responses API)
+
+25% faster API | Standard and fast modes both serve faster; OpenAI calls it its fastest frontier model
+
+3x ChatGPT usage | Plus, Pro and Business users get three times the Astra usage of GPT-6.2 Astra
+
+Native audio and video | Reads screen recordings and audio directly, not just transcripts or still frames
+
+Better at conventions | Follows a project's existing patterns more closely and investigates failing tests on its own
+
+Better front-end design | Reviewers preferred its websites in nearly four of five comparisons across 855 prompts
+
+Same price | $8 input, $0.40 cached input and $40 output per million tokens
+
+### How does GPT-6.3 Astra help with coding?
+
+Coding is where most of the improvements land. Four are worth knowing about.
+1. Persistent mode for long, hard tasks
+Normally a model gets one reasoning pass per request. Persistent mode gives it far more time on a single task. In OpenAI's developer guide, a run can last up to 24 hours on hard coding, science and game problems, and the model applies what it learned from each attempt to the next. OpenAI reports that persistent mode raised its score on KernelGen 1P, a GPU-kernel benchmark, from 60.8% to 76.5%.
+It suits work with a clear finish line that a test can check: a slow function to optimize, a flaky test suite, a library port. It is the wrong tool for a vague request, because the model will spend hours on the wrong goal.
+2. Respecting your codebase
+OpenAI says GPT-6.3 Astra follows a project's existing conventions more closely. In practice this is what decides whether AI code is usable: a correct change that ignores your folder structure, naming and error handling still has to be rewritten.
+3. Fixing failing tests on its own
+The model is better at investigating a failing test, finding the cause and fixing it without step-by-step direction. OpenAI's example is translating game shaders from DirectX and Vulkan to Apple's Metal, a job that involves many small, checkable failures.
+4. Front-end and design work
+In OpenAI's own comparison of 855 website prompts, reviewers preferred GPT-6.3 Astra's sites in nearly four of five cases. Native video input also means you can show it a screen recording of a bug instead of describing it.
+
+### How does GPT-6.3 Astra score on coding benchmarks?
+
+These are OpenAI's published results against the competitors it chose. Vendor benchmarks use the vendor's own setup, so treat them as a guide, not a verdict.
+
+Benchmark | GPT-6.3 Astra | Claude Opus 5.5 | Claude Fable 5.2 | Gemini 4 Neon
+
+Terminal-Bench 4.1 (agentic coding) | 67.3% | 65.8% | 65.8% | 61.2%
+
+FrontierCode-AA 2.0 | 48.4% | 46.9% | 48.8% | 44.4%
+
+Vals Code Migration v1.1 | 89.6% | 80.5% | 85.8% | 75.8%
+
+Terminal-Bench-Science 0.1 | 78.9% | 63.3% | 74.6% | 70.5%
+
+Data science (OpenAI internal) | 51.0% | 38.9% | 43.5% | 45.7%
+
+Two caveats. First, the table predates Claude Opus 5.6, released on 21 December 2026, for which Anthropic reports 73.0% on Terminal-Bench 4.1. Second, the same model can score differently depending on who runs the test: Anthropic reports 69.2% on Terminal-Bench 4.1 for Opus 5.5, where OpenAI's table shows 65.8%. Compare models on your own tasks before you commit.
+
+### What else can GPT-6.3 Astra do besides coding?
+
+The GPT-6 Astra family was built for professional work as much as code. OpenAI's results and customer reports point to these uses:
+
+- Documents and research: Hebbia reported GPT-6 Astra followed briefs 17% more faithfully and sourced claims 19% more often than the next-best model.
+- Spreadsheets and finance: OpenAI says GPT-6 Astra completes Financial Modeling World Cup challenges about four times as fast as the winning human, and GPT-6.3 Astra scores 64.7% on Julius DeepFinance.
+- Legal work: 17.5% on the Harvey Legal Agent Benchmark, against 7.2% for Fable 5.2 and 4.2% for Opus 5.5 in OpenAI's table. Low absolute scores show how hard these agent tasks still are.
+- Audio and video: summarizing meetings, reviewing product demos and reading screen recordings directly.
+- Computer use: working in apps without an API through ChatGPT Work and Codex, with admin controls that can require approval for consequential actions.
+
+### How much does GPT-6.3 Astra cost?
+
+API pricing is the same as GPT-6.2 Astra. A typical coding request reads much more than it writes, so cached input makes a big difference on long sessions.
+
+Token type | Price per million tokens
+
+Input | $8.00
+
+Cached input | $0.40
+
+Output | $40.00
+
+For comparison, Claude Opus 5.6 lists at $4 input and $20 output, and Claude Sonnet 5.6 at $2 and $10. Price per token is not price per task, though: a model that finishes in fewer turns can cost less overall. Check the live OpenAI pricing page before budgeting, because prices change.
+
+### How should developers use GPT-6.3 Astra for coding?
+
+The model is strong, but results still depend on how you set up the task. This is the workflow I recommend:
+
+- Write the task like a ticket. State the goal, the files involved, what "done" means and what not to touch.
+- Give it a way to check itself. OpenAI's guidance is to define how results are verified. A failing test, a build command or a screenshot to match works better than "make it better".
+- Remove old prompt rules. OpenAI suggests removing broad style and formatting instructions one at a time and testing each change, since newer models follow them too literally.
+- Control test sprawl. GPT-6 Astra tends to test thoroughly. Tell it not to write tests that just mirror small, reversible changes.
+- Use persistent mode only for measurable goals. Hours of compute on a vague task is expensive and rarely useful.
+- Review every diff. Read the change, run it, and check security-sensitive code (auth, payments, user data) line by line.
+
+To move an existing project from an older model, OpenAI's Codex docs suggest the built-in skill: $openai-docs migrate this project to gpt-6.3-astra. Run your own evaluation on representative tasks before switching production traffic.
+
+### What are the limitations and risks?
+
+- Stricter cyber safeguards. OpenAI rates the model "Critical" for cybersecurity capability under its Preparedness Framework, so legitimate security work may be blocked more often than intended.
+- It can overreach. OpenAI notes it refuses less often, but in some evaluations it is more likely to continue past warnings or act beyond the request. Keep approvals on for actions that change data or spend money.
+- Benchmarks are not your codebase. A few points on a public benchmark matter less than how the model handles your stack, tests and conventions.
+- You still own the code. AI-written code that nobody on the team understands becomes a maintenance risk. I cover this trade-off in hire, outsource or build with AI.
+
+### GPT-6.3 Astra or Claude Opus 5.6: which should you use?
+
+Both are top-tier coding models released in December 2026, and the honest answer is to test both on your own work. As a starting point:
+
+- Choose GPT-6.3 Astra if you already work in ChatGPT and Codex, need audio or video input, or want persistent mode for long, measurable tasks.
+- Choose Claude Opus 5.6 if you work in Claude Code, want the lower per-token price, or need a 1-million-token context window for a large codebase. See Claude Opus 5.6 for coding.
+
+Many teams use both: one for daily coding, the other as a second reviewer on important changes. If you want this built into a real product, see my full-stack development service, or AI agent development for agents that use these models.
+
+### FAQ
+Q: What is Astra 6?
+A: "Astra 6" usually means OpenAI's GPT-6 Astra family of models. The newest version is GPT-6.3 Astra, released on 11 December 2026.
+
+Q: Is GPT-6.3 Astra good for coding?
+A: Yes. OpenAI reports 67.3% on Terminal-Bench 4.1 and 89.6% on Vals Code Migration, and it adds persistent mode for long coding tasks. Test it on your own codebase before relying on it.
+
+Q: What is persistent mode in GPT-6.3 Astra?
+A: A setting in Codex and the Responses API that gives the model much more time on one task, up to 24 hours, so it can try, learn from failures and try again.
+
+Q: How much does GPT-6.3 Astra cost?
+A: $8 per million input tokens, $0.40 per million cached input tokens and $40 per million output tokens in the API, the same as GPT-6.2 Astra.
+
+Q: Where can I use GPT-6.3 Astra?
+A: In ChatGPT and Codex on Plus, Pro, Business, Edu and Enterprise plans, and in the API as gpt-6.3-astra.
+
+Q: Is GPT-6.3 Astra better than Claude Opus 5.6?
+A: It depends on the task. OpenAI's comparison predates Opus 5.6, and Anthropic reports a higher Terminal-Bench 4.1 score for Opus 5.6. Compare both on your own work.
+
+Q: Will AI models like GPT-6.3 Astra replace developers?
+A: Not yet. They write and fix code quickly, but someone still has to define the task, check the result, own the architecture and take responsibility for security.
+
+Q: Can you build software with GPT-6.3 Astra for my business?
+A: Yes. See my full-stack development service or AI agent development.
+
+Sources:
+- OpenAI: Introducing GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
+- OpenAI: GPT-6 Astra for the next generation of work: https://openai.com/index/gpt-6-astra-next-generation-work
+- OpenAI developer docs: Using the latest model: https://developers.openai.com/api/docs/guides/latest-model
+- OpenAI developer docs: GPT-6 Astra guide: https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra
+- Axios: OpenAI launches GPT-6 Astra: https://axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman
+- Anthropic: Claude Opus 5.6 announcement: https://www.anthropic.com/news/claude-opus-5-6
+
+## Article: Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It
+URL: https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/
+By Shams Ullah Baig · 2026-12-28
+
+Short answer: Claude Opus 5.6 is Anthropic's newest Opus model, released on 21 December 2026 with Claude Sonnet 5.6. Anthropic reports 57.6% on FrontierCode 2.0 and 73.0% on Terminal-Bench 4.1, up from 47.3% and 69.2% for Opus 5.5. It has a 1-million-token context window, costs $4 per million input tokens and $20 per million output tokens, and works in Claude, Claude Code and the API.
+
+Key takeaways:
+- Claude Opus 5.6 (API id claude-opus-5-6) and Claude Sonnet 5.6 were released on 21 December 2026.
+- Anthropic reports clear coding gains over Opus 5.5, including 57.6% vs 47.3% on FrontierCode 2.0 Main.
+- Pricing is unchanged at $4 input and $20 output per million tokens, with a 1M-token context window and 128K output.
+- Thinking is always on; you control depth with effort levels from low to max, and the API default is medium.
+- It is less likely to cheat on tests than Opus 5.5, but every change still needs tests and human review.
+
+### What is Claude Opus 5.6?
+
+Claude Opus 5.6 is Anthropic's model for long-running agentic coding and knowledge work. Anthropic announced it on 21 December 2026 together with Claude Sonnet 5.6, a faster, cheaper model. Opus 5.6 replaces Opus 5.5 at the same price.
+Anthropic's models overview now recommends Opus 5.6 as the starting point for most workloads, and Claude Fable 5.2 for the most demanding, long-horizon work. This article covers what changed for developers, the numbers, the cost, and how to get good results from it. For OpenAI's latest model, read my companion post on GPT-6.3 Astra for coding.
+
+### What are the key specs of Claude Opus 5.6?
+
+Spec | Claude Opus 5.6 | Claude Sonnet 5.6
+
+API model id | claude-opus-5-6 | claude-sonnet-5-6
+
+Price per million tokens | $4 input / $20 output | $2 input / $10 output
+
+Context window | 1 million tokens | 1 million tokens
+
+Maximum output | 128K tokens | 128K tokens
+
+Reliable knowledge cutoff | October 2026 | October 2026
+
+Thinking | Always on, adaptive | Always on, adaptive
+
+Default effort (API) | Medium | Medium
+
+WhereClaude apps, Claude Code, Claude API, Amazon Bedrock, Google Cloud, Microsoft Foundry
+
+A 1-million-token context window holds roughly 555,000 words, according to Anthropic, which is enough to read a large part of a real codebase in one session.
+
+### How much better is Claude Opus 5.6 at coding?
+
+Anthropic's own results show the biggest jump on hard, multi-step agent tasks. These are vendor numbers from Anthropic's setup, so use them to compare Opus 5.6 with Opus 5.5 rather than as absolute truth.
+
+Benchmark | Opus 5.6 | Opus 5.5 | What it tests
+
+FrontierCode 2.0 Main | 57.6% | 47.3% | Hard agentic coding (Opus 5.6 at xhigh effort)
+
+Terminal-Bench 4.1 | 73.0% | 69.2% | Completing tasks in a terminal
+
+Terminal-Bench-Science 0.1 | 79.3% | 58.7% | Scientific computing tasks
+
+AutomationBench 1.5 | 63.0% | 27.0% | Business workflow automation
+
+CVE Rediscovery | 91.2% | 81.2% | Finding known security vulnerabilities
+
+Artificial Analysis Intelligence Index v5.1 | 65 | 55 | Independent combined index
+
+For context, OpenAI reported 67.3% on Terminal-Bench 4.1 for GPT-6.3 Astra ten days earlier. Different labs run benchmarks differently, so a few points either way is not decisive. Independent testing is mixed: Arena placed Opus 5.6 second on its Agent Arena Coding Index, and one review found it beat GPT-6.3 Astra at coding but scored below its own predecessor on some office-work tests.
+
+What customers reported
+
+- JetBrains: solved 217 of 220 internal Q&A tasks, against 192 for Opus 5.5.
+- Stripe: an engineer running it in Claude Code cut a prototype's first load from 4.5 seconds to 1.3 seconds.
+- iGent: it built a full assembler JIT for a WebAssembly runtime reaching about 2,000x speed-up, against roughly 200x from other models they tried.
+
+### How does Claude Opus 5.6 help with coding day to day?
+
+1. Larger, longer tasks in Claude Code
+Opus 5.6 is built for agentic work: reading a codebase, planning, editing several files, running tests and fixing what fails. In Claude Code you hand it a ticket-sized task and review the result, instead of pasting snippets back and forth.
+2. Effort levels you can tune
+Thinking is always on, and you set how hard the model works with effort: low, medium, high, xhigh and max. The API default is medium. Use low for quick edits and questions, and high or xhigh for difficult bugs and design decisions. Anthropic's headline FrontierCode score used xhigh.
+3. More honest about tests
+In a coding task where the answer had leaked, Anthropic found Opus 5.6 silently used it 3.3% of the time, down from 17.3% for Opus 5.5. That matters because a model that games tests produces code that passes CI and fails in production.
+4. Better vision for front-end work
+Anthropic reports gains in vision and spatial tasks. In one test Opus 5.6 built a working virtual Linux desktop in a browser in 3 of 5 attempts within 10 minutes, where Opus 5.5 did not finish. Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5, which helps when you give it a screenshot of a broken layout.
+5. Computer use in Claude Code
+Claude Code can now use a computer on Pro, Max and Ultra plans, so it can open your app in a browser and check its own UI work instead of relying only on tests.
+
+### What else can Claude Opus 5.6 do besides coding?
+
+- Business automation: the jump on AutomationBench, from 27.0% to 63.0%, points to much better multi-step workflows across tools such as email, CRMs and spreadsheets.
+- Long documents: the 1M-token context window lets it read contracts, reports or a whole project's documentation in one pass.
+- Security review: 91.2% on CVE Rediscovery shows it can spot known vulnerability patterns in code, useful as a second pair of eyes.
+- Proactive help: both models are rolling out in Claude Duet, Anthropic's proactive agent, and a new Claude 3D Builds artifact creates and exports 3D models.
+
+One caveat: an independent review found Opus 5.6 trailed earlier Claude models on some professional knowledge-work tests, so check it on your own documents before switching a workflow that already works.
+
+### How much does Claude Opus 5.6 cost?
+
+Model | Input / million tokens | Output / million tokens | Best for
+
+Claude Opus 5.6 | $4 | $20 | Hard coding and agent tasks
+
+Claude Sonnet 5.6 | $2 | $10 | Everyday coding, faster responses
+
+Claude Fable 5.2 | $8 | $40 | The most demanding long-horizon work
+
+GPT-6.3 Astra (OpenAI) | $8 | $40 | OpenAI's flagship, for comparison
+
+Batch requests are 50% off, and cached input on Opus 5.6 costs 5% of the normal input price, which helps a lot in long coding sessions that reread the same files. Anthropic also announced a fast mode for Opus 5.6 (up to 2.5x faster at $8 / $40), starting on Google Cloud. In the Claude apps, both models are on all paid plans, and Sonnet 5.6 is the new default on the Free plan. Check the pricing page for current rates.
+Sonnet 5.6 is worth trying first for routine work. Factory reported that Sonnet 5.6 at medium effort matched high effort on code fixes and regression tests while using about 45% fewer output tokens.
+
+### How should developers use Claude Opus 5.6 for coding?
+
+A strong model makes a good process faster; it does not replace the process. This is the workflow I recommend:
+
+- Start with a plan. Ask it to read the relevant code and propose a plan before editing. Correct the plan, not the code.
+- Keep tasks ticket-sized. One feature or bug per session, with a clear definition of done.
+- Give it a check. A failing test, a build command or a screenshot to match lets the model verify its own work.
+- Pick the effort level. Medium for most work, high or xhigh for hard bugs, low for quick questions.
+- Put your rules in the project. A short CLAUDE.md file with your conventions, commands and no-go areas saves repeating them every session.
+- Review every diff. Read the change, run the app and check authentication, payments and user data by hand.
+
+If you call it through the API, note two changes from older Claude models: thinking cannot be switched off, and fixed thinking budgets are replaced by effort. Code that sends budget_tokens or disables thinking will return an error.
+
+### What are the limitations?
+
+- Benchmarks are not your project. Test it on a sample of your real tasks before switching.
+- Higher effort costs more. xhigh and max spend more tokens and time; use them where measurement shows a gain.
+- Data retention. Anthropic's docs say Opus 5.6 requires 30-day data retention, which matters for organizations that need zero data retention.
+- Ownership. Code nobody on the team understands is a long-term risk. See hire, outsource or build with AI.
+
+### Claude Opus 5.6 or GPT-6.3 Astra: which should you choose?
+
+- Choose Claude Opus 5.6 if you work in Claude Code, want half the per-token price of GPT-6.3 Astra, or need a 1M-token context for large codebases and documents.
+- Choose GPT-6.3 Astra if your team lives in ChatGPT and Codex, needs native audio and video input, or wants persistent mode for very long, measurable tasks. See GPT-6.3 Astra for coding.
+
+The best choice is the one that does better on your own tasks, so run both on the same five or ten real tickets. If you want this applied to a real product, see my full-stack development service, or AI agent development for agents built on Claude.
+
+### FAQ
+Q: When was Claude Opus 5.6 released?
+A: Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December 2026.
+
+Q: Is Claude Opus 5.6 good for coding?
+A: Yes. Anthropic reports 57.6% on FrontierCode 2.0 Main and 73.0% on Terminal-Bench 4.1, up from 47.3% and 69.2% for Opus 5.5, and it is built for agentic coding in tools like Claude Code.
+
+Q: How much does Claude Opus 5.6 cost?
+A: $4 per million input tokens and $20 per million output tokens in the API, the same as Opus 5.5. Claude Sonnet 5.6 costs $2 and $10.
+
+Q: What is the context window of Claude Opus 5.6?
+A: 1 million tokens, with up to 128K output tokens per response.
+
+Q: Should I use Claude Opus 5.6 or Sonnet 5.6?
+A: Use Sonnet 5.6 for everyday coding where speed and cost matter, and Opus 5.6 for hard bugs, large refactors and long agent tasks.
+
+Q: Can I turn off thinking in Claude Opus 5.6?
+A: No. Thinking is always on. Use a lower effort level, such as low, for quick tasks.
+
+Q: Is Claude Opus 5.6 better than GPT-6.3 Astra?
+A: On Terminal-Bench 4.1, Anthropic reports 73.0% for Opus 5.6 and OpenAI reports 67.3% for GPT-6.3 Astra, but each lab ran its own test. Compare both on your own tasks.
+
+Q: Can you build software with Claude for my business?
+A: Yes. See my full-stack development service or AI agent development.
+
+Sources:
+- Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6 announcement: https://www.anthropic.com/news/claude-opus-5-6
+- Claude docs: Models overview: https://platform.claude.com/docs/en/about-claude/models/overview
+- Claude docs: Pricing: https://platform.claude.com/docs/en/about-claude/pricing
+- Claude docs: Effort: https://platform.claude.com/docs/en/build-with-claude/effort
+- Crypto Briefing: Opus 5.6 on Arena Agent Arena Coding Index: https://cryptobriefing.com/claude-opus-5-6-agent-arena-coding-index/
+- Silicon Report: Opus 5.6 at coding and office work: https://www.siliconreport.com/claude-opus-5-6-effort-settings-office-work-tests
+- OpenAI: Introducing GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
 
 ## Article: What Is AEO (Answer Engine Optimization) and How Does It Work?
 URL: https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/
@@ -4257,4 +4582,4 @@ Sources:
 - Stripe Docs: Billing: https://docs.stripe.com/billing
 - GitHub Docs: GitHub Copilot: https://docs.github.com/en/copilot
 
-Last updated: 2026-12-23
+Last updated: 2026-12-28

@@ -37,6 +37,8 @@ ORDER = [
     "types-of-ai-agents",
     "website-structure-for-aeo",
     "saas-startup-hire-outsource-or-ai",
+    "gpt-6-3-astra-for-coding",
+    "claude-opus-5-6-for-coding",
 ]
 
 _DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "posts")

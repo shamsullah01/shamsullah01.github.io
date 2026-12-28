@@ -284,6 +284,16 @@ DIAGRAMS = {
         t="flow", title="Who should build your SaaS, stage by stage", items=[
             ("Idea", "AI or no-code prototype to test demand"), ("MVP", "One senior full-stack developer using AI tools"),
             ("Early revenue", "Keep them, add one or two developers"), ("Scaling", "Build the in-house team on a clean codebase")]),
+    "gpt-6-3-astra-for-coding": dict(
+        t="grid", title="What GPT-6.3 Astra adds for developers", cols=3, items=[
+            ("Persistent mode", "One task can run up to 24 hours"), ("Your conventions", "Follows existing project patterns"),
+            ("Fixes failing tests", "Investigates causes on its own"), ("Audio & video input", "Reads screen recordings directly"),
+            ("25% faster API", "Standard and fast modes"), ("Same price", "$8 input, $40 output per 1M")]),
+    "claude-opus-5-6-for-coding": dict(
+        t="flow", title="A safe coding workflow with Claude Opus 5.6", items=[
+            ("Plan first", "Read the code, agree the approach"), ("Ticket-sized task", "One feature or bug, clear done"),
+            ("Give it a check", "Failing test, build or screenshot"), ("Set the effort", "Medium by default, xhigh for hard bugs"),
+            ("Review the diff", "Run it, check auth, payments, data")]),
 }
 
 

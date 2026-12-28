@@ -78,6 +78,9 @@ GUIDES = [
             ("Decide who builds it",
              "Hiring, outsourcing or building with AI tools, and how to vet a developer before you pay.",
              ["saas-startup-hire-outsource-or-ai", "hire-full-stack-developer-pakistan-checklist"]),
+            ("Build faster with AI coding models",
+             "What the newest AI coding models from OpenAI and Anthropic do well, what they cost, and how to keep their code reviewable.",
+             ["gpt-6-3-astra-for-coding", "claude-opus-5-6-for-coding"]),
         ],
         "faq": [
             ("Should I build my website on WordPress or custom code?", "WordPress suits simple sites you want to edit heavily yourself. Custom code suits sites that must be fast, rank well, or do something specific such as bookings, portals or a SaaS product."),
