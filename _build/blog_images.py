@@ -26,6 +26,8 @@ PHOTOS = {
     "website-structure-for-aeo": ("A website wireframe sketched on paper next to a phone", "FOCA Stock", "https://stocksnap.io/photo/design-wireframe-20VFXOOUWG"),
     "saas-startup-hire-outsource-or-ai": ("A startup team meeting around a table with laptops", "Startup Stock Photos", "https://stocksnap.io/photo/team-meeting-JBW2PXDOL6"),
     "aeo-troubleshooting-not-cited-by-ai": ("A hand ticking off a checklist in a notebook", "Glenn Carstens-Peters", "https://stocksnap.io/photo/checklist-goals-TBJ9OPDGMK"),
+    "gemini-helium-for-business": ("A person typing on a laptop on their lap by a window", "Christina Morillo", "https://stocksnap.io/photo/man-working-39B9OQ7XSM"),
+    "malicious-ai-agent-skills-mcp-security": ("Dense lines of colourful code on a dark monitor", "Markus Spiske", "https://stocksnap.io/photo/code-coding-BKWZJHXR57"),
     "gpt-6-3-astra-for-coding": ("A laptop showing code in an editor in a bright office", "Christina Morillo", "https://stocksnap.io/photo/developer-code-NT1Q3GZVFI"),
     "claude-opus-5-6-for-coding": ("Two developers reviewing code together on a laptop", "Christina Morillo", "https://stocksnap.io/photo/developer-discuss-OEIJJX36TI"),
 }

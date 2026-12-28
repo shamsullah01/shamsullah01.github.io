@@ -289,6 +289,16 @@ DIAGRAMS = {
             ("Access", "AI crawlers allowed: robots.txt, Cloudflare"), ("Indexing", "Indexed in Google and Bing"),
             ("Answer", "Direct answer under a question heading"), ("Ranking", "Page ranks in normal search"),
             ("Authority", "Other sites mention you")]),
+    "gemini-helium-for-business": dict(
+        t="compare", title="Gemini Helium vs Gemini Hydrogen", rows=["Price per 1M tokens", "Intelligence index", "Agent cost per task", "Long context test", "Best for"], cols=[
+            ("Gemini Helium", ["$1.50 in / $7.50 out", "55", "$1.25", "86.8%", "Sub-agents, high-volume work"]),
+            ("Gemini Hydrogen", ["$1.50 in / $7.50 out", "50", "$2.42", "58.5%", "Replaced by Helium"])]),
+    "malicious-ai-agent-skills-mcp-security": dict(
+        t="grid", title="Install AI agent skills and MCP safely", cols=2, check=True, items=[
+            ("Verify the publisher", "Original author, not a lookalike"), ("Read it first", "Scripts, downloads, executables"),
+            ("Ignore stars", "Popularity was faked"), ("Test in isolation", "No passwords, keys or real data"),
+            ("Keep secrets out", "Short-lived, limited tokens"), ("Keep approvals on", "Ask before running commands"),
+            ("Keep an inventory", "Source, version, install date"), ("Watch skill folders", "Alert on files you didn't add")]),
     "gpt-6-3-astra-for-coding": dict(
         t="grid", title="What GPT-6.3 Astra adds for developers", cols=3, items=[
             ("Persistent mode", "One task can run up to 24 hours"), ("Your conventions", "Follows existing project patterns"),

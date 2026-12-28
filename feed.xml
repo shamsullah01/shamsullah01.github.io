@@ -9,6 +9,32 @@
     <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0500</lastBuildDate>
     <image><url>https://shamsullahbaig.valour.ai/assets/og.jpg</url><title>Shams Ullah Baig</title><link>https://shamsullahbaig.valour.ai/blog/</link></image>
     <item>
+      <title>Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely</title>
+      <link>https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI agents</category>
+      <category>Security</category>
+      <category>AI coding</category>
+      <category>AI</category>
+      <description>In 2026, attackers published thousands of fake &quot;skills&quot; and MCP servers for AI coding agents such as Claude Code, Codex, Cursor and Gemini CLI. They copied popular projects, faked their popularity, and hid password-stealing malware inside. To stay safe, install only from the original publisher, read a skill before installing it, test new tools in an isolated environment and keep secrets away from your agent.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/malicious-ai-agent-skills-mcp-security.jpg" type="image/jpeg" length="147551"/>
+    </item>
+    <item>
+      <title>What Is Gemini Helium? Google&#x27;s Fast AI Model for Coding Agents and Business Work</title>
+      <link>https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI coding</category>
+      <category>Google Gemini</category>
+      <category>LLM</category>
+      <category>AI</category>
+      <description>Gemini Helium is Google&#x27;s fast, lower-cost AI model for high-volume work, released on 18 December 2026. It replaces Gemini Hydrogen at the same price, $1.50 per million input tokens and $7.50 per million output tokens, while Google says it matches Hydrogen&#x27;s top intelligence score with over 40% fewer output tokens. It suits coding sub-agents, bug fixes and business workflows.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/gemini-helium-for-business.jpg" type="image/jpeg" length="86247"/>
+    </item>
+    <item>
       <title>AEO Troubleshooting: Why AI Answers Do Not Cite Your Site, and How to Fix It</title>
       <link>https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/</link>
       <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/</guid>

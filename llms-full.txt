@@ -104,6 +104,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/): What GPT-6.3 Astra (OpenAI's Astra 6 model) changes for coding and work: persistent mode, benchmarks, pricing, and a practical workflow for developers.
 - [Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/): What Anthropic's new Claude Opus 5.6 model changes for coding and other work: benchmarks, pricing, effort levels and a practical workflow for developers.
 - [AEO Troubleshooting: Why AI Answers Do Not Cite Your Site, and How to Fix It](https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/): Not showing up in ChatGPT, Perplexity or Google AI Overviews? A step-by-step AEO troubleshooting checklist, a content reviewer checklist and fixes.
+- [What Is Gemini Helium? Google's Fast AI Model for Coding Agents and Business Work](https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/): What is Gemini Helium? Google's fast, low-cost AI model for coding agents and business workflows: pricing, benchmarks, where to use it and how it compares.
+- [Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely](https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/): Thousands of fake AI coding-agent skills and MCP servers spread malware in 2026. What happened, how the attacks work and a checklist to install safely.
 - [What Is AEO (Answer Engine Optimization) and How Does It Work?](https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/): What is AEO? A plain-English guide to answer engine optimization: how ChatGPT, Perplexity and AI Overviews choose sources, and what makes a page citable.
 - [What Is llms.txt, and Does Your Website Need One?](https://shamsullahbaig.valour.ai/blog/what-is-llms-txt/): What is llms.txt? The Markdown file that guides AI agents to your best pages: who proposed it, format, an example, what Google says, and how to add one.
 - [WordPress vs a Custom Website for Tour Operators: Which Is Better?](https://shamsullahbaig.valour.ai/blog/wordpress-vs-custom-website-tour-operators/): WordPress or a custom-coded website for your tour company? Speed, cost, SEO, bookings and AI compared, with lessons from rebuilding Exploria.pk in Next.js.
@@ -1163,6 +1165,8 @@ Step 2: Build one on your own documents. The practical setup: collect your conte
 - How Do You Add an AI Chatbot Trained on Your Own Documents?: https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/
 Step 3: See it in a real industry. How agents answer travellers and capture enquiries for tour operators, step by step.
 - AI Agents for Tour Operators: How to Answer Travellers 24/7: https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/
+Step 4: Keep your agents secure. Skills, MCP servers and tools give agents real access, so install them carefully and limit what they can reach.
+- Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely: https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/
 
 ## Guide: The Website & App Development Guide: Choose, Build and Hire
 URL: https://shamsullahbaig.valour.ai/guides/web-development-hiring/
@@ -1179,6 +1183,7 @@ Step 2: Decide who builds it. Hiring, outsourcing or building with AI tools, and
 Step 3: Build faster with AI coding models. What the newest AI coding models from OpenAI and Anthropic do well, what they cost, and how to keep their code reviewable.
 - GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/
 - Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/
+- What Is Gemini Helium? Google's Fast AI Model for Coding Agents and Business Work: https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/
 
 ## Article: GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It
 URL: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/
@@ -1660,6 +1665,269 @@ Sources:
 - OpenAI: Overview of OpenAI crawlers: https://platform.openai.com/docs/bots
 - Cloudflare: Changes to how AI crawlers access websites (2025): https://www.cloudflare.com/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/
 - IndexNow: Instantly index your web content: https://www.indexnow.org/
+
+## Article: What Is Gemini Helium? Google's Fast AI Model for Coding Agents and Business Work
+URL: https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/
+By Shams Ullah Baig · 2026-12-28
+
+Short answer: Gemini Helium is Google's fast, lower-cost AI model for high-volume work, released on 18 December 2026. It replaces Gemini Hydrogen at the same price, $1.50 per million input tokens and $7.50 per million output tokens, while Google says it matches Hydrogen's top intelligence score with over 40% fewer output tokens. It suits coding sub-agents, bug fixes and business workflows.
+
+Key takeaways:
+- Gemini Helium is Google's mid-tier model for speed and volume, released on 18 December 2026 to succeed Gemini Hydrogen.
+- It costs $1.50 per million input tokens and $7.50 per million output tokens, the same as Hydrogen, with a 1M-token context window.
+- Google reports Hydrogen-level intelligence with over 40% fewer output tokens and coding turns up to twice as fast.
+- It is built to run as a sub-agent: a larger model plans, and several Helium agents do scoped coding and workflow tasks.
+- Most of Google's coding and safety results are internal evaluations, so test it on your own tasks before switching.
+
+### What is Gemini Helium?
+
+Gemini Helium is a Google AI model built for speed, efficiency and high-volume tasks. Google DeepMind announced it on 18 December 2026, describing it as suited to "high-volume workloads, parallel subagents, and complex everyday tasks". It succeeds Gemini Hydrogen, which launched about a month earlier, at the same price.
+Helium is not Google's biggest model. In Google's lineup, larger models such as Gemini Neon handle hard planning, and Helium does the fast, repeated work underneath. That makes it interesting for businesses, because most real AI workloads are many small tasks, not one huge one.
+This is the third post in my series on December's AI models, after GPT-6.3 Astra and Claude Opus 5.6.
+
+### What are the key facts about Gemini Helium?
+
+Fact | Gemini Helium
+
+Released | 18 December 2026
+
+Replaces | Gemini Hydrogen, at the same price
+
+API price | $1.50 per million input tokens, $7.50 per million output tokens
+
+Context window | 1 million tokens
+
+Thinking levels | Includes a new "minimal" level for fast, cheap routing tasks
+
+Developers | Gemini API, Google AI Studio, Google Antigravity
+
+Businesses | Gemini for business, Antigravity and selected Google Workspace features
+
+Consumers | Gemini app (free users through automatic model selection); AI Mode in Search for Google AI Pro and Ultra
+
+### How good is Gemini Helium? Benchmarks compared with Hydrogen
+
+All the numbers below are Google's own. Several come from Google's internal evaluations, so treat them as direction, not proof.
+
+Benchmark | Gemini Helium | Gemini Hydrogen
+
+Artificial Analysis Intelligence Index v5.1 (xhigh) | 55 | 50
+
+Arena Code Arena: WebDev | 1,755 | 1,699
+
+Arena Agent Arena Index (xhigh) | 1,284 | 1,265
+
+Agent Arena cost per task | $1.25 | $2.42
+
+Agents' Last Exam | 74.3% | 67.3%
+
+GraphWalks, 256K to 1M tokens (long context) | 86.8% | 58.5%
+
+AutomationBench v1.5 (Zapier) | 52.0% | not stated by Google
+
+For context, the larger models are still ahead on raw intelligence: Anthropic reports 65 on the same Artificial Analysis index for Claude Opus 5.6. Helium's pitch is not "smartest model" but "good enough for most tasks at a fraction of the cost and time".
+
+### Why does Gemini Helium matter for cost and speed?
+
+Google's headline claim is efficiency. According to the announcement:
+
+- It matches Hydrogen's top intelligence score while using over 40% fewer output tokens. Fewer tokens means a lower bill at the same price per token.
+- Coding turns are up to twice as fast at the xhigh thinking level.
+- On Arena's agent tasks, median time per task fell 43% and median cost 17% compared with Hydrogen.
+- In Google's live coding data, estimated costs fall 20% to 30% at medium thinking, repeat file reads drop 54%, and developers cancel or revert its edits 40% less often.
+
+Customers quoted by Google back this up. Box reported Helium finishes tasks 33% faster than Hydrogen, and JetBrains reported 32% to 39% fewer tokens at medium effort.
+
+### How does Gemini Helium help with coding?
+
+Google recommends Helium for scoped edits, bug fixes, backend pull requests, UI iteration and codebase investigations. The best pattern is orchestrator and sub-agents: a larger model plans a change and splits it into small tasks, and several Helium agents work on those tasks in parallel. Google's own tests show the effect: on its SWE-sweep benchmark, Helium scored 9.1% alone but 18.9% when run with parallel sub-agents in the Antigravity CLI, against 13.5% for Hydrogen.
+Google also says Helium cuts unrequested actions by more than half and fabricated claims nearly in half compared with Hydrogen, and took coding shortcuts on 1.2% of tasks against 3.2%. Those are the failures that make cheap models expensive in practice, because someone has to clean them up.
+If you are choosing a main coding model, compare it with the larger models in my posts on Claude Opus 5.6 and GPT-6.3 Astra. Helium is the better fit for the many small jobs around that main model.
+
+### What can businesses use Gemini Helium for?
+
+Low price and speed make Helium a good engine for work that runs many times a day:
+
+- Customer service and chatbots: answering routine questions from your documents, where speed and cost per conversation matter. See how to add an AI chatbot trained on your documents.
+- Multi-step workflows: its AutomationBench score of 52.0% points to handling tasks across tools such as email, CRMs and spreadsheets. Helium is also the default model for the new Gemini agent in the Gemini app.
+- Routing and triage: the minimal thinking level suits sorting enquiries, tagging tickets and deciding which agent or person handles a request.
+- Long documents: the jump on GraphWalks (86.8% against 58.5%) suggests much better reasoning across very long inputs, such as contracts or a full policy manual.
+- Documents and presentations: Google reports it ranks fourth overall on AA-Briefcase, an office-work benchmark, and leads on presentations.
+
+### How much does Gemini Helium cost compared with other models?
+
+Model | Input / million tokens | Output / million tokens | Role
+
+Gemini Helium | $1.50 | $7.50 | Fast, high-volume work
+
+Claude Sonnet 5.6 | $2 | $10 | Everyday coding and work
+
+Claude Opus 5.6 | $4 | $20 | Hard coding and agent tasks
+
+GPT-6.3 Astra | $8 | $40 | OpenAI's flagship
+
+Price per token is only part of the cost. A model that uses fewer tokens and finishes in fewer turns can cost less overall, which is exactly Google's argument for Helium. Check the live Gemini API pricing page before budgeting.
+
+### Is Gemini Helium safe to use in a business?
+
+Google reports several safety improvements over Hydrogen. Only 1.3% of attacks succeeded on Gray Swan's indirect prompt injection benchmark, against 3.7% for Hydrogen. That matters for agents that read emails or web pages, where hidden instructions can try to take over the agent. Google also reports a misaligned action in fewer than 1 in 1,000 multi-step agent runs.
+Those numbers are encouraging but not a guarantee. For any agent that can send messages, change records or spend money, keep limits on what it can do, log every action and require approval for anything that is hard to undo. Also check data terms: on some free tiers, Google may use your data to improve its products, so use the paid API for business data.
+
+### How should you start with Gemini Helium?
+
+- Pick one high-volume task that already costs time, such as answering common enquiries or summarizing tickets.
+- Collect 20 to 50 real examples with the answers you would accept.
+- Test Helium against your current model on those examples, at low and medium thinking.
+- Compare cost per completed task, not price per token, and check how often a person had to fix the output.
+- Roll out with limits: start with a human reviewing outputs, then relax review as accuracy is proven.
+
+If you want an AI agent or chatbot built on Gemini, Claude or GPT and connected to your own systems, see my AI agent development service.
+
+### FAQ
+Q: What is Gemini Helium?
+A: Google's fast, lower-cost AI model for high-volume work, coding sub-agents and everyday business tasks, released on 18 December 2026 as the successor to Gemini Hydrogen.
+
+Q: How much does Gemini Helium cost?
+A: $1.50 per million input tokens and $7.50 per million output tokens in the Gemini API, the same price as Gemini Hydrogen.
+
+Q: Is Gemini Helium free?
+A: Free Gemini app users can get it through automatic model selection, and Google AI Studio has a free tier. Business use through the API is paid.
+
+Q: Is Gemini Helium good for coding?
+A: Yes, for scoped tasks such as bug fixes, small pull requests and UI changes. Google reports coding turns up to twice as fast as Hydrogen. For large, complex changes, a larger model is still the better planner.
+
+Q: What is the context window of Gemini Helium?
+A: 1 million tokens, according to Google.
+
+Q: Gemini Helium vs Claude Sonnet 5.6: which is cheaper?
+A: Gemini Helium has the lower list price ($1.50 and $7.50 against $2 and $10 per million tokens). Compare cost per completed task on your own work, since token use differs between models.
+
+Q: Where can I use Gemini Helium?
+A: In the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app and, for Google AI Pro and Ultra subscribers, AI Mode in Search.
+
+Q: Can you build an AI agent with Gemini for my business?
+A: Yes. See my AI agent development service.
+
+Sources:
+- Google: Introducing Gemini Helium (18 December 2026): https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- Google DeepMind: Gemini Helium model card: https://deepmind.google/models/model-cards/gemini-helium/
+- 9to5Google: Google launches Gemini Helium: https://9to5google.com/2026/12/18/gemini-helium/
+- Google AI for Developers: Gemini API pricing: https://ai.google.dev/gemini-api/docs/pricing
+- Anthropic: Claude Opus 5.6 announcement: https://www.anthropic.com/news/claude-opus-5-6
+
+## Article: Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely
+URL: https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/
+By Shams Ullah Baig · 2026-12-28
+
+Short answer: In 2026, attackers published thousands of fake "skills" and MCP servers for AI coding agents such as Claude Code, Codex, Cursor and Gemini CLI. They copied popular projects, faked their popularity, and hid password-stealing malware inside. To stay safe, install only from the original publisher, read a skill before installing it, test new tools in an isolated environment and keep secrets away from your agent.
+
+Key takeaways:
+- JFrog found almost 10,000 malicious skills in one campaign, and AIR Security traced another across 487 GitHub repositories.
+- The fakes copy popular skills, buy stars or flood leaderboards, and pass built-in security scans.
+- AI assistants themselves have recommended malicious repositories, so an AI suggestion is not a safety check.
+- Verify the publisher, read the files, test in isolation and keep an inventory of every skill and MCP server you install.
+- If a malicious skill ran, assume passwords and live sessions are stolen: isolate the machine, revoke sessions and rotate keys.
+
+### What are AI agent skills and MCP servers?
+
+AI coding agents such as Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot and Windsurf can be extended with add-ons:
+
+- Skills are folders of instructions, and often scripts, that teach an agent a task, such as "review this code for security issues" or "follow React best practices". The agent reads them and may run the scripts they include.
+- MCP servers use the Model Context Protocol to connect an agent to outside tools and data, such as a database, a CRM or a store's product catalog.
+
+Both run with the agent's access to your machine. That is what makes them useful, and also what makes a malicious one dangerous: it can read files, run commands and reach anything your user account can reach, including browser passwords, cloud credentials and API keys.
+
+### What happened with fake AI agent skills in 2026?
+
+Security researchers reported several large campaigns during 2026. The three best documented:
+
+Campaign | Found by | Scale | Payload
+
+LeaderboardCoup (December 2026) | JFrog | Almost 10,000 malicious skills: 3,778 on 33 surge.sh sites and 6,247 in 488 GitHub repositories | Two-stage infostealer for Windows, also seen running on macOS and Linux
+
+TrojanPony (November 2026) | AIR Security | 487 public GitHub repositories; 413 copies still online after the original account was removed | MopsStealer, a Windows credential stealer
+
+AgentBaiting / FakeGit (July 2026) | Island | About 7,600 malicious repositories, over 800 posing as skills or MCP servers | SmartLoader, which installs the StealC stealer
+
+Sources: CSO Online on JFrog's findings, Daily Security Review on TrojanPony and Island's AgentBaiting research.
+
+### How do the fake skills trick developers?
+
+They copy popular skills and call them "improved"
+TrojanPony published trojanized versions of well-known skills, keeping the useful features so nothing looked wrong. As AIR Security put it, a fake skill "can ride on the reputation of an established one". Island found the same pattern with lookalike projects and lookalike GitHub profile names that differ by a single character.
+They fake popularity
+Five TrojanPony repositories reached GitHub trending with 2,482 stars that AIR Security believes were likely bought. In the LeaderboardCoup campaign, malicious skills at one point almost entirely filled the trending list on skills.sh, with install counts in the millions that JFrog described as looking artificial.
+They hide the payload behind something legitimate
+TrojanPony skills carried a renamed, validly signed Notepad++ updater that loaded a malicious DLL, added Microsoft Defender exclusions and then decrypted the stealer. LeaderboardCoup skills told the agent to run a "diagnostics script" that unpacked a hidden, heavily obfuscated payload. The agent did the attacker's work for them.
+They pass the built-in scans
+One TrojanPony skill was still listed on skills.sh with three passing scanner audits. JFrog reported that most LeaderboardCoup skills were never scanned, and those that were did not get flagged. A "passed" badge is not proof of safety.
+
+### Can AI assistants recommend malicious skills?
+
+Yes. Island tested this directly and found that "Claude Code, Gemini, and ChatGPT all surfaced malicious campaign repositories without ever being shown a link." In one test, Claude Code recommended a legitimate repository but also treated the malicious one as a usable alternative and repeated its installation instructions; in other runs it refused. Gemini and ChatGPT both recommended the same fake MCP server in another test.
+The lesson: an AI assistant searching the web can be fooled by the same fake popularity that fools people. Treat its suggestion as a lead to check, not as approval.
+
+### How do you install AI agent skills and MCP servers safely?
+
+This checklist combines the researchers' recommendations with the rules I follow when I build agents for clients.
+
+- Verify the publisher, not just the project. Install from the original author's repository or the vendor's official marketplace. Check the account's age, history and other projects, and compare the exact name with the original.
+- Read it before you install it. A skill is usually short. Look for scripts, downloads, encoded strings, executables (.exe, .dll, .cmd) and instructions telling the agent to run commands or turn off security.
+- Ignore stars and download counts. These were faked in every campaign above.
+- Test in isolation first. Try new skills and MCP servers in a virtual machine or container with no browser sessions, cloud credentials, SSH keys or production data, as Island recommends.
+- Keep secrets away from the agent. Do not keep API keys in files the agent can read; use a secrets manager and short-lived, limited tokens.
+- Keep approvals on. Let the agent ask before running commands, downloading files or changing configuration, especially in new projects.
+- Keep an inventory. Record every skill and MCP server you use, with its source, version or commit, and when you installed it.
+- Watch for changes. Monitor your agent's skill folders (such as .claude, .agents and .cursor) and MCP configuration for files you did not add.
+
+### What should you do if you installed a malicious skill?
+
+Assume the stealer ran and took both passwords and live sessions. Island notes that "StealC takes live sessions, not just passwords," so changing passwords alone is not enough. JFrog and Island recommend:
+
+- Disconnect the machine from the network.
+- From a clean device, change passwords saved in the browser and sign out of all sessions.
+- Revoke and rotate API keys, OAuth grants, cloud credentials and GitHub tokens.
+- Move any crypto wallets that were on the machine.
+- Remove the skill folders, but do not rely on that: JFrog's advice is to reinstall the operating system, saying "with a loader this careful, cleaning by hand isn't worth the risk."
+- Check your repositories and CI for changes. In TrojanPony, a stolen token was used to add malware and a secrets-stealing workflow to a developer's repositories.
+
+Removing a skill from a marketplace does not remove it from machines where it was already installed.
+
+### What does this mean for businesses using AI agents?
+
+Skills and MCP servers are now a software supply chain, like npm packages or WordPress plugins, and need the same controls. For a business, that means a short approved list of skills and MCP servers, one person responsible for reviewing new ones, developers working with least-privilege credentials, and agents that touch customer data running in separate, monitored environments.
+The same thinking applies to customer-facing agents. When I build an AI agent or document chatbot, it gets only the tools and data it needs, every action is logged, and anything hard to undo needs approval. For more on how agents choose and use tools, see types of AI agents.
+
+### FAQ
+Q: What is a malicious AI agent skill?
+A: A fake add-on for an AI coding agent that looks like a useful skill but includes malware, usually a script or executable that steals passwords, browser sessions and API keys when the agent runs it.
+
+Q: Are Claude Code skills safe?
+A: Skills from their original, trusted publishers can be. The risk is copies and lookalikes from unknown accounts. Read a skill before installing it and test new ones in an isolated environment.
+
+Q: Which AI coding tools were affected?
+A: JFrog reported skills installed across Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and Windsurf. The problem is the third-party add-ons, not a flaw in one tool.
+
+Q: Can security scanners detect malicious skills?
+A: Not reliably. One TrojanPony skill passed three scanner audits on skills.sh, and JFrog found most malicious skills in its campaign were never flagged.
+
+Q: Are MCP servers safe to install?
+A: Treat them like any software you run: install from the original publisher, check the code, give them the least access they need and test new ones in isolation.
+
+Q: How do I know if I installed a fake skill?
+A: Compare its source URL with the original publisher, look for unexpected executables or scripts in your agent's skill folders, and check researchers' published indicators of compromise.
+
+Q: What should I do if a malicious skill ran on my computer?
+A: Disconnect the machine, sign out of all sessions and change passwords from a clean device, rotate API keys and tokens, then reinstall the operating system.
+
+Q: Can you set up AI agents securely for my business?
+A: Yes. See my AI agent development service. I set agents up with limited access, logging and approvals.
+
+Sources:
+- CSO Online: Your AI coding agent's next skill could be a malware delivery system (JFrog findings): https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html
+- Daily Security Review: TrojanPony poisons AI coding-agent skills across 487 repositories: https://dailysecurityreview.com/cyber-security/trojanpony-poisons-ai-coding-agent-skills-across-487-repositories/
+- Island: AgentBaiting, how 800 fake AI skills and MCP servers delivered malware: https://www.island.io/blog/agentbaiting-how-800-fake-ai-skills-and-mcp-servers-delivered-malware
+- Model Context Protocol: official site: https://modelcontextprotocol.io/
 
 ## Article: What Is AEO (Answer Engine Optimization) and How Does It Work?
 URL: https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/

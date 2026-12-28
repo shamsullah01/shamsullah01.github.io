@@ -54,6 +54,9 @@ GUIDES = [
             ("See it in a real industry",
              "How agents answer travellers and capture enquiries for tour operators, step by step.",
              ["ai-agents-for-tour-operators"]),
+            ("Keep your agents secure",
+             "Skills, MCP servers and tools give agents real access, so install them carefully and limit what they can reach.",
+             ["malicious-ai-agent-skills-mcp-security"]),
         ],
         "faq": [
             ("Should my business start with a chatbot or an AI agent?", "Usually a chatbot. It answers the most common questions quickly and shows you what customers ask; then you add actions such as bookings one at a time."),
@@ -80,7 +83,7 @@ GUIDES = [
              ["saas-startup-hire-outsource-or-ai", "hire-full-stack-developer-pakistan-checklist"]),
             ("Build faster with AI coding models",
              "What the newest AI coding models from OpenAI and Anthropic do well, what they cost, and how to keep their code reviewable.",
-             ["gpt-6-3-astra-for-coding", "claude-opus-5-6-for-coding"]),
+             ["gpt-6-3-astra-for-coding", "claude-opus-5-6-for-coding", "gemini-helium-for-business"]),
         ],
         "faq": [
             ("Should I build my website on WordPress or custom code?", "WordPress suits simple sites you want to edit heavily yourself. Custom code suits sites that must be fast, rank well, or do something specific such as bookings, portals or a SaaS product."),
