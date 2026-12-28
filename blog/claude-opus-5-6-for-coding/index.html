@@ -17,13 +17,13 @@
 <meta property="og:title" content="Claude Opus 5.6 for Coding: Benchmarks, Cost and Tips">
 <meta property="og:description" content="What Anthropic&#x27;s new Claude Opus 5.6 model changes for coding and other work: benchmarks, pricing, effort levels and a practical workflow for developers.">
 <meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/">
-<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
-<meta property="og:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/claude-opus-5-6-for-coding.jpg">
+<meta property="og:image:alt" content="Two developers reviewing code together on a laptop">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Opus 5.6 for Coding: Benchmarks, Cost and Tips">
 <meta name="twitter:description" content="What Anthropic&#x27;s new Claude Opus 5.6 model changes for coding and other work: benchmarks, pricing, effort levels and a practical workflow for developers.">
-<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/og.jpg">
-<meta name="twitter:image:alt" content="Shams Ullah Baig, Full-Stack Developer and AI Engineer">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/claude-opus-5-6-for-coding.jpg">
+<meta name="twitter:image:alt" content="Two developers reviewing code together on a laptop">
 <meta name="twitter:site" content="@Shamsullah999">
 <meta name="twitter:creator" content="@Shamsullah999">
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
@@ -50,6 +50,16 @@
       "image": [
         {
           "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/claude-opus-5-6-for-coding.jpg",
+          "width": 960,
+          "height": 504,
+          "caption": "Two developers reviewing code together on a laptop",
+          "creditText": "Christina Morillo / StockSnap",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "acquireLicensePage": "https://stocksnap.io/photo/developer-discuss-OEIJJX36TI"
+        },
+        {
+          "@type": "ImageObject",
           "url": "https://shamsullahbaig.valour.ai/assets/blog/claude-opus-5-6-for-coding-diagram.svg",
           "width": 960,
           "height": 540,
@@ -61,7 +71,7 @@
         }
       ],
       "datePublished": "2026-12-28T09:00:00+05:00",
-      "dateModified": "2026-12-28T16:26:28+05:00",
+      "dateModified": "2026-12-28T16:31:16+05:00",
       "inLanguage": "en",
       "keywords": "AI coding, Claude, LLM, AI",
       "articleSection": "AI coding",
@@ -227,7 +237,7 @@
     <article class="content">
       <p class="summary"><strong>Short answer:</strong> Claude Opus 5.6 is Anthropic&#x27;s newest Opus model, released on 21 December 2026 with Claude Sonnet 5.6. Anthropic reports 57.6% on FrontierCode 2.0 and 73.0% on Terminal-Bench 4.1, up from 47.3% and 69.2% for Opus 5.5. It has a 1-million-token context window, costs $4 per million input tokens and $20 per million output tokens, and works in Claude, Claude Code and the API.</p>
       <div class="takeaways"><strong>Key takeaways</strong><ul><li>Claude Opus 5.6 (API id claude-opus-5-6) and Claude Sonnet 5.6 were released on 21 December 2026.</li><li>Anthropic reports clear coding gains over Opus 5.5, including 57.6% vs 47.3% on FrontierCode 2.0 Main.</li><li>Pricing is unchanged at $4 input and $20 output per million tokens, with a 1M-token context window and 128K output.</li><li>Thinking is always on; you control depth with effort levels from low to max, and the API default is medium.</li><li>It is less likely to cheat on tests than Opus 5.5, but every change still needs tests and human review.</li></ul></div>
-      
+      <figure class="post-photo"><picture><source srcset="/assets/blog/claude-opus-5-6-for-coding.webp" type="image/webp"><img src="/assets/blog/claude-opus-5-6-for-coding.jpg" alt="Two developers reviewing code together on a laptop" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/developer-discuss-OEIJJX36TI" rel="nofollow noopener" target="_blank">Christina Morillo / StockSnap</a> (CC0)</figcaption></figure>
       <nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-is-claude-opus-5-6">What is Claude Opus 5.6?</a></li><li><a href="#what-are-the-key-specs-of-claude-opus-5-6">What are the key specs of Claude Opus 5.6?</a></li><li><a href="#how-much-better-is-claude-opus-5-6-at-coding">How much better is Claude Opus 5.6 at coding?</a></li><li><a href="#how-does-claude-opus-5-6-help-with-coding-day-to-day">How does Claude Opus 5.6 help with coding day to day?</a></li><li><a href="#what-else-can-claude-opus-5-6-do-besides-coding">What else can Claude Opus 5.6 do besides coding?</a></li><li><a href="#how-much-does-claude-opus-5-6-cost">How much does Claude Opus 5.6 cost?</a></li><li><a href="#how-should-developers-use-claude-opus-5-6-for-coding">How should developers use Claude Opus 5.6 for coding?</a></li><li><a href="#what-are-the-limitations">What are the limitations?</a></li><li><a href="#claude-opus-5-6-or-gpt-6-3-astra-which-should-you-choose">Claude Opus 5.6 or GPT-6.3 Astra: which should you choose?</a></li></ol></nav>
       <h2 id="what-is-claude-opus-5-6">What is Claude Opus 5.6?</h2>
 <p>Claude Opus 5.6 is Anthropic's model for long-running agentic coding and knowledge work. Anthropic <a href="https://www.anthropic.com/news/claude-opus-5-6" rel="noopener" target="_blank">announced it on 21 December 2026</a> together with <strong>Claude Sonnet 5.6</strong>, a faster, cheaper model. Opus 5.6 replaces Opus 5.5 at the same price.</p>

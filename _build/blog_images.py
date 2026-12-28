@@ -25,4 +25,6 @@ PHOTOS = {
     "types-of-ai-agents": ("A glowing illustration of a brain", "Bango Renders", "https://stocksnap.io/photo/idea-brain-5NLKT00MVB"),
     "website-structure-for-aeo": ("A website wireframe sketched on paper next to a phone", "FOCA Stock", "https://stocksnap.io/photo/design-wireframe-20VFXOOUWG"),
     "saas-startup-hire-outsource-or-ai": ("A startup team meeting around a table with laptops", "Startup Stock Photos", "https://stocksnap.io/photo/team-meeting-JBW2PXDOL6"),
+    "gpt-6-3-astra-for-coding": ("A laptop showing code in an editor in a bright office", "Christina Morillo", "https://stocksnap.io/photo/developer-code-NT1Q3GZVFI"),
+    "claude-opus-5-6-for-coding": ("Two developers reviewing code together on a laptop", "Christina Morillo", "https://stocksnap.io/photo/developer-discuss-OEIJJX36TI"),
 }

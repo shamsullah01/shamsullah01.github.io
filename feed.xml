@@ -19,6 +19,7 @@
       <category>LLM</category>
       <category>AI</category>
       <description>Claude Opus 5.6 is Anthropic&#x27;s newest Opus model, released on 21 December 2026 with Claude Sonnet 5.6. Anthropic reports 57.6% on FrontierCode 2.0 and 73.0% on Terminal-Bench 4.1, up from 47.3% and 69.2% for Opus 5.5. It has a 1-million-token context window, costs $4 per million input tokens and $20 per million output tokens, and works in Claude, Claude Code and the API.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/claude-opus-5-6-for-coding.jpg" type="image/jpeg" length="78199"/>
     </item>
     <item>
       <title>GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It</title>
@@ -31,6 +32,7 @@
       <category>LLM</category>
       <category>AI</category>
       <description>GPT-6.3 Astra is OpenAI&#x27;s flagship model in the GPT-6 Astra family, released on 11 December 2026. For coding it adds persistent mode, which lets one task run for hours (up to 24 in the API), better respect for a project&#x27;s existing conventions and stronger test fixing. It costs $8 per million input tokens and $40 per million output tokens, and it is available in ChatGPT, Codex and the API.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/gpt-6-3-astra-for-coding.jpg" type="image/jpeg" length="72878"/>
     </item>
     <item>
       <title>SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?</title>
