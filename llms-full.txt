@@ -101,6 +101,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Blog (answers by Shams Ullah Baig)
 
+- [AI Shopping Agents: How to Get Your Products Found and Recommended by AI](https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/): AI shopping agents now pick products for buyers. What Amazon's Instinct deal means, plus 8 steps to get your store picked by ChatGPT and Gemini.
+- [What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents](https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/): What is Amazon Ergo? Amazon's free 1.1T-parameter open-weight model for coding and agents: license, Bedrock pricing, benchmarks and self-hosting.
 - [GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/): What GPT-6.3 Astra (OpenAI's Astra 6 model) changes for coding and work: persistent mode, benchmarks, pricing, and a practical workflow for developers.
 - [Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/): What Anthropic's new Claude Opus 5.6 model changes for coding and other work: benchmarks, pricing, effort levels and a practical workflow for developers.
 - [AEO Troubleshooting: Why AI Answers Do Not Cite Your Site, and How to Fix It](https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/): Not showing up in ChatGPT, Perplexity or Google AI Overviews? A step-by-step AEO troubleshooting checklist, a content reviewer checklist and fixes.
@@ -1133,10 +1135,11 @@ URL: https://shamsullahbaig.valour.ai/guides/seo-aeo/
 SEO (search engine optimization) gets your pages ranked in Google and Bing. AEO (answer engine optimization) gets your business named and cited when people ask ChatGPT, Perplexity, Gemini or Google's AI Overviews. They share the same foundations: a site that search engines can crawl, pages that answer real questions clearly, and a business that other sites talk about.
 This guide puts my articles in the order I would read them if I were starting from zero. Work through the four stages: understand how search and AI answers work, fix the technical foundations, structure your content, then plan and measure. Each article opens with a short answer, so you can skim and go deeper only where you need to.
 
-Step 1: Understand how search and AI answers work. Start with the terms and how AI assistants choose which sites to quote.
+Step 1: Understand how search and AI answers work. Start with the terms, how AI assistants choose which sites to quote, and how AI shopping agents pick products.
 - What Is AEO (Answer Engine Optimization) and How Does It Work?: https://shamsullahbaig.valour.ai/blog/what-is-aeo-answer-engine-optimization/
 - GEO vs AEO vs SEO: What Is the Difference, and Which Should You Do First?: https://shamsullahbaig.valour.ai/blog/geo-vs-aeo-vs-seo/
 - How to Show Up in Google AI Overviews (and What Google Actually Says): https://shamsullahbaig.valour.ai/blog/how-to-show-up-in-google-ai-overviews/
+- AI Shopping Agents: How to Get Your Products Found and Recommended by AI: https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/
 Step 2: Audit and fix the foundations. Make sure Google can crawl and index the right version of every page, and set up the tools that show you what is happening.
 - What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist: https://shamsullahbaig.valour.ai/blog/what-is-an-seo-audit/
 - Google Search Console vs Google Analytics: What Is the Difference?: https://shamsullahbaig.valour.ai/blog/google-search-console-vs-google-analytics/
@@ -1180,10 +1183,261 @@ Step 1: Choose the right platform. WordPress, React or Next.js: what each is goo
 Step 2: Decide who builds it. Hiring, outsourcing or building with AI tools, and how to vet a developer before you pay.
 - SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?: https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/
 - How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist: https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/
-Step 3: Build faster with AI coding models. What the newest AI coding models from OpenAI and Anthropic do well, what they cost, and how to keep their code reviewable.
+Step 3: Build faster with AI coding models. What the newest AI coding models from OpenAI, Anthropic, Google and Amazon do well, what they cost, and how to keep their code reviewable.
 - GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/
 - Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/
 - What Is Gemini Helium? Google's Fast AI Model for Coding Agents and Business Work: https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/
+- What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents: https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/
+
+## Article: AI Shopping Agents: How to Get Your Products Found and Recommended by AI
+URL: https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/
+By Shams Ullah Baig · 2026-12-29
+
+Short answer: AI shopping agents are assistants such as ChatGPT, Gemini, Alexa for Shopping and Instinct that search, compare and recommend products for a buyer, and sometimes check out. To be recommended, your store needs complete product data (price, stock, shipping, returns), Product schema on every product page, a feed to Google Merchant Center and any agent programme you can join, and reviews and mentions on other sites.
+
+Key takeaways:
+- An AI shopping agent searches, compares and recommends products for a buyer; some can also complete the purchase.
+- On 21 December 2026 Amazon let an outside agent, Instinct, show Amazon product picks for the first time, but kept checkout on Amazon.
+- Agents choose from structured data: exact price, stock, shipping, returns, specs and reviews. Missing facts mean your product is skipped.
+- The practical steps are Product schema, a clean product feed, answer-first product and category pages, and reviews on other sites.
+- Open standards such as the Agentic Commerce Protocol let agents check out on your own store, so you keep the customer.
+
+### What is an AI shopping agent?
+
+An AI shopping agent is an AI assistant that shops on a person's behalf. The buyer describes what they need, for example "a waterproof hiking jacket under $150 that ships to Lahore by Friday", and the agent searches stores, compares options, reads reviews and recommends a short list. Some agents stop there and send the buyer to the store. Others can also place the order.
+This is often called agentic commerce. It changes who your "visitor" is. Instead of a person scrolling a category page, a piece of software reads your product data in seconds and decides whether your product makes the short list. If the data is missing or unclear, you are not compared at all.
+
+### What did Amazon's deal with Instinct change?
+
+On 21 December 2026 Amazon announced a partnership with Instinct, a San Francisco AI startup, which CNBC called "the first shopping partnership Amazon has formed with an external AI platform". The key points:
+
+- Recommendations, not purchases: Instinct shows product picks from Amazon's Alexa for Shopping inside its app and text agent. It cannot buy on the shopper's behalf; buyers are sent to Amazon's website or app to check out.
+- Connected through MCP: Instinct's agent talks to Alexa for Shopping through a Model Context Protocol connection, the same standard many AI agents use to reach tools and data.
+- Ads stay: once a buyer clicks through to Amazon, the results may include Amazon ads.
+- US only: Retail Dive reports it covers U.S. Instinct users.
+
+The deal is a reversal. Amazon has blocked dozens of outside agents, including Meta's Muse and OpenAI's ChatGPT, and sued Perplexity over its Comet browser agent. The lesson for every other store: the biggest marketplace has decided AI agents are a sales channel worth controlling, not ignoring.
+
+### Which AI shopping agents should a store care about?
+
+Agent or programme | How products get in | Who checks out
+
+ChatGPT shopping and Instant Checkout | Web search plus merchant product feeds through the Agentic Commerce Protocol | In ChatGPT for approved merchants, otherwise your site
+
+Google AI Mode and Gemini | Google's index and Google Merchant Center product data | Usually your site
+
+Alexa for Shopping (and Instinct) | Amazon's own catalogue | Amazon
+
+Perplexity and AI browsers | Web pages they search and read | Your site
+
+The common thread is that agents read two things: structured product data (feeds and schema) and your pages and reputation on the open web. Both are under your control.
+
+### How do AI shopping agents choose which products to recommend?
+
+No agent publishes its ranking rules, but they all need the same facts to answer a buyer's request with confidence:
+
+- Exact match to the request: size, colour, material, compatibility and use case, written as plain attributes, not hidden in marketing copy.
+- Price and availability: current price, currency, stock status and variants. An agent will not recommend something it cannot confirm is in stock.
+- Delivery and returns: shipping cost, delivery time to the buyer's location and the return window. These often decide between two similar products.
+- Trust signals: ratings, review counts and mentions on other sites, such as reviews, comparison articles and forums.
+- Consistency: the same price and details on your page, your feed and your schema. Conflicting data is a reason to skip you.
+
+### How do you get your products found by AI shopping agents? 8 steps
+
+- Add Product schema to every product page. Include name, image, brand, gtin or sku, and an offers block with price, currency and availability, plus shipping and return details and aggregateRating if you show reviews. My schema markup guide shows the basics.
+- Set up Google Merchant Center. A free product feed puts your catalogue into Google Shopping, AI Mode and Gemini. Fix every feed warning; they are often the same problems agents trip on.
+- Write product attributes as facts. "Waterproof to 10,000 mm, 450 g, fits a 15-inch laptop" beats "perfect for every adventure". Agents match requests to attributes.
+- Answer buyer questions on the page. Add a short FAQ to product and category pages: sizing, compatibility, delivery times, warranty. This is the same answer-first approach as answer engine optimization.
+- Publish clear shipping and returns pages with countries, costs, times and the return window in plain text, not only inside images or checkout.
+- Let AI crawlers in. Check that robots.txt and your firewall or CDN, such as Cloudflare, do not block OAI-SearchBot, Googlebot, PerplexityBot and similar crawlers. My AEO troubleshooting checklist covers this.
+- Earn reviews and mentions off your site. Ask customers for reviews, get listed in comparison articles and answer questions on forums. Agents trust what others say about you.
+- Join the agent programmes you qualify for. OpenAI's Agentic Commerce Protocol lets merchants share a product feed and accept checkout inside ChatGPT; Instant Checkout is currently for approved partners. Shopify, Etsy and Stripe merchants have the easiest path.
+
+### Will AI shopping agents replace my online store?
+
+No, but they may become where the buying decision is made. Amazon's own approach shows the risk: it allowed an outside agent but kept checkout, ads and the customer relationship. For an independent store, the goal is the same. Make your product the one the agent recommends, and where possible have the agent send the buyer to your checkout, so you keep the customer's email and the chance of a repeat order.
+It is also early. A Morgan Stanley analyst wrote in September that "agentic commerce has been more hype than substance so far", and Amazon has criticised outside agents for showing wrong prices and delivery details. That is exactly why clean, consistent product data is an advantage now: the stores that agents can read reliably will be the ones they recommend as usage grows.
+
+### How do you check whether AI agents recommend your products?
+
+- Ask the agents directly. Each month, ask ChatGPT, Gemini and Perplexity the questions your buyers ask, such as "best [product] under [price] delivered to [city]", and note whether you appear.
+- Watch referral traffic. In Google Analytics, look for sessions from chatgpt.com, perplexity.ai and gemini.google.com.
+- Check Search Console and Merchant Center. Rising product impressions and fewer feed errors are leading signs.
+
+My guide to measuring AEO and GEO success explains the tracking in more detail. If you want your store audited and set up for AI search and shopping agents, see my SEO and AEO service.
+
+### FAQ
+Q: What is an AI shopping agent?
+A: An AI assistant that searches, compares and recommends products for a buyer, and in some cases completes the purchase. Examples include ChatGPT shopping, Google AI Mode, Alexa for Shopping and Instinct.
+
+Q: What is agentic commerce?
+A: Buying and selling where an AI agent does part of the shopping, such as finding products, comparing prices or checking out, on behalf of a person.
+
+Q: What is the Amazon and Instinct deal?
+A: Announced on 21 December 2026, it lets the Instinct AI agent show product recommendations from Amazon's Alexa for Shopping to U.S. users. Instinct cannot buy for the user; checkout happens on Amazon.
+
+Q: How do I get my products recommended by ChatGPT?
+A: Make sure your product pages can be crawled, add Product schema with price and availability, keep a clean product feed, answer buyer questions on the page and earn reviews on other sites. Merchants can also apply for Instant Checkout through the Agentic Commerce Protocol.
+
+Q: Does product schema help with AI shopping agents?
+A: Yes. Product schema gives agents exact price, stock, shipping and rating data in a format they can read without guessing, and it is required for many Google shopping features.
+
+Q: Is agentic commerce available outside the US?
+A: Most programmes started in the US, including Amazon and Instinct and ChatGPT Instant Checkout. AI search and product recommendations work worldwide, so product data and reviews matter everywhere.
+
+Q: Can you make my online store ready for AI shopping agents?
+A: Yes. See my SEO and AEO service.
+
+Sources:
+- CNBC: Amazon strikes AI shopping deal with Instinct (21 December 2026): https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html
+- Retail Dive: Amazon finds an outside shopping bot it can live with: https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/
+- OpenAI: Buy it in ChatGPT, Instant Checkout and the Agentic Commerce Protocol: https://openai.com/index/buy-it-in-chatgpt/
+- Stripe: Developing an open standard for agentic commerce: https://stripe.com/blog/developing-an-open-standard-for-agentic-commerce
+- Google Search Central: Product structured data: https://developers.google.com/search/docs/appearance/structured-data/product
+
+## Article: What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents
+URL: https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/
+By Shams Ullah Baig · 2026-12-29
+
+Short answer: Amazon Ergo is Amazon's first open-weight AI model, released on 1 December 2026. It is a 1.1-trillion-parameter mixture-of-experts model (55 billion active per token) built for coding and agent work, with a 1-million-token context window. The weights are free to download and use commercially, and on Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens.
+
+Key takeaways:
+- Amazon Ergo is a free, open-weight model from Amazon, released on 1 December 2026 and focused on software engineering and agents.
+- It has 1.1 trillion parameters with 55 billion active per token, a 1M-token context window and up to 128K tokens of output.
+- On Bedrock it costs $1 per million input tokens and $3 per million output tokens, far below closed frontier models.
+- Independent testing places it second among open-weight models, behind Kimi K3.1 Pro, and below the best closed models.
+- Self-hosting needs at least 626 GB of weights in memory, so most businesses should use it through Bedrock first.
+
+### What is Amazon Ergo?
+
+Amazon Ergo (Ergo-1.0) is an open-weight large language model released by Amazon's Frontier Model Research team on 1 December 2026. "Open-weight" means anyone can download the trained model and run it on their own servers, fine-tune it or build it into a product, instead of only renting it through an API.
+Ergo is built for software engineering and agentic work: writing and fixing code, using tools and running multi-step tasks. Amazon's model card describes a "narrower focus", so it is weaker on general knowledge and science than on code.
+This continues my series on December's AI models, after GPT-6.3 Astra, Claude Opus 5.6 and Gemini Helium.
+
+### What are the key facts about Amazon Ergo?
+
+Fact | Amazon Ergo
+
+Released | 1 December 2026
+
+Architecture | Mixture of experts: 256 routed experts (8 active per token) plus 1 shared expert
+
+Parameters | 1.1 trillion total, 55 billion active per token
+
+Context window | 1,048,576 tokens; up to 128K tokens of output
+
+Input | Text only, no images
+
+Knowledge cutoff | June 2026
+
+Bedrock price | $1 per million input tokens, $0.03 cached input, $3 per million output tokens
+
+Speed | Amazon claims over 400 output tokens per second on Bedrock; Artificial Analysis measured about 277
+
+Weights | Hugging Face: MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB); vLLM and SGLang supported
+
+### Can you use Amazon Ergo commercially? The license explained
+
+Yes, for most businesses. Ergo uses the Amazon Ergo Open-Weights License. According to the model card, it is free and allows you to run, fine-tune, modify and redistribute the model, including inside commercial products, subject to Amazon's acceptable use policy.
+The main limit applies to companies that sell Ergo itself as a hosted model service. The Next Web reports that a provider earning more than $20 million in revenue over 12 months from that kind of service needs a separate written agreement with Amazon. Using Ergo internally, or as a feature inside your own app, is not affected. As always, read the full license before building on it.
+
+### How good is Amazon Ergo? Benchmarks
+
+Amazon says Ergo beats every US open-weight model on its coding tests. Independent results are more mixed. The table below uses Amazon's reported numbers against Kimi K3.1 Pro, the strongest open-weight rival.
+
+Benchmark | Amazon Ergo | Kimi K3.1 Pro
+
+DeepSWE | 74.2 | 77.9
+
+Terminal-Bench 4.0 | 46.2 | 63.3
+
+FrontierSWE v2 | 31.5 | 29.3
+
+ProgramBench | 23.5 | 24.1
+
+AutomationBench-AA | 70.0 | 73.3
+
+Artificial Analysis Intelligence Index (independent) | 38 | 47
+
+On DeepSWE, Amazon also lists Claude Opus 5.5 at 71.3 and GPT-6 Astra at 71.2, so Ergo is competitive with last-generation closed models on that test. But on Amazon's internal AI SWE benchmark, Claude Opus 5.5 scores 85.3 against Ergo's 65.4. Let's Data Science summed it up: Ergo wins Amazon's own tests, and Kimi wins most public ones. It also noted Ergo used about 139,000 output tokens per task on the Artificial Analysis index, so its low price per token is partly offset by long answers.
+
+### Amazon Ergo vs closed models: price comparison
+
+Model | Input / million tokens | Output / million tokens | Open weights?
+
+Amazon Ergo (Bedrock) | $1 | $3 | Yes
+
+Gemini Helium | $1.50 | $7.50 | No
+
+Claude Sonnet 5.6 | $2 | $10 | No
+
+Claude Opus 5.6 | $4 | $20 | No
+
+GPT-6.3 Astra | $8 | $40 | No
+
+Ergo has the lowest list price here, but compare cost per finished task: a model that writes many more tokens, or needs more retries, can cost more in practice. Test on your own work before switching.
+
+### Should your business self-host Amazon Ergo?
+
+For most businesses, not at first. Even the smallest MXFP4 version is 626 GB, and all of it must sit in GPU memory, so self-hosting means a multi-GPU server or a rented cluster. Amazon has not published an official hardware requirement.
+Self-hosting makes sense when:
+
+- Data must stay on your own infrastructure, for example in government, healthcare or finance, or under strict data-residency rules.
+- You run very high, steady volume, where owning hardware beats paying per token.
+- You need to fine-tune deeply on your own code or documents, which the BF16 weights support.
+
+Otherwise, start on Bedrock. You get the same model, pay only for what you use, and can move to self-hosting later because the weights are open.
+
+### What can businesses use Amazon Ergo for?
+
+- Coding agents and sub-agents: bug fixes, tests and code reviews inside your own pipeline, where low cost per token matters.
+- Private AI agents: agents that work on sensitive internal data without sending it to a third-party model provider.
+- Long-document work: the 1M-token context fits large codebases, contracts and manuals in one request.
+- A fallback or second model: an open model reduces dependence on one AI vendor's pricing and policy changes.
+
+Whichever model you choose, an agent that can change code or data needs limits, logs and human approval for risky actions. My post on AI agent skills and MCP security covers the basics.
+
+### How do you start with Amazon Ergo?
+
+- Pick one task, such as fixing small bugs or answering questions from internal documents.
+- Collect 20 to 50 real examples with answers you would accept.
+- Run Ergo on Bedrock next to your current model on the same examples.
+- Compare cost per completed task, accuracy and speed, not price per token.
+- Decide where it fits: main model, cheap sub-agent, private on-premise model or not at all.
+
+If you want an AI agent built on Ergo, Claude, GPT or Gemini and connected to your own systems, see my AI agent development service.
+
+### FAQ
+Q: What is Amazon Ergo?
+A: Amazon's first open-weight AI model, released on 1 December 2026: a 1.1-trillion-parameter mixture-of-experts model built for coding and agent tasks.
+
+Q: Is Amazon Ergo free?
+A: The weights are free to download and use under the Amazon Ergo Open-Weights License. Running it costs money: either your own hardware or Amazon Bedrock at $1 per million input tokens and $3 per million output tokens.
+
+Q: Can I use Amazon Ergo commercially?
+A: Yes. The license allows commercial use, fine-tuning and redistribution under an acceptable use policy. Companies offering Ergo as a model service with over $20 million in revenue over 12 months need a separate agreement with Amazon.
+
+Q: How big is Amazon Ergo?
+A: 1.1 trillion parameters, with 55 billion active per token. The smallest download (MXFP4) is 626 GB.
+
+Q: What is the context window of Amazon Ergo?
+A: 1,048,576 tokens (1M), with up to 128,000 tokens of output.
+
+Q: Is Amazon Ergo better than Kimi K3.1 Pro?
+A: Not overall. Ergo leads on some of Amazon's own tests, but Kimi K3.1 Pro scores higher on most public coding benchmarks and on the Artificial Analysis Intelligence Index (47 against 38).
+
+Q: What does open-weight mean?
+A: The trained model files are published, so you can run the model on your own servers and fine-tune it. It is not the same as fully open source, because training data and code are usually not released.
+
+Q: Can you build an AI agent with Amazon Ergo?
+A: Yes. See my AI agent development service.
+
+Sources:
+- Amazon: Introducing Amazon Ergo (1 December 2026): https://www.aboutamazon.com/amazon-ergo
+- Hugging Face: Amazon-FMR/Ergo model card: https://huggingface.co/Amazon-FMR/Ergo
+- The Next Web: Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model: https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium
+- Let's Data Science: Amazon Ergo wins its own coding tests, Kimi wins public ones: https://letsdatascience.com/blog/amazon-ergo-wins-own-coding-tests-kimi-wins-public-ones
+- AWS: Amazon Ergo 1.0 model card in Bedrock: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
 
 ## Article: GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It
 URL: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/

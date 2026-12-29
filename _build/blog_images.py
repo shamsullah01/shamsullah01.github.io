@@ -28,6 +28,8 @@ PHOTOS = {
     "aeo-troubleshooting-not-cited-by-ai": ("A hand ticking off a checklist in a notebook", "Glenn Carstens-Peters", "https://stocksnap.io/photo/checklist-goals-TBJ9OPDGMK"),
     "gemini-helium-for-business": ("A person typing on a laptop on their lap by a window", "Christina Morillo", "https://stocksnap.io/photo/man-working-39B9OQ7XSM"),
     "malicious-ai-agent-skills-mcp-security": ("Dense lines of colourful code on a dark monitor", "Markus Spiske", "https://stocksnap.io/photo/code-coding-BKWZJHXR57"),
+    "ai-shopping-agents-agentic-commerce": ("A person holding a bank card while shopping online on a laptop", "Tevarak", "https://stocksnap.io/photo/computer-creditcard-39XETAC0BI"),
+    "amazon-ergo-open-weight-model": ("A woman with a tablet beside glass-walled server racks", "Christina Morillo", "https://stocksnap.io/photo/servers-woman-ZYGIOUX4QU"),
     "gpt-6-3-astra-for-coding": ("A laptop showing code in an editor in a bright office", "Christina Morillo", "https://stocksnap.io/photo/developer-code-NT1Q3GZVFI"),
     "claude-opus-5-6-for-coding": ("Two developers reviewing code together on a laptop", "Christina Morillo", "https://stocksnap.io/photo/developer-discuss-OEIJJX36TI"),
 }

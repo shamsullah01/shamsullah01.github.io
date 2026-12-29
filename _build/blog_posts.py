@@ -42,6 +42,8 @@ ORDER = [
     "aeo-troubleshooting-not-cited-by-ai",
     "gemini-helium-for-business",
     "malicious-ai-agent-skills-mcp-security",
+    "ai-shopping-agents-agentic-commerce",
+    "amazon-ergo-open-weight-model",
 ]
 
 _DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "posts")

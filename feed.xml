@@ -6,8 +6,34 @@
     <atom:link href="https://shamsullahbaig.valour.ai/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Straight answers on ranking on Google and in AI answers, AI chatbots and agents, and building web and mobile apps, by Shams Ullah Baig, Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0500</lastBuildDate>
     <image><url>https://shamsullahbaig.valour.ai/assets/og.jpg</url><title>Shams Ullah Baig</title><link>https://shamsullahbaig.valour.ai/blog/</link></image>
+    <item>
+      <title>What Is Amazon Ergo? Amazon&#x27;s Open-Weight AI Model for Coding and Agents</title>
+      <link>https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI coding</category>
+      <category>Open-weight models</category>
+      <category>LLM</category>
+      <category>AI</category>
+      <description>Amazon Ergo is Amazon&#x27;s first open-weight AI model, released on 1 December 2026. It is a 1.1-trillion-parameter mixture-of-experts model (55 billion active per token) built for coding and agent work, with a 1-million-token context window. The weights are free to download and use commercially, and on Amazon Bedrock it costs $1 per million input tokens and $3 per million output tokens.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/amazon-ergo-open-weight-model.jpg" type="image/jpeg" length="88612"/>
+    </item>
+    <item>
+      <title>AI Shopping Agents: How to Get Your Products Found and Recommended by AI</title>
+      <link>https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AEO</category>
+      <category>AI agents</category>
+      <category>E-commerce</category>
+      <category>AI</category>
+      <description>AI shopping agents are assistants such as ChatGPT, Gemini, Alexa for Shopping and Instinct that search, compare and recommend products for a buyer, and sometimes check out. To be recommended, your store needs complete product data (price, stock, shipping, returns), Product schema on every product page, a feed to Google Merchant Center and any agent programme you can join, and reviews and mentions on other sites.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/ai-shopping-agents-agentic-commerce.jpg" type="image/jpeg" length="70878"/>
+    </item>
     <item>
       <title>Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely</title>
       <link>https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/</link>

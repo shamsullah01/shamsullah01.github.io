@@ -293,6 +293,16 @@ DIAGRAMS = {
         t="compare", title="Gemini Helium vs Gemini Hydrogen", rows=["Price per 1M tokens", "Intelligence index", "Agent cost per task", "Long context test", "Best for"], cols=[
             ("Gemini Helium", ["$1.50 in / $7.50 out", "55", "$1.25", "86.8%", "Sub-agents, high-volume work"]),
             ("Gemini Hydrogen", ["$1.50 in / $7.50 out", "50", "$2.42", "58.5%", "Replaced by Helium"])]),
+    "ai-shopping-agents-agentic-commerce": dict(
+        t="grid", title="Get your products picked by AI shopping agents", cols=2, check=True, items=[
+            ("Product schema", "Price, stock, shipping, returns"), ("Merchant Center feed", "Google Shopping, AI Mode, Gemini"),
+            ("Facts, not slogans", "Sizes, specs, compatibility"), ("FAQ on the page", "Answer buyer questions"),
+            ("Clear policies", "Shipping and returns in text"), ("Let AI crawlers in", "robots.txt and Cloudflare"),
+            ("Reviews and mentions", "What other sites say"), ("Agent programmes", "Agentic Commerce Protocol")]),
+    "amazon-ergo-open-weight-model": dict(
+        t="compare", title="Amazon Ergo: Bedrock or self-host?", rows=["Cost", "Setup", "Data location", "Fine-tuning", "Best for"], cols=[
+            ("Amazon Bedrock", ["$1 in / $3 out per 1M", "Minutes, pay per use", "AWS region you choose", "Limited", "Testing and most businesses"]),
+            ("Self-host", ["Your own GPUs", "626 GB+ in GPU memory", "Your own servers", "Full, with BF16 weights", "Strict data rules, high volume"])]),
     "malicious-ai-agent-skills-mcp-security": dict(
         t="grid", title="Install AI agent skills and MCP safely", cols=2, check=True, items=[
             ("Verify the publisher", "Original author, not a lookalike"), ("Read it first", "Scripts, downloads, executables"),

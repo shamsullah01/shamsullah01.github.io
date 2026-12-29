@@ -16,8 +16,8 @@ GUIDES = [
         "service": "seo-aeo-services",
         "steps": [
             ("Understand how search and AI answers work",
-             "Start with the terms and how AI assistants choose which sites to quote.",
-             ["what-is-aeo-answer-engine-optimization", "geo-vs-aeo-vs-seo", "how-to-show-up-in-google-ai-overviews"]),
+             "Start with the terms, how AI assistants choose which sites to quote, and how AI shopping agents pick products.",
+             ["what-is-aeo-answer-engine-optimization", "geo-vs-aeo-vs-seo", "how-to-show-up-in-google-ai-overviews", "ai-shopping-agents-agentic-commerce"]),
             ("Audit and fix the foundations",
              "Make sure Google can crawl and index the right version of every page, and set up the tools that show you what is happening.",
              ["what-is-an-seo-audit", "google-search-console-vs-google-analytics", "fix-search-console-canonical-cloudflare-404", "change-domain-without-losing-seo"]),
@@ -82,8 +82,8 @@ GUIDES = [
              "Hiring, outsourcing or building with AI tools, and how to vet a developer before you pay.",
              ["saas-startup-hire-outsource-or-ai", "hire-full-stack-developer-pakistan-checklist"]),
             ("Build faster with AI coding models",
-             "What the newest AI coding models from OpenAI and Anthropic do well, what they cost, and how to keep their code reviewable.",
-             ["gpt-6-3-astra-for-coding", "claude-opus-5-6-for-coding", "gemini-helium-for-business"]),
+             "What the newest AI coding models from OpenAI, Anthropic, Google and Amazon do well, what they cost, and how to keep their code reviewable.",
+             ["gpt-6-3-astra-for-coding", "claude-opus-5-6-for-coding", "gemini-helium-for-business", "amazon-ergo-open-weight-model"]),
         ],
         "faq": [
             ("Should I build my website on WordPress or custom code?", "WordPress suits simple sites you want to edit heavily yourself. Custom code suits sites that must be fast, rank well, or do something specific such as bookings, portals or a SaaS product."),
