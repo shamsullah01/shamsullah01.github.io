@@ -5030,4 +5030,4 @@ Sources:
 - Stripe Docs: Billing: https://docs.stripe.com/billing
 - GitHub Docs: GitHub Copilot: https://docs.github.com/en/copilot
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
