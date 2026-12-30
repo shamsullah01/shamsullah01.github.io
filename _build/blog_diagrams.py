@@ -303,6 +303,15 @@ DIAGRAMS = {
         t="compare", title="Amazon Ergo: Bedrock or self-host?", rows=["Cost", "Setup", "Data location", "Fine-tuning", "Best for"], cols=[
             ("Amazon Bedrock", ["$1 in / $3 out per 1M", "Minutes, pay per use", "AWS region you choose", "Limited", "Testing and most businesses"]),
             ("Self-host", ["Your own GPUs", "626 GB+ in GPU memory", "Your own servers", "Full, with BF16 weights", "Strict data rules, high volume"])]),
+    "google-ask-for-me-ai-calling-businesses": dict(
+        t="flow", title="How Google Ask for Me calls your business", items=[
+            ("Search", "\"pet groomers near me\""), ("Have AI check pricing", "Searcher describes the job"),
+            ("Google's AI calls", "Asks price and availability"), ("Summary", "Searcher sees who answered"),
+            ("Booking", "Clear, fast answers win")]),
+    "ai-agent-guardrails-aws-greenlight": dict(
+        t="compare", title="Prompt rules vs enforced guardrails", rows=["Where the rule lives", "Can the agent skip it?", "Prompt injection", "Audit trail", "Best for"], cols=[
+            ("Rules in the prompt", ["In the model's instructions", "Yes, sometimes", "Can override it", "Only if you add logs", "Tone and low-risk tasks"]),
+            ("Enforced guardrails", ["Gateway or tool code", "No, the call is blocked", "Blocked at the tool", "Every call checked", "Money, data, legal steps"])]),
     "malicious-ai-agent-skills-mcp-security": dict(
         t="grid", title="Install AI agent skills and MCP safely", cols=2, check=True, items=[
             ("Verify the publisher", "Original author, not a lookalike"), ("Read it first", "Scripts, downloads, executables"),

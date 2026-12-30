@@ -6,8 +6,34 @@
     <atom:link href="https://shamsullahbaig.valour.ai/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Straight answers on ranking on Google and in AI answers, AI chatbots and agents, and building web and mobile apps, by Shams Ullah Baig, Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0500</lastBuildDate>
     <image><url>https://shamsullahbaig.valour.ai/assets/og.jpg</url><title>Shams Ullah Baig</title><link>https://shamsullahbaig.valour.ai/blog/</link></image>
+    <item>
+      <title>AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules</title>
+      <link>https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI agents</category>
+      <category>AI security</category>
+      <category>AWS</category>
+      <category>AI</category>
+      <description>AI agent guardrails are rules enforced outside the AI model that decide which actions an agent may take, such as capping refunds or requiring approval before sending emails. AWS Greenlight, in preview since 1 December 2026, turns business procedures into formal rules, uses automated reasoning to prove no sequence of actions can break them, and enforces them at a gateway the agent cannot bypass.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/ai-agent-guardrails-aws-greenlight.jpg" type="image/jpeg" length="99613"/>
+    </item>
+    <item>
+      <title>Google Ask for Me: AI Is Calling Your Business. How to Be Ready</title>
+      <link>https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>AI agents</category>
+      <category>Local SEO</category>
+      <category>Google</category>
+      <category>AI</category>
+      <description>Google Ask for Me is a Google Search feature that phones local businesses on a searcher&#x27;s behalf to ask about prices and availability, then sends the searcher a summary. Invoca found it placed 80% of personal AI agent calls to businesses from September to December 2026. To win these calls, answer every call, give clear prices fast, keep your Google Business Profile accurate and publish prices on your website.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/google-ask-for-me-ai-calling-businesses.jpg" type="image/jpeg" length="69193"/>
+    </item>
     <item>
       <title>What Is Amazon Ergo? Amazon&#x27;s Open-Weight AI Model for Coding and Agents</title>
       <link>https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/</link>

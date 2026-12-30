@@ -44,6 +44,8 @@ ORDER = [
     "malicious-ai-agent-skills-mcp-security",
     "ai-shopping-agents-agentic-commerce",
     "amazon-ergo-open-weight-model",
+    "google-ask-for-me-ai-calling-businesses",
+    "ai-agent-guardrails-aws-greenlight",
 ]
 
 _DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "posts")

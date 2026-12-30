@@ -101,6 +101,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Blog (answers by Shams Ullah Baig)
 
+- [Google Ask for Me: AI Is Calling Your Business. How to Be Ready](https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/): Google's AI now phones local businesses to ask prices and availability for searchers. What Ask for Me is, new call data and 7 steps to win these AI calls.
+- [AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules](https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/): How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.
 - [AI Shopping Agents: How to Get Your Products Found and Recommended by AI](https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/): AI shopping agents now pick products for buyers. What Amazon's Instinct deal means, plus 8 steps to get your store picked by ChatGPT and Gemini.
 - [What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents](https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/): What is Amazon Ergo? Amazon's free 1.1T-parameter open-weight model for coding and agents: license, Bedrock pricing, benchmarks and self-hosting.
 - [GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/): What GPT-6.3 Astra (OpenAI's Astra 6 model) changes for coding and work: persistent mode, benchmarks, pricing, and a practical workflow for developers.

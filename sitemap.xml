@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shamsullahbaig.valour.ai/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/about/</loc>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/ai-agent-development/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/ai-chatbot-development/</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/guides/seo-aeo/</loc>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/guides/ai-agents-chatbots/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/guides/web-development-hiring/</loc>
@@ -210,6 +210,14 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>

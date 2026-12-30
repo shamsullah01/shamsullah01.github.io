@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agent Guardrails: AWS Greenlight and How to Use Them</title>
+<meta name="description" content="How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.">
+<meta name="author" content="Shams Ullah Baig">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#03070d">
+<link rel="canonical" href="https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/">
+<link rel="describedby" type="text/plain" title="LLM-friendly summary (llms.txt)" href="https://shamsullahbaig.valour.ai/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Shams Ullah Baig blog" href="https://shamsullahbaig.valour.ai/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Shams Ullah Baig">
+<meta property="og:title" content="AI Agent Guardrails: AWS Greenlight and How to Use Them">
+<meta property="og:description" content="How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.">
+<meta property="og:url" content="https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/">
+<meta property="og:image" content="https://shamsullahbaig.valour.ai/assets/blog/ai-agent-guardrails-aws-greenlight.jpg">
+<meta property="og:image:alt" content="An old padlock securing a green wooden door">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Agent Guardrails: AWS Greenlight and How to Use Them">
+<meta name="twitter:description" content="How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.">
+<meta name="twitter:image" content="https://shamsullahbaig.valour.ai/assets/blog/ai-agent-guardrails-aws-greenlight.jpg">
+<meta name="twitter:image:alt" content="An old padlock securing a green wooden door">
+<meta name="twitter:site" content="@Shamsullah999">
+<meta name="twitter:creator" content="@Shamsullah999">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=3">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=9">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/#post",
+      "headline": "AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules",
+      "name": "AI Agent Guardrails: AWS Greenlight and How to Use Them",
+      "description": "How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.",
+      "abstract": "AI agent guardrails are rules enforced outside the AI model that decide which actions an agent may take, such as capping refunds or requiring approval before sending emails. AWS Greenlight, in preview since 1 December 2026, turns business procedures into formal rules, uses automated reasoning to prove no sequence of actions can break them, and enforces them at a gateway the agent cannot bypass.",
+      "url": "https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/",
+      "mainEntityOfPage": "https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/ai-agent-guardrails-aws-greenlight.jpg",
+          "width": 960,
+          "height": 504,
+          "caption": "An old padlock securing a green wooden door",
+          "creditText": "Michal Jarmoluk / StockSnap",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "acquireLicensePage": "https://stocksnap.io/photo/padlock-lock-4YOS7QUWRV"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://shamsullahbaig.valour.ai/assets/blog/ai-agent-guardrails-aws-greenlight-diagram.svg",
+          "width": 960,
+          "height": 540,
+          "caption": "Prompt rules vs enforced guardrails",
+          "creator": {
+            "@id": "https://shamsullahbaig.valour.ai/#person"
+          },
+          "creditText": "Shams Ullah Baig"
+        }
+      ],
+      "datePublished": "2026-12-30T09:00:00+05:00",
+      "dateModified": "2026-12-30T12:41:14+05:00",
+      "inLanguage": "en",
+      "keywords": "AI agents, AI security, AWS, AI",
+      "articleSection": "AI agents",
+      "citation": [
+        "https://aws.amazon.com/greenlight/",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+        "https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html",
+        "https://futurumgroup.com/insights/aws-greenlight-checks-whether-agents-can-skip-required-steps/",
+        "https://www.my2cents.ai/deep-dive/aws-greenlight/"
+      ],
+      "wordCount": 970,
+      "author": {
+        "@id": "https://shamsullahbaig.valour.ai/#person",
+        "@type": "Person",
+        "name": "Shams Ullah Baig",
+        "url": "https://shamsullahbaig.valour.ai/about/",
+        "jobTitle": "Full-Stack Developer & AI Engineer",
+        "sameAs": [
+          "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/",
+          "https://github.com/shamsullah01",
+          "https://x.com/Shamsullah999"
+        ]
+      },
+      "publisher": {
+        "@id": "https://shamsullahbaig.valour.ai/#person"
+      },
+      "isPartOf": {
+        "@id": "https://shamsullahbaig.valour.ai/blog/#blog"
+      },
+      "about": {
+        "@id": "https://shamsullahbaig.valour.ai/ai-agent-development/#service"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are AI agent guardrails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rules enforced outside the AI model that control which actions an agent can take, in what order and up to what limits, such as refund caps or required approvals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is AWS Greenlight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An AWS automated reasoning service, in preview since 1 December 2026, that drafts rules for AI agents, mathematically checks that no sequence of actions breaks them, and enforces them at a gateway outside the agent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AWS Greenlight free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AWS did not publish a separate price for Greenlight at the preview launch. Check the AWS product page for current pricing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Greenlight be used with Claude Code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. AWS lists Kiro, Claude Code and Codex as tools you can use to work with Greenlight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not just tell the agent the rules in its prompt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Models follow instructions most of the time, not always. Long conversations, unusual requests or prompt injection can lead an agent to skip a rule, so important rules need enforcement in code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is automated reasoning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Using mathematical logic to prove that a system always follows a rule, by checking every possible case instead of testing a sample."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do small businesses need AI agent guardrails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, scaled to the risk. Every agent should have limited tools, hard limits in code, logs and human approval for risky actions. Formal verification matters most in finance, healthcare and other regulated work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build a secure AI agent for my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. See my AI agent development service."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shamsullahbaig.valour.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://shamsullahbaig.valour.ai/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules",
+          "item": "https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<meta property="article:published_time" content="2026-12-30T09:00:00+05:00">
+<meta property="article:author" content="https://shamsullahbaig.valour.ai/about/">
+</head>
+<body>
+<!--email_off-->
+<nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/hire-full-stack-developer/">Full-Stack</a></li>
+      <li><a href="/ai-agent-development/">AI Agents</a></li>
+      <li><a href="/blog/" class="active">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+  <section class="slide hero-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo-92.webp" alt="" width="46" height="46"></a>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page" style="margin:0;opacity:1">AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules</span></nav>
+    <div class="hero">
+    <span class="eyebrow">AI agents · AI security · AWS · AI</span>
+    <h1 class="title-font metal post-title">AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules</h1>
+    <p class="byline">By <a href="/about/" rel="author">Shams Ullah Baig</a>, Full-Stack Developer &amp; AI Engineer · <time datetime="2026-12-30">30 December 2026</time> · 4 min read</p>
+  </div>
+  </section>
+  <section class="slide body-slide">
+    <a class="logo" href="/" aria-label="Shams Ullah Baig, home"><img src="/assets/logo-92.webp" alt="" width="46" height="46"></a>
+
+  <div class="grid">
+    <article class="content">
+      <p class="summary"><strong>Short answer:</strong> AI agent guardrails are rules enforced outside the AI model that decide which actions an agent may take, such as capping refunds or requiring approval before sending emails. AWS Greenlight, in preview since 1 December 2026, turns business procedures into formal rules, uses automated reasoning to prove no sequence of actions can break them, and enforces them at a gateway the agent cannot bypass.</p>
+      <div class="takeaways"><strong>Key takeaways</strong><ul><li>Rules written only in an AI prompt can be skipped. Real guardrails check every action outside the model.</li><li>AWS Greenlight entered preview on 1 December 2026 as an automated reasoning service for AI agent rules.</li><li>An LLM drafts rules from your procedures; mathematical logic checks every combination and sequence of actions for a breach.</li><li>Rules are enforced in Amazon Bedrock AgentCore Gateway or Strands Box, outside the agent, and can be written from Kiro, Claude Code or Codex.</li><li>Any business can apply the same idea without AWS: limited tools, hard limits in code, approvals, logs and tests.</li></ul></div>
+      <figure class="post-photo"><picture><source srcset="/assets/blog/ai-agent-guardrails-aws-greenlight.webp" type="image/webp"><img src="/assets/blog/ai-agent-guardrails-aws-greenlight.jpg" alt="An old padlock securing a green wooden door" width="960" height="504" fetchpriority="high" decoding="async"></picture><figcaption>Photo: <a href="https://stocksnap.io/photo/padlock-lock-4YOS7QUWRV" rel="nofollow noopener" target="_blank">Michal Jarmoluk / StockSnap</a> (CC0)</figcaption></figure>
+      <nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-are-ai-agent-guardrails">What are AI agent guardrails?</a></li><li><a href="#why-are-prompt-instructions-not-enough">Why are prompt instructions not enough?</a></li><li><a href="#what-is-aws-greenlight">What is AWS Greenlight?</a></li><li><a href="#what-are-the-key-facts-about-aws-greenlight">What are the key facts about AWS Greenlight?</a></li><li><a href="#what-are-the-limits-of-aws-greenlight">What are the limits of AWS Greenlight?</a></li><li><a href="#how-do-you-add-guardrails-to-any-ai-agent-a-7-step-checklist">How do you add guardrails to any AI agent? A 7-step checklist</a></li><li><a href="#which-businesses-need-formal-agent-guardrails">Which businesses need formal agent guardrails?</a></li></ol></nav>
+      <h2 id="what-are-ai-agent-guardrails">What are AI agent guardrails?</h2>
+<p>An AI agent does not just answer questions; it takes actions through tools, such as issuing a refund, sending an email, updating a CRM record or running code. <strong>Guardrails</strong> are the rules that decide which of those actions are allowed, in what order and up to what limit.</p>
+<p>Examples of business rules an agent must follow:</p>
+<ul>
+<li>Never refund more than $200 without a manager's approval.</li>
+<li>Always verify the customer's identity before changing their account.</li>
+<li>Never email a customer about a loan before the required disclosure is sent.</li>
+<li>Only read files in the project folder, never delete them.</li>
+</ul>
+<p>If you are new to agents, start with my guides on <a href="/blog/ai-agent-vs-chatbot/">AI agents vs chatbots</a> and <a href="/blog/types-of-ai-agents/">the types of AI agents</a>.</p>
+
+<figure class="post-diagram"><a href="/assets/blog/ai-agent-guardrails-aws-greenlight-diagram.svg" target="_blank"><img src="/assets/blog/ai-agent-guardrails-aws-greenlight-diagram.svg" alt="Diagram: Prompt rules vs enforced guardrails. Rules in the prompt: In the model&#x27;s instructions, Yes, sometimes, Can override it, Only if you add logs, Tone and low-risk tasks; Enforced guardrails: Gateway or tool code, No, the call is blocked, Blocked at the tool, Every call checked, Money, data, legal steps." width="960" height="540" loading="lazy" decoding="async"></a><figcaption>Prompt rules vs enforced guardrails</figcaption></figure>
+
+<h2 id="why-are-prompt-instructions-not-enough">Why are prompt instructions not enough?</h2>
+<p>The easiest way to give an agent rules is to write them in its instructions: "never refund more than $200". AWS puts the problem plainly on its <a href="https://aws.amazon.com/greenlight/" rel="noopener" target="_blank">Greenlight page</a>: "Put them in a prompt, and your agent can still skip steps."</p>
+<p>Language models follow instructions most of the time, not all of the time. A long conversation, an unusual request or a <a href="/blog/malicious-ai-agent-skills-mcp-security/">prompt injection</a> hidden in an email or web page can lead the agent to break a rule. For anything involving money, personal data or legal steps, "most of the time" is not good enough. The rule has to be enforced by software the model cannot talk its way past.</p>
+
+<h2 id="what-is-aws-greenlight">What is AWS Greenlight?</h2>
+<p>AWS Greenlight is, in AWS's words, "a new automated reasoning service that keeps your agent within bounds and on task". It was <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/" rel="noopener" target="_blank">announced in preview on 1 December 2026</a>. It works in three stages:</p>
+<ol>
+<li><strong>Draft:</strong> an LLM drafts rules from your written procedures and from records of your agent's past actions (traces). You review them before they are turned on.</li>
+<li><strong>Verify:</strong> automated reasoning "uses mathematical logic to check every combination of those rules". According to the <a href="https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html" rel="noopener" target="_blank">user guide</a>, a solver searches every possible sequence of tool calls in a session for one that breaks a rule. Checks return Verified, Not verified or Inconclusive.</li>
+<li><strong>Enforce:</strong> rules run "outside your agent's harness", in Amazon Bedrock AgentCore Gateway or Strands Box, which check every tool call and block those that break a rule.</li>
+</ol>
+
+<h2 id="what-are-the-key-facts-about-aws-greenlight">What are the key facts about AWS Greenlight?</h2>
+<table>
+<thead>
+<tr><th>Fact</th><th>AWS Greenlight</th></tr>
+</thead>
+<tbody>
+<tr><td>Announced</td><td>1 December 2026, in preview</td></tr>
+<tr><td>Rule language</td><td>Dogwood, an open-source policy language that extends Cedar; rules can depend on earlier calls in a session</td></tr>
+<tr><td>Checks</td><td>Validation, simulation, analysis, property checks and test cases</td></tr>
+<tr><td>Enforcement</td><td>Amazon Bedrock AgentCore Gateway or Strands Box, outside the agent</td></tr>
+<tr><td>Developer tools</td><td>Kiro (as a power), Claude Code and Codex (as plugins)</td></tr>
+<tr><td>Preview regions</td><td>N. Virginia, Ohio, Oregon, Frankfurt, Ireland, Stockholm and Sydney</td></tr>
+<tr><td>Customers named by AWS</td><td>Accenture, ServiceNow, LoanLogics, Cloudsoft, Datadog</td></tr>
+<tr><td>Price</td><td>No separate price published at launch</td></tr>
+</tbody>
+</table>
+<p>LoanLogics, a mortgage technology company, told AWS that Greenlight "can verify that the agents working our loan files stay within the policies we set". Because Greenlight only writes and checks the rules while the gateway enforces them, the agent keeps working even if Greenlight itself is unavailable.</p>
+
+<h2 id="what-are-the-limits-of-aws-greenlight">What are the limits of AWS Greenlight?</h2>
+<ul>
+<li><strong>It enforces only what you write down.</strong> A proof shows the agent cannot break a rule, but a person must still confirm the rule says what the business means.</li>
+<li><strong>Some checks are Inconclusive.</strong> Not every rule set can be fully proven.</li>
+<li><strong>It is a preview:</strong> features and limits may change, and <a href="https://www.my2cents.ai/deep-dive/aws-greenlight/" rel="noopener" target="_blank">one hands-on review</a> reports limits on policy counts and history windows.</li>
+<li><strong>It fits AWS-based agents best.</strong> If your agent runs elsewhere, you need your own equivalent.</li>
+</ul>
+<p>Even so, the reviewer reported that a verify check caught a gap in a first-draft rule that a manual check had missed, which is exactly the point of automated reasoning.</p>
+
+<h2 id="how-do-you-add-guardrails-to-any-ai-agent-a-7-step-checklist">How do you add guardrails to any AI agent? A 7-step checklist</h2>
+<p>You do not need AWS to apply the same principles. This is the checklist I use on client agents:</p>
+<ol>
+<li><strong>Give the agent only the tools it needs.</strong> A support agent that only needs to read orders should not have a tool that edits them.</li>
+<li><strong>Put hard limits in code, not the prompt.</strong> The refund tool itself should reject anything over the limit, whatever the agent asks.</li>
+<li><strong>Enforce the order of steps.</strong> The "change account" tool should refuse unless identity was verified earlier in the session.</li>
+<li><strong>Require human approval</strong> for actions that are expensive, irreversible or sent to customers.</li>
+<li><strong>Use least-privilege credentials:</strong> scoped, short-lived API keys, never an admin account.</li>
+<li><strong>Log every tool call</strong> with inputs and results, so you can audit and replay what happened.</li>
+<li><strong>Test against your rules</strong> with tricky and malicious requests before launch, and again after every change to prompts, tools or models.</li>
+</ol>
+<p>The newest models are better at following rules, but every model vendor still recommends limits on what agents can do. See my notes on safe use in the posts about <a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6</a> and <a href="/blog/gemini-helium-for-business/">Gemini Helium</a>.</p>
+
+<h2 id="which-businesses-need-formal-agent-guardrails">Which businesses need formal agent guardrails?</h2>
+<p>Any business whose agent can move money, change customer records, send messages or touch regulated data: finance, lending, healthcare, insurance, e-commerce refunds and government services. For an internal assistant that only reads documents, simple tool limits and logs are usually enough. For an agent that acts on customers' accounts, formal rules enforced outside the model, whether through Greenlight or your own code, are worth the effort.</p>
+<p>If you want an AI agent built with these guardrails from day one, see my <a href="/ai-agent-development/">AI agent development service</a>.</p>
+      <h2 id="faq">Frequently asked questions</h2>
+      <details class="faq" open><summary><h3>What are AI agent guardrails?</h3></summary><p>Rules enforced outside the AI model that control which actions an agent can take, in what order and up to what limits, such as refund caps or required approvals.</p></details><details class="faq"><summary><h3>What is AWS Greenlight?</h3></summary><p>An AWS automated reasoning service, in preview since 1 December 2026, that drafts rules for AI agents, mathematically checks that no sequence of actions breaks them, and enforces them at a gateway outside the agent.</p></details><details class="faq"><summary><h3>Is AWS Greenlight free?</h3></summary><p>AWS did not publish a separate price for Greenlight at the preview launch. Check the AWS product page for current pricing.</p></details><details class="faq"><summary><h3>Can Greenlight be used with Claude Code?</h3></summary><p>Yes. AWS lists Kiro, Claude Code and Codex as tools you can use to work with Greenlight.</p></details><details class="faq"><summary><h3>Why not just tell the agent the rules in its prompt?</h3></summary><p>Models follow instructions most of the time, not always. Long conversations, unusual requests or prompt injection can lead an agent to skip a rule, so important rules need enforcement in code.</p></details><details class="faq"><summary><h3>What is automated reasoning?</h3></summary><p>Using mathematical logic to prove that a system always follows a rule, by checking every possible case instead of testing a sample.</p></details><details class="faq"><summary><h3>Do small businesses need AI agent guardrails?</h3></summary><p>Yes, scaled to the risk. Every agent should have limited tools, hard limits in code, logs and human approval for risky actions. Formal verification matters most in finance, healthcare and other regulated work.</p></details><details class="faq"><summary><h3>Can you build a secure AI agent for my business?</h3></summary><p>Yes. See my <a href="/ai-agent-development/">AI agent development service</a>.</p></details>
+      <h2 id="sources">Sources and further reading</h2><ul class="sources"><li><a href="https://aws.amazon.com/greenlight/" rel="noopener" target="_blank">AWS: AWS Greenlight product page</a></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/" rel="noopener" target="_blank">AWS What&#x27;s New: AWS Greenlight is now available in preview (1 December 2026)</a></li><li><a href="https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html" rel="noopener" target="_blank">AWS Greenlight user guide: What is Greenlight?</a></li><li><a href="https://futurumgroup.com/insights/aws-greenlight-checks-whether-agents-can-skip-required-steps/" rel="noopener" target="_blank">Futurum: AWS Greenlight checks whether agents can skip required steps</a></li><li><a href="https://www.my2cents.ai/deep-dive/aws-greenlight/" rel="noopener" target="_blank">my2cents.ai: AWS Greenlight, first impressions from the preview</a></li></ul>
+      <p>Need help with this? See my <a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a> service, or <a href="/#contact">get in touch</a>.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>About the author</h2>
+        <p><a href="/about/">Shams Ullah Baig</a> is a Full-Stack Developer and AI Engineer in Islamabad, Pakistan, with 3+ years building production web apps, AI agents and SEO/AEO-ready sites, including the <a href="/projects/dts-gilgit-baltistan-tourism-portal/">Gilgit-Baltistan tourism portal</a> and <a href="/projects/exploria-pakistan-tour-operator-website/">Exploria.pk</a>. B.S. Computer Science, SZABIST.</p>
+        <p class="author-links"><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://github.com/shamsullah01" rel="me noopener" target="_blank">GitHub</a> · <a href="/about/">Full profile</a></p>
+        <a class="btn primary" href="mailto:shamsullahbaig999@gmail.com">Email me</a>
+      </div>
+      <div class="box">
+        <h2>Related service</h2>
+        <p><a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a></p>
+      </div>
+      <div class="box"><h2>Part of a guide</h2><p><a href="/guides/ai-agents-chatbots/">The AI Agents &amp; Chatbots Guide for Businesses</a></p><p class="author-links">Read the articles in order, from basics to results.</p></div>
+      <div class="box">
+        <h2>Related articles</h2>
+        <ul class="links"><li><a href="/blog/google-ask-for-me-ai-calling-businesses/">Google Ask for Me: AI Is Calling Your Business. How to Be Ready</a></li><li><a href="/blog/malicious-ai-agent-skills-mcp-security/">Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely</a></li><li><a href="/blog/types-of-ai-agents/">What Are the Types of AI Agents? 5 Classic Types and the Ones Businesses Use</a></li></ul>
+      </div>
+    </aside>
+  </div>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <div>
+      <h2>Shams Ullah Baig</h2>
+      <p>Full-Stack Developer &amp; AI Engineer in Islamabad, Pakistan. Available for remote, freelance and full-time work.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+<li><a href="/hire-full-stack-developer/">Full-Stack Web Development</a></li><li><a href="/web-developer-islamabad/">Web Developer in Islamabad &amp; Rawalpindi</a></li><li><a href="/custom-web-application-development/">Custom Web Application &amp; SaaS Development</a></li><li><a href="/hire-react-nextjs-developer/">React, Next.js &amp; Node.js Development</a></li><li><a href="/ai-agent-development/">AI Agent &amp; Chatbot Development</a></li><li><a href="/ai-chatbot-development/">AI Chatbot Development &amp; ChatGPT Integration</a></li><li><a href="/tourism-website-development/">Tourism Websites &amp; AI Agents for Tour Operators</a></li><li><a href="/mobile-app-development/">Android &amp; iOS App Development</a></li><li><a href="/seo-aeo-services/">SEO &amp; AEO: Rank on Google and in AI Answers</a></li>
+        <li><a href="/about/">About Shams Ullah Baig</a></li>
+        <li><a href="/blog/">Blog: SEO, AEO, AI &amp; web development</a></li>
+        <li><a href="/guides/seo-aeo/">SEO &amp; AEO Guide</a></li>
+        <li><a href="/guides/ai-agents-chatbots/">AI Agents &amp; Chatbots Guide for Businesses</a></li>
+        <li><a href="/guides/web-development-hiring/">Website &amp; App Development Guide</a></li>
+
+      </ul>
+    </div>
+    <div>
+      <h2>Projects</h2>
+      <ul><li><a href="/projects/levelupskills-ai-learning-platform/">LevelUp</a></li><li><a href="/projects/ismaili-books-digital-library/">Ismaili Books</a></li><li><a href="/projects/exploria-pakistan-tour-operator-website/">Exploria</a></li><li><a href="/projects/agentra-ai-agents/">Agentra</a></li><li><a href="/projects/dts-gilgit-baltistan-tourism-portal/">DTS GB</a></li><li><a href="/projects/promis-product-management-system/">PROMIS</a></li><li><a href="/projects/ims-ai-enterprise-platform/">IMS</a></li><li><a href="/projects/uxl-pos-point-of-sale/">UXL POS</a></li><li><a href="/projects/elham-asia-tour-operator-website/">Elham Asia</a></li><li><a href="/projects/evraah-ev-charger-locator/">EVRAAH</a></li></ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:shamsullahbaig999@gmail.com">shamsullahbaig999@gmail.com</a></li>
+        <li><a href="https://wa.me/923179292371" target="_blank" rel="noopener">WhatsApp +92 317 929 2371</a></li>
+        <li><a href="https://www.linkedin.com/in/shams-ullah-baig-8312a018b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/shamsullah01" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/Shamsullah999" target="_blank" rel="noopener">X (Twitter)</a></li>
+        <li><a href="https://www.instagram.com/shams_ullah01/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© SHAMS ULLAH BAIG · FULL-STACK DEVELOPER &amp; AI ENGINEER · ISLAMABAD</p>
+</footer>
+<script src="/assets/mail.js?v=1" defer></script>
+<!--/email_off-->
+</body>
+</html>

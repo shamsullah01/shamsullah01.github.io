@@ -55,8 +55,11 @@ GUIDES = [
              "How agents answer travellers and capture enquiries for tour operators, step by step.",
              ["ai-agents-for-tour-operators"]),
             ("Keep your agents secure",
-             "Skills, MCP servers and tools give agents real access, so install them carefully and limit what they can reach.",
-             ["malicious-ai-agent-skills-mcp-security"]),
+             "Skills, MCP servers and tools give agents real access, so install them carefully, limit what they can reach and enforce your rules outside the model.",
+             ["malicious-ai-agent-skills-mcp-security", "ai-agent-guardrails-aws-greenlight"]),
+            ("Get ready for customers' AI agents",
+             "Customers now send AI agents to call and compare businesses for them. Make sure yours answers well.",
+             ["google-ask-for-me-ai-calling-businesses"]),
         ],
         "faq": [
             ("Should my business start with a chatbot or an AI agent?", "Usually a chatbot. It answers the most common questions quickly and shows you what customers ask; then you add actions such as bookings one at a time."),

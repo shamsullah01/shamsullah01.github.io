@@ -101,6 +101,8 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Blog (answers by Shams Ullah Baig)
 
+- [Google Ask for Me: AI Is Calling Your Business. How to Be Ready](https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/): Google's AI now phones local businesses to ask prices and availability for searchers. What Ask for Me is, new call data and 7 steps to win these AI calls.
+- [AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules](https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/): How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.
 - [AI Shopping Agents: How to Get Your Products Found and Recommended by AI](https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/): AI shopping agents now pick products for buyers. What Amazon's Instinct deal means, plus 8 steps to get your store picked by ChatGPT and Gemini.
 - [What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents](https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/): What is Amazon Ergo? Amazon's free 1.1T-parameter open-weight model for coding and agents: license, Bedrock pricing, benchmarks and self-hosting.
 - [GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It](https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/): What GPT-6.3 Astra (OpenAI's Astra 6 model) changes for coding and work: persistent mode, benchmarks, pricing, and a practical workflow for developers.
@@ -1168,8 +1170,11 @@ Step 2: Build one on your own documents. The practical setup: collect your conte
 - How Do You Add an AI Chatbot Trained on Your Own Documents?: https://shamsullahbaig.valour.ai/blog/add-ai-chatbot-trained-on-your-documents/
 Step 3: See it in a real industry. How agents answer travellers and capture enquiries for tour operators, step by step.
 - AI Agents for Tour Operators: How to Answer Travellers 24/7: https://shamsullahbaig.valour.ai/blog/ai-agents-for-tour-operators/
-Step 4: Keep your agents secure. Skills, MCP servers and tools give agents real access, so install them carefully and limit what they can reach.
+Step 4: Keep your agents secure. Skills, MCP servers and tools give agents real access, so install them carefully, limit what they can reach and enforce your rules outside the model.
 - Fake AI Agent Skills and MCP Servers: What Happened, and How to Install Them Safely: https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/
+- AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules: https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/
+Step 5: Get ready for customers' AI agents. Customers now send AI agents to call and compare businesses for them. Make sure yours answers well.
+- Google Ask for Me: AI Is Calling Your Business. How to Be Ready: https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/
 
 ## Guide: The Website & App Development Guide: Choose, Build and Hire
 URL: https://shamsullahbaig.valour.ai/guides/web-development-hiring/
@@ -1188,6 +1193,225 @@ Step 3: Build faster with AI coding models. What the newest AI coding models fro
 - Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/
 - What Is Gemini Helium? Google's Fast AI Model for Coding Agents and Business Work: https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/
 - What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents: https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/
+
+## Article: Google Ask for Me: AI Is Calling Your Business. How to Be Ready
+URL: https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/
+By Shams Ullah Baig · 2026-12-30
+
+Short answer: Google Ask for Me is a Google Search feature that phones local businesses on a searcher's behalf to ask about prices and availability, then sends the searcher a summary. Invoca found it placed 80% of personal AI agent calls to businesses from September to December 2026. To win these calls, answer every call, give clear prices fast, keep your Google Business Profile accurate and publish prices on your website.
+
+Key takeaways:
+- Ask for Me lets a Google searcher tap 'Have AI check pricing', and Google's AI calls local businesses to ask about price and availability.
+- Invoca's study of about 3,800 AI agent calls (1 September to 1 December 2026) found Google placed 80% of them and Meta's Muse 19%.
+- Calls from personal AI agents grew 158% from January to November 2026, but are still rare: about 1.3 per 10,000 inbound calls.
+- Google's calls are short, a median of 1 minute 18 seconds, and the top question is 'how much do you charge?'.
+- Businesses that answer quickly with a clear price get into the summary; missed calls and vague answers do not.
+
+### What is Google Ask for Me?
+
+Ask for Me is an AI calling feature in Google Search. When someone searches for a local service, for example "pet groomers near me", Google can show an option to "Have AI check pricing". The searcher answers a few questions about what they need, and Google's AI then phones local businesses, asks about price and availability, and sends the searcher a summary of the answers.
+Google first tested it in Search Labs and announced the wider rollout in July 2025. According to PPC Land's coverage, it reached all US Search users except those in a handful of states. The calls identify themselves: Google's agent introduces itself as "an automated service from Google".
+For a business, this means some of your phone calls are no longer from a customer. They are from an AI comparing you with your competitors, and its summary decides who the customer calls back.
+
+### How many businesses get AI agent calls? The Invoca study
+
+On 15 December 2026, call-tracking company Invoca published an analysis of about 3,800 calls from personal AI agents, placed between 1 September and 1 December 2026. PPC Land reports the sample came from 29 million inbound calls.
+
+Finding | Google Ask for Me | Meta Muse
+
+Share of AI agent calls | 80% | 19%
+
+Median call length | 1 min 18 s | 3 min 46 s
+
+Median agent speaking turns | 3 | 10
+
+How it introduces itself | "An automated service from Google" | Says it is "transcribing our call"; says it is an AI only if asked
+
+Other key numbers:
+
+- Growth: calls from personal AI agents rose 158% between January and November 2026.
+- Still small: about 1.3 in every 10,000 inbound calls came from an AI agent.
+- Industries: home and business services saw the most (3.9 per 10,000 calls), then legal (2.9) and automotive (0.9).
+- Questions: Google's agent most often asks "how much do you charge?", then "what is your availability?", then "do you sell…?".
+
+The Muse figures are Invoca's attribution; Meta has not confirmed it.
+
+### Why do AI calls matter for a local business?
+
+The share is small today, but it is growing fast, and every one of these calls is a buyer comparing prices right now. A person might call back if you miss them. An AI agent calling several businesses will simply report that you did not answer, and move on.
+Invoca has also reported, in an earlier study, that 26% of calls to businesses went unanswered and 49% of answered calls gave no price. Those are exactly the two failures that drop you out of an AI summary.
+
+### How do you get chosen when Google's AI calls you? 7 steps
+
+- Answer every call. Use call forwarding, a receptionist service or an AI voice agent for busy times and after hours. A missed AI call is a lost comparison.
+- Have a price ready. Prepare a short script with starting prices or ranges for your top services, such as "a full groom for a medium dog is from $60". "It depends, come in" loses to a clear number.
+- Answer availability in one sentence: "We have openings Thursday and Friday afternoon."
+- Train staff not to hang up on an automated caller. It is a real customer's request.
+- Keep your Google Business Profile accurate: phone number, hours, services and categories. Google can only call and compare you if it finds you. Google says businesses manage these calls in their Business Profile settings, so check that option is set the way you want.
+- Publish prices on your website. A clear pricing page, ideally with FAQ and structured data, helps Google and other AI assistants answer price questions without calling at all.
+- Track AI calls separately. Note when callers are automated, and if you use call tracking, tag these calls so you can see how many you get and how many book.
+
+### Should you use an AI voice agent to answer AI calls?
+
+Invoca recommends it, and it makes sense for businesses that miss many calls. An AI voice agent can answer instantly at any hour, give your standard prices and availability from your own information, and pass complex or high-value calls to a person. It also handles human callers the same way, so it is useful even before AI calls become common.
+The rules for a good voice agent are the same as for a chatbot: answer only from your own approved information, say when it does not know, and hand over to a person for bookings or complaints it cannot handle. My guide to building an AI assistant trained on your documents explains the approach, and my tour operator example shows how it works in one industry.
+
+### How does this connect to AI shopping and AI search?
+
+Ask for Me is part of a bigger shift: AI agents doing the searching and comparing for customers. Online, AI shopping agents read product data. In search, AI Overviews quote web pages. On the phone, Ask for Me calls you. In every case, the businesses that give clear, fast, consistent answers get recommended.
+If you want an AI voice agent or chatbot that answers your customers, and their AI agents, around the clock, see my AI agent development service.
+
+### FAQ
+Q: What is Google Ask for Me?
+A: A Google Search feature that calls local businesses for a searcher to ask about prices and availability, then sends the searcher a summary. It appears as a 'Have AI check pricing' option on some local searches.
+
+Q: Is Google calling my business with AI?
+A: It may be, if you are a US local business in a supported category such as home services or pet care. Google's agent introduces itself as an automated service from Google.
+
+Q: What does Google Ask for Me ask businesses?
+A: Mostly price and availability. Invoca found its most common questions were 'how much do you charge?', 'what is your availability?' and 'do you sell…?'.
+
+Q: How long are Google Ask for Me calls?
+A: Short. Invoca measured a median of 1 minute 18 seconds and 3 speaking turns by the agent.
+
+Q: Can I stop Google from calling my business?
+A: Google says businesses can manage AI calls in their Google Business Profile settings. Opting out may mean you are left out of the price comparison the searcher receives.
+
+Q: How many calls come from AI agents?
+A: Still few: about 1.3 per 10,000 inbound calls in Invoca's data, but up 158% from January to November 2026.
+
+Q: Should I use an AI voice agent to answer calls?
+A: It helps if you miss calls or get many price questions. A voice agent can answer instantly with your standard prices and pass complex calls to a person.
+
+Q: Can you build an AI voice agent for my business?
+A: Yes. See my AI agent development service.
+
+Sources:
+- Invoca: Meta Muse vs Google Ask for Me, insights from 3,800 calls (15 December 2026): https://www.invoca.com/blog/personal-ai-agent-calls-study
+- PPC Land: Google's Ask for Me placed 80% of AI agent calls to businesses: https://ppc.land/googles-ask-for-me-placed-80-of-ai-agent-calls-to-businesses-invoca-finds/
+- PPC Land: Google Search calls small businesses for customers automatically: https://ppc.land/google-search-calls-small-businesses-for-customers-automatically/
+- Google: Deep Search and business calling in Google Search: https://blog.google/products/search/deep-search-business-calling-google-search/
+- Google Business Profile Help: About automated calls and texts from Google to your business: https://support.google.com/business/answer/16190256
+
+## Article: AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules
+URL: https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/
+By Shams Ullah Baig · 2026-12-30
+
+Short answer: AI agent guardrails are rules enforced outside the AI model that decide which actions an agent may take, such as capping refunds or requiring approval before sending emails. AWS Greenlight, in preview since 1 December 2026, turns business procedures into formal rules, uses automated reasoning to prove no sequence of actions can break them, and enforces them at a gateway the agent cannot bypass.
+
+Key takeaways:
+- Rules written only in an AI prompt can be skipped. Real guardrails check every action outside the model.
+- AWS Greenlight entered preview on 1 December 2026 as an automated reasoning service for AI agent rules.
+- An LLM drafts rules from your procedures; mathematical logic checks every combination and sequence of actions for a breach.
+- Rules are enforced in Amazon Bedrock AgentCore Gateway or Strands Box, outside the agent, and can be written from Kiro, Claude Code or Codex.
+- Any business can apply the same idea without AWS: limited tools, hard limits in code, approvals, logs and tests.
+
+### What are AI agent guardrails?
+
+An AI agent does not just answer questions; it takes actions through tools, such as issuing a refund, sending an email, updating a CRM record or running code. Guardrails are the rules that decide which of those actions are allowed, in what order and up to what limit.
+Examples of business rules an agent must follow:
+
+- Never refund more than $200 without a manager's approval.
+- Always verify the customer's identity before changing their account.
+- Never email a customer about a loan before the required disclosure is sent.
+- Only read files in the project folder, never delete them.
+
+If you are new to agents, start with my guides on AI agents vs chatbots and the types of AI agents.
+
+### Why are prompt instructions not enough?
+
+The easiest way to give an agent rules is to write them in its instructions: "never refund more than $200". AWS puts the problem plainly on its Greenlight page: "Put them in a prompt, and your agent can still skip steps."
+Language models follow instructions most of the time, not all of the time. A long conversation, an unusual request or a prompt injection hidden in an email or web page can lead the agent to break a rule. For anything involving money, personal data or legal steps, "most of the time" is not good enough. The rule has to be enforced by software the model cannot talk its way past.
+
+### What is AWS Greenlight?
+
+AWS Greenlight is, in AWS's words, "a new automated reasoning service that keeps your agent within bounds and on task". It was announced in preview on 1 December 2026. It works in three stages:
+
+- Draft: an LLM drafts rules from your written procedures and from records of your agent's past actions (traces). You review them before they are turned on.
+- Verify: automated reasoning "uses mathematical logic to check every combination of those rules". According to the user guide, a solver searches every possible sequence of tool calls in a session for one that breaks a rule. Checks return Verified, Not verified or Inconclusive.
+- Enforce: rules run "outside your agent's harness", in Amazon Bedrock AgentCore Gateway or Strands Box, which check every tool call and block those that break a rule.
+
+### What are the key facts about AWS Greenlight?
+
+Fact | AWS Greenlight
+
+Announced | 1 December 2026, in preview
+
+Rule language | Dogwood, an open-source policy language that extends Cedar; rules can depend on earlier calls in a session
+
+Checks | Validation, simulation, analysis, property checks and test cases
+
+Enforcement | Amazon Bedrock AgentCore Gateway or Strands Box, outside the agent
+
+Developer tools | Kiro (as a power), Claude Code and Codex (as plugins)
+
+Preview regions | N. Virginia, Ohio, Oregon, Frankfurt, Ireland, Stockholm and Sydney
+
+Customers named by AWS | Accenture, ServiceNow, LoanLogics, Cloudsoft, Datadog
+
+Price | No separate price published at launch
+
+LoanLogics, a mortgage technology company, told AWS that Greenlight "can verify that the agents working our loan files stay within the policies we set". Because Greenlight only writes and checks the rules while the gateway enforces them, the agent keeps working even if Greenlight itself is unavailable.
+
+### What are the limits of AWS Greenlight?
+
+- It enforces only what you write down. A proof shows the agent cannot break a rule, but a person must still confirm the rule says what the business means.
+- Some checks are Inconclusive. Not every rule set can be fully proven.
+- It is a preview: features and limits may change, and one hands-on review reports limits on policy counts and history windows.
+- It fits AWS-based agents best. If your agent runs elsewhere, you need your own equivalent.
+
+Even so, the reviewer reported that a verify check caught a gap in a first-draft rule that a manual check had missed, which is exactly the point of automated reasoning.
+
+### How do you add guardrails to any AI agent? A 7-step checklist
+
+You do not need AWS to apply the same principles. This is the checklist I use on client agents:
+
+- Give the agent only the tools it needs. A support agent that only needs to read orders should not have a tool that edits them.
+- Put hard limits in code, not the prompt. The refund tool itself should reject anything over the limit, whatever the agent asks.
+- Enforce the order of steps. The "change account" tool should refuse unless identity was verified earlier in the session.
+- Require human approval for actions that are expensive, irreversible or sent to customers.
+- Use least-privilege credentials: scoped, short-lived API keys, never an admin account.
+- Log every tool call with inputs and results, so you can audit and replay what happened.
+- Test against your rules with tricky and malicious requests before launch, and again after every change to prompts, tools or models.
+
+The newest models are better at following rules, but every model vendor still recommends limits on what agents can do. See my notes on safe use in the posts about Claude Opus 5.6 and Gemini Helium.
+
+### Which businesses need formal agent guardrails?
+
+Any business whose agent can move money, change customer records, send messages or touch regulated data: finance, lending, healthcare, insurance, e-commerce refunds and government services. For an internal assistant that only reads documents, simple tool limits and logs are usually enough. For an agent that acts on customers' accounts, formal rules enforced outside the model, whether through Greenlight or your own code, are worth the effort.
+If you want an AI agent built with these guardrails from day one, see my AI agent development service.
+
+### FAQ
+Q: What are AI agent guardrails?
+A: Rules enforced outside the AI model that control which actions an agent can take, in what order and up to what limits, such as refund caps or required approvals.
+
+Q: What is AWS Greenlight?
+A: An AWS automated reasoning service, in preview since 1 December 2026, that drafts rules for AI agents, mathematically checks that no sequence of actions breaks them, and enforces them at a gateway outside the agent.
+
+Q: Is AWS Greenlight free?
+A: AWS did not publish a separate price for Greenlight at the preview launch. Check the AWS product page for current pricing.
+
+Q: Can Greenlight be used with Claude Code?
+A: Yes. AWS lists Kiro, Claude Code and Codex as tools you can use to work with Greenlight.
+
+Q: Why not just tell the agent the rules in its prompt?
+A: Models follow instructions most of the time, not always. Long conversations, unusual requests or prompt injection can lead an agent to skip a rule, so important rules need enforcement in code.
+
+Q: What is automated reasoning?
+A: Using mathematical logic to prove that a system always follows a rule, by checking every possible case instead of testing a sample.
+
+Q: Do small businesses need AI agent guardrails?
+A: Yes, scaled to the risk. Every agent should have limited tools, hard limits in code, logs and human approval for risky actions. Formal verification matters most in finance, healthcare and other regulated work.
+
+Q: Can you build a secure AI agent for my business?
+A: Yes. See my AI agent development service.
+
+Sources:
+- AWS: AWS Greenlight product page: https://aws.amazon.com/greenlight/
+- AWS What's New: AWS Greenlight is now available in preview (1 December 2026): https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/
+- AWS Greenlight user guide: What is Greenlight?: https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html
+- Futurum: AWS Greenlight checks whether agents can skip required steps: https://futurumgroup.com/insights/aws-greenlight-checks-whether-agents-can-skip-required-steps/
+- my2cents.ai: AWS Greenlight, first impressions from the preview: https://www.my2cents.ai/deep-dive/aws-greenlight/
 
 ## Article: AI Shopping Agents: How to Get Your Products Found and Recommended by AI
 URL: https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/
@@ -2150,7 +2374,7 @@ Removing a skill from a marketplace does not remove it from machines where it wa
 ### What does this mean for businesses using AI agents?
 
 Skills and MCP servers are now a software supply chain, like npm packages or WordPress plugins, and need the same controls. For a business, that means a short approved list of skills and MCP servers, one person responsible for reviewing new ones, developers working with least-privilege credentials, and agents that touch customer data running in separate, monitored environments.
-The same thinking applies to customer-facing agents. When I build an AI agent or document chatbot, it gets only the tools and data it needs, every action is logged, and anything hard to undo needs approval. For more on how agents choose and use tools, see types of AI agents.
+The same thinking applies to customer-facing agents. When I build an AI agent or document chatbot, it gets only the tools and data it needs, every action is logged, and anything hard to undo needs approval. For more on how agents choose and use tools, see types of AI agents, and for enforcing business rules outside the model, see AI agent guardrails.
 
 ### FAQ
 Q: What is a malicious AI agent skill?
@@ -3787,7 +4011,7 @@ By then they have often messaged three other operators. The questions themselves
 - How fit do I need to be, and how high does the trek go?
 - What is included in the price, and are there fixed group departures?
 
-Your team answers these dozens of times a week. An AI agent can answer them in seconds, at any hour, using your own content, and leave your staff free for custom quotes and logistics.
+Your team answers these dozens of times a week. An AI agent can answer them in seconds, at any hour, using your own content, and leave your staff free for custom quotes and logistics. Customers' own AI assistants are starting to call businesses too; see Google Ask for Me.
 
 ### What can an AI agent do for a tour company?
 

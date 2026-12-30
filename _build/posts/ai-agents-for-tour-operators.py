@@ -25,7 +25,7 @@ POST = {
 <li>How fit do I need to be, and how high does the trek go?</li>
 <li>What is included in the price, and are there fixed group departures?</li>
 </ul>
-<p>Your team answers these dozens of times a week. An AI agent can answer them in seconds, at any hour, using your own content, and leave your staff free for custom quotes and logistics.</p>
+<p>Your team answers these dozens of times a week. An AI agent can answer them in seconds, at any hour, using your own content, and leave your staff free for custom quotes and logistics. Customers' own AI assistants are starting to call businesses too; see <a href="/blog/google-ask-for-me-ai-calling-businesses/">Google Ask for Me</a>.</p>
 
 <h2>What can an AI agent do for a tour company?</h2>
 <p>An AI agent can answer questions, recommend trips, collect booking details and route the conversation to the right person. Unlike a simple FAQ bot, it can also take actions, such as saving a lead to your CRM or checking a departure list.</p>
