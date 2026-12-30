@@ -1937,7 +1937,7 @@ Key takeaways:
 
 Gemini Helium is a Google AI model built for speed, efficiency and high-volume tasks. Google DeepMind announced it on 18 December 2026, describing it as suited to "high-volume workloads, parallel subagents, and complex everyday tasks". It succeeds Gemini Hydrogen, which launched about a month earlier, at the same price.
 Helium is not Google's biggest model. In Google's lineup, larger models such as Gemini Neon handle hard planning, and Helium does the fast, repeated work underneath. That makes it interesting for businesses, because most real AI workloads are many small tasks, not one huge one.
-This is the third post in my series on December's AI models, after GPT-6.3 Astra and Claude Opus 5.6.
+This is the third post in my series on December's AI models, after GPT-6.3 Astra and Claude Opus 5.6. For a free, open-weight alternative you can run on your own servers, see Amazon Ergo.
 
 ### What are the key facts about Gemini Helium?
 
@@ -2219,7 +2219,7 @@ Microsoft Copilot | Bing, Edge, Windows | Inline citations
 
 Claude and Gemini | Chat apps with web search | Citations or a brand mention
 
-Not every mention comes with a link. Sometimes the assistant simply names your business, and the user searches for you afterwards. That is still a win, and it is one reason AEO results are harder to measure than rankings.
+Not every mention comes with a link. Sometimes the assistant simply names your business, and the user searches for you afterwards. That is still a win, and it is one reason AEO results are harder to measure than rankings. For online stores, AI shopping agents are a new kind of answer engine; see how to get your products found by AI shopping agents.
 
 ### How do answer engines decide which sources to cite?
 
@@ -2694,6 +2694,7 @@ It can be, if you use the providers' API (business) services rather than consume
 - Keep internal documents in a separate index, behind login, if staff also use the bot.
 - Store keys on the server, never in the website's JavaScript.
 - Log conversations for review, and do not ask customers for data you do not need.
+- If data must never leave your own servers, an open-weight model such as Amazon Ergo can run on your own infrastructure.
 
 ### Can I add this chatbot to my existing website?
 
@@ -3170,7 +3171,7 @@ The guide's main points:
 - Eligibility: a page must be indexed and eligible to be shown with a snippet. Indexing and serving are never guaranteed.
 - Content: create unique, "non-commodity" content with a first-hand point of view, keep it accurate and up to date, and organize it with clear headings.
 - Technical: keep pages crawlable, follow JavaScript SEO practices, provide a good page experience on every device, and reduce duplicate content.
-- Local and ecommerce: Google Business Profile and Merchant Center data can feed product and local business information into AI responses.
+- Local and ecommerce: Google Business Profile and Merchant Center data can feed product and local business information into AI responses. My guide to AI shopping agents covers product data in detail.
 - "AEO" and "GEO": Google treats these as SEO and points readers to its guidance on evaluating third-party SEO advice.
 
 ### Which AI Overview "hacks" can you ignore?
@@ -3326,7 +3327,7 @@ Fewer than a few years ago. Google has narrowed several rich result types, so ad
 - FAQ rich results: since August 2023, Google shows them only for well-known, authoritative government and health websites. Most businesses will not get the expandable FAQ in results. FAQPage markup is still valid and still describes your questions clearly.
 - How-to rich results: deprecated in the same change.
 - Review stars on your own business: Google does not show star ratings for reviews a LocalBusiness or Organization publishes about itself on its own site.
-- Still available: logo and business details through Organization and LocalBusiness, site names through WebSite, breadcrumbs, product snippets and merchant listings, events and articles, subject to each feature's guidelines.
+- Still available: logo and business details through Organization and LocalBusiness, site names through WebSite, breadcrumbs, product snippets and merchant listings, events and articles, subject to each feature's guidelines. For online stores, Product markup also feeds AI shopping assistants; see how to get your products found by AI shopping agents.
 
 Google's structured data search gallery lists the features currently supported. Check it before building markup for a specific rich result.
 
@@ -5284,4 +5285,4 @@ Sources:
 - Stripe Docs: Billing: https://docs.stripe.com/billing
 - GitHub Docs: GitHub Copilot: https://docs.github.com/en/copilot
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30

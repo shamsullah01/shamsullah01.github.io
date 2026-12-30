@@ -28,7 +28,6 @@ LINKEDIN = "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/"
 GITHUB = "https://github.com/shamsullah01"
 X_URL = "https://x.com/Shamsullah999"
 INSTAGRAM = "https://www.instagram.com/shams_ullah01/"
-CLUTCH = "https://clutch.co/profile/shams-ullah-baig"
 
 # --------------------------------------------------------------------------------------
 # Projects. Keep claims factual: only what the CV states or the live site shows.
@@ -1309,7 +1308,7 @@ def about_page():
                 "alumniOf": {"@type": "CollegeOrUniversity", "name": "SZABIST University, Islamabad"},
                 "address": {"@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK"},
                 "knowsLanguage": ["English", "Urdu", "Shina"],
-                "sameAs": [GITHUB, LINKEDIN, X_URL, INSTAGRAM, CLUTCH],
+                "sameAs": [GITHUB, LINKEDIN, X_URL, INSTAGRAM],
             },
             {
                 "@type": "FAQPage",
@@ -1390,7 +1389,6 @@ def about_page():
           <a href="{LINKEDIN}" target="_blank" rel="noopener me"><span>LinkedIn</span></a>
           <a href="{X_URL}" target="_blank" rel="noopener me"><span>X</span></a>
           <a href="{INSTAGRAM}" target="_blank" rel="noopener me"><span>Instagram</span></a>
-          <a href="{CLUTCH}" target="_blank" rel="noopener me"><span>Clutch</span></a>
         </div>
       </div>
       <div class="box">
@@ -1555,7 +1553,7 @@ def post_page(x):
                 **({"citation": [u for _, u in x["sources"]]} if x.get("sources") else {}),
                 "wordCount": len(strip_tags(x["answer"] + x["body"]).split()),
                 "author": {"@id": PERSON_ID, "@type": "Person", "name": "Shams Ullah Baig", "url": f"{SITE}/about/",
-                           "jobTitle": "Full-Stack Developer & AI Engineer", "sameAs": [LINKEDIN, GITHUB, X_URL, CLUTCH]},
+                           "jobTitle": "Full-Stack Developer & AI Engineer", "sameAs": [LINKEDIN, GITHUB, X_URL]},
                 "publisher": {"@id": PERSON_ID},
                 "isPartOf": {"@id": f"{SITE}/blog/#blog"},
                 "about": {"@id": f"{SITE}/{svc['slug']}/#service"},

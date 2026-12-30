@@ -18,7 +18,7 @@ POST = {
 <h2>What is Gemini Helium?</h2>
 <p>Gemini Helium is a Google AI model built for speed, efficiency and high-volume tasks. Google DeepMind <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" rel="noopener" target="_blank">announced it on 18 December 2026</a>, describing it as suited to "high-volume workloads, parallel subagents, and complex everyday tasks". It succeeds Gemini Hydrogen, which launched about a month earlier, at the same price.</p>
 <p>Helium is not Google's biggest model. In Google's lineup, larger models such as Gemini Neon handle hard planning, and Helium does the fast, repeated work underneath. That makes it interesting for businesses, because most real AI workloads are many small tasks, not one huge one.</p>
-<p>This is the third post in my series on December's AI models, after <a href="/blog/gpt-6-3-astra-for-coding/">GPT-6.3 Astra</a> and <a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6</a>.</p>
+<p>This is the third post in my series on December's AI models, after <a href="/blog/gpt-6-3-astra-for-coding/">GPT-6.3 Astra</a> and <a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6</a>. For a free, open-weight alternative you can run on your own servers, see <a href="/blog/amazon-ergo-open-weight-model/">Amazon Ergo</a>.</p>
 
 <h2>What are the key facts about Gemini Helium?</h2>
 <table>

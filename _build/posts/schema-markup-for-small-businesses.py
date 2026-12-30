@@ -52,7 +52,7 @@ POST = {
 <li><strong>FAQ rich results:</strong> since August 2023, Google shows them only for well-known, authoritative government and health websites. Most businesses will not get the expandable FAQ in results. FAQPage markup is still valid and still describes your questions clearly.</li>
 <li><strong>How-to rich results:</strong> deprecated in the same change.</li>
 <li><strong>Review stars on your own business:</strong> Google does not show star ratings for reviews a LocalBusiness or Organization publishes about itself on its own site.</li>
-<li><strong>Still available:</strong> logo and business details through Organization and LocalBusiness, site names through WebSite, breadcrumbs, product snippets and merchant listings, events and articles, subject to each feature's guidelines.</li>
+<li><strong>Still available:</strong> logo and business details through Organization and LocalBusiness, site names through WebSite, breadcrumbs, product snippets and merchant listings, events and articles, subject to each feature's guidelines. For online stores, Product markup also feeds AI shopping assistants; see <a href="/blog/ai-shopping-agents-agentic-commerce/">how to get your products found by AI shopping agents</a>.</li>
 </ul>
 <p>Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/search-gallery" rel="noopener" target="_blank">structured data search gallery</a> lists the features currently supported. Check it before building markup for a specific rich result.</p>
 

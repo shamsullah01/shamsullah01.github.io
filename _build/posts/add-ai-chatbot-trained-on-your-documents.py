@@ -95,6 +95,7 @@ POST = {
 <li>Keep internal documents in a separate index, behind login, if staff also use the bot.</li>
 <li>Store keys on the server, never in the website's JavaScript.</li>
 <li>Log conversations for review, and do not ask customers for data you do not need.</li>
+<li>If data must never leave your own servers, an open-weight model such as <a href="/blog/amazon-ergo-open-weight-model/">Amazon Ergo</a> can run on your own infrastructure.</li>
 </ul>
 
 <h2>Can I add this chatbot to my existing website?</h2>

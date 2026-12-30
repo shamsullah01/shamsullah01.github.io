@@ -28,7 +28,7 @@ POST = {
 <li><strong>Eligibility:</strong> a page must be indexed and eligible to be shown with a snippet. Indexing and serving are never guaranteed.</li>
 <li><strong>Content:</strong> create unique, "non-commodity" content with a first-hand point of view, keep it accurate and up to date, and organize it with clear headings.</li>
 <li><strong>Technical:</strong> keep pages crawlable, follow JavaScript SEO practices, provide a good page experience on every device, and reduce duplicate content.</li>
-<li><strong>Local and ecommerce:</strong> Google Business Profile and Merchant Center data can feed product and local business information into AI responses.</li>
+<li><strong>Local and ecommerce:</strong> Google Business Profile and Merchant Center data can feed product and local business information into AI responses. My guide to <a href="/blog/ai-shopping-agents-agentic-commerce/">AI shopping agents</a> covers product data in detail.</li>
 <li><strong>"AEO" and "GEO":</strong> Google treats these as SEO and points readers to its guidance on evaluating third-party SEO advice.</li>
 </ul>
 

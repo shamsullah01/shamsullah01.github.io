@@ -33,7 +33,7 @@ POST = {
 <tr><td>Claude and Gemini</td><td>Chat apps with web search</td><td>Citations or a brand mention</td></tr>
 </tbody>
 </table>
-<p>Not every mention comes with a link. Sometimes the assistant simply names your business, and the user searches for you afterwards. That is still a win, and it is one reason AEO results are harder to measure than rankings.</p>
+<p>Not every mention comes with a link. Sometimes the assistant simply names your business, and the user searches for you afterwards. That is still a win, and it is one reason AEO results are harder to measure than rankings. For online stores, AI shopping agents are a new kind of answer engine; see <a href="/blog/ai-shopping-agents-agentic-commerce/">how to get your products found by AI shopping agents</a>.</p>
 
 <h2>How do answer engines decide which sources to cite?</h2>
 <p>Answer engines retrieve a small set of pages, then build an answer from the passages that match the question most directly. No vendor publishes its exact ranking method, but the documented behaviour of their crawlers and search features shows a consistent pipeline.</p>
