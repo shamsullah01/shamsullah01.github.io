@@ -81,7 +81,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
 - [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
-- [Claude Skills Directory](https://shamsullahbaig.valour.ai/claude-skills/): tested Claude skills for website design, React/Next.js, testing, SEO/AEO and copywriting, with GitHub links, licences and install commands
+- [Claude Skills Collections](https://shamsullahbaig.valour.ai/claude-skills/): 179 tested Claude skills in 27 collections (web design, video editing, marketing, writing, coding, graphics, animation, social media, research, productivity, documents, data, SEO/AEO, advertising, sales, product, business, e-commerce, n8n, careers, learning, finance, legal, support, academic, PR, Claude setup) with GitHub links, licences and install commands
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
@@ -1133,47 +1133,338 @@ Results:
 - Live at evraah.com
 - Covers 69 stations across 12 cities
 
-## Claude skills directory
+## Claude skills collections
 URL: https://shamsullahbaig.valour.ai/claude-skills/
 Checked: 1 January 2027
 
-### Website design and UI skills
-These skills change how Claude designs pages: layout, typography, colour and the details that stop a site looking like every other AI-generated template.
-- frontend-design (https://github.com/anthropics/skills/tree/main/skills/frontend-design, Anthropic (see repo)): Gives Claude a clear visual direction before it writes UI code: an aesthetic, a type pairing and layout choices that do not read as default templates. Best for: New landing pages, portfolios and redesigns where the site has to look distinctive. Install: /plugin marketplace add anthropics/skills
-- UI UX Pro Max (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill, MIT): A searchable design knowledge base inside Claude: UI styles, colour palettes, font pairings, chart types and UX rules for web and mobile stacks. Best for: Picking a style and palette for a new product, or when you are not a designer yourself. Install: /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
-- Taste Skill (design-taste-frontend) (https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill, MIT): Gives coding agents art direction: it chooses a design direction, works from reference images and checks the result in a browser instead of guessing. Best for: Front ends that need a strong, opinionated look rather than safe defaults. Install: npx skills add Leonxlnx/taste-skill --skill design-taste-frontend
-- Impeccable (https://github.com/pbakaus/impeccable, Apache-2.0): A design vocabulary for your agent: commands to polish, make bolder, critique and audit an interface, plus a detector that flags generic “AI slop” UI patterns. Best for: Reviewing and tightening a UI that already works but looks unfinished. Install: npx impeccable install
+### Web Design
+Skills that change how Claude designs pages: layout, typography, colour and the details that stop a site looking like every other AI-generated template.
+- frontend-design (https://github.com/anthropics/skills/tree/main/skills/frontend-design, Anthropic (see repo)): Gives Claude a clear visual direction before it writes UI code: an aesthetic, a type pairing and layout choices that do not read as default templates. Best for: New landing pages, portfolios and redesigns that have to look distinctive. Install: /plugin marketplace add anthropics/skills
+- UI UX Pro Max (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill, MIT): A searchable design knowledge base inside Claude: UI styles, colour palettes, font pairings, chart types and UX rules for web and mobile stacks. Best for: Picking a style and palette when you are not a designer yourself. Install: /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
+- Taste Skill (https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill, MIT): Gives coding agents art direction: it chooses a design direction, works from reference images and checks the result in a browser instead of guessing. Best for: Front ends that need a strong, opinionated look rather than safe defaults. Install: npx skills add Leonxlnx/taste-skill --skill design-taste-frontend
+- Impeccable (https://github.com/pbakaus/impeccable, Apache-2.0): A design vocabulary for your agent: commands to polish, make bolder, critique and audit an interface, plus a detector that flags generic “AI slop” UI. Best for: Reviewing and tightening a UI that works but looks unfinished. Install: npx impeccable install
 - web-design-guidelines (https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines, See repo): Reviews UI code against Vercel's Web Interface Guidelines: accessibility, focus states, forms, motion and layout details. Best for: A final accessibility and UX check before launch. Install: npx skills add vercel-labs/agent-skills
-- theme-factory (https://github.com/anthropics/skills/tree/main/skills/theme-factory, Anthropic (see repo)): Applies one of 10 ready colour-and-font themes, or a new generated one, to HTML pages, slides and documents. Best for: Quick, consistent styling for landing pages, reports and pitch decks. Install: /plugin marketplace add anthropics/skills
-- canvas-design (https://github.com/anthropics/skills/tree/main/skills/canvas-design, Anthropic (see repo)): Creates original posters, banners and static visuals as PNG or PDF from a written design philosophy. Best for: Hero images, social graphics and one-off visual pieces. Install: /plugin marketplace add anthropics/skills
+- theme-factory (https://github.com/anthropics/skills/tree/main/skills/theme-factory, Anthropic (see repo)): Applies one of 10 ready colour-and-font themes, or a newly generated one, to HTML pages, slides and documents. Best for: Quick, consistent styling for landing pages and reports. Install: /plugin marketplace add anthropics/skills
+- accessibility-review (https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/accessibility-review, Apache-2.0): Audits a design or page for accessibility problems such as contrast, keyboard access and screen-reader labels, with fixes. Best for: Making a site usable for everyone and meeting WCAG. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install design@knowledge-work-plugins
+- design-critique (https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/design-critique, Apache-2.0): Gives structured design feedback on hierarchy, consistency and usability, the way a senior designer would in a review. Best for: Getting honest feedback on mockups before building them. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install design@knowledge-work-plugins
 
-### Building and testing web apps
-Skills that make Claude write faster, cleaner React and Next.js code and then prove it works in a real browser.
-- web-artifacts-builder (https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder, Anthropic (see repo)): Builds multi-component web apps with React, Tailwind CSS and shadcn/ui, with state and routing, bundled into a single HTML file. Best for: Interactive prototypes, calculators and internal tools. Install: /plugin marketplace add anthropics/skills
-- react-best-practices (https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices, See repo): Vercel Engineering's React and Next.js performance rules: data fetching, bundle size, rendering and re-render fixes. Best for: Writing or refactoring React and Next.js code that has to be fast. Install: npx skills add vercel-labs/agent-skills
-- webapp-testing (https://github.com/anthropics/skills/tree/main/skills/webapp-testing, Anthropic (see repo)): Lets Claude drive a local web app with Playwright: click through flows, take screenshots and read browser logs to find bugs. Best for: Checking forms, checkouts and booking flows before every release. Install: /plugin marketplace add anthropics/skills
-- Superpowers (https://github.com/obra/superpowers/tree/main/skills, MIT): A full development method as skills: brainstorming, written plans, test-driven development, systematic debugging and code review before completion. Best for: Larger features where you want Claude to plan and test, not just type code. Install: /plugin install superpowers@claude-plugins-official
-- Matt Pocock's skills (https://github.com/mattpocock/skills/tree/main/skills, MIT): Engineering skills from TypeScript educator Matt Pocock, taken from his own agent setup: domain modelling, planning and productivity workflows. Best for: TypeScript projects and developers who want a tested personal workflow. Install: npx skills@latest add mattpocock/skills
+### Video Editing
+Make and edit videos with code: captions, renders, FFmpeg processing and scripts, driven by Claude.
+- Remotion best practices (https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices, Remotion licence (see repo)): The official Remotion skill set: create videos in React, with separate skills for captions, rendering, media and maps. Best for: Programmatic videos, product demos and social clips made in code. Install: npx skills add remotion-dev/skills
+- remotion-captions (https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions, Remotion licence (see repo)): Adds and styles captions in Remotion videos, including word-by-word subtitle effects. Best for: Captioned short-form videos for Reels, TikTok and Shorts. Install: npx skills add remotion-dev/skills
+- remotion-render (https://github.com/remotion-dev/skills/tree/main/skills/remotion-render, Remotion licence (see repo)): Exports a Remotion project as a video, audio file or still image with the right render settings. Best for: Rendering finished videos locally or on a server. Install: npx skills add remotion-dev/skills
+- ffmpeg (https://github.com/digitalsamba/agent-video-toolkit/tree/main/.claude/skills/ffmpeg, MIT): Uses FFmpeg for format conversion, resizing, compression, trimming and audio extraction. Best for: Everyday video processing without a video editor. Install: git clone https://github.com/digitalsamba/agent-video-toolkit.git
+- video-story (https://github.com/digitalsamba/agent-video-toolkit/tree/main/.claude/skills/video-story, MIT): Turns an idea into a script and storyboard and checks the story holds together before anything is animated. Best for: Planning explainer and marketing videos. Install: git clone https://github.com/digitalsamba/agent-video-toolkit.git
+- moviepy (https://github.com/digitalsamba/agent-video-toolkit/tree/main/.claude/skills/moviepy, MIT): Python video composition with moviepy: overlay text, combine clips and assemble a final edit. Best for: Automated edits and text overlays on generated footage. Install: git clone https://github.com/digitalsamba/agent-video-toolkit.git
+- video (marketing) (https://github.com/coreyhaines31/marketingskills/tree/main/skills/video, MIT): Helps choose between screen recording, AI avatar, generated or templated video, then plan and script it. Best for: Deciding how to make a marketing video on a budget. Install: npx skills add coreyhaines31/marketingskills --skill video
+- youtube-transcript (https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript, MIT): Downloads the transcript of a YouTube video so Claude can summarise, quote or repurpose it. Best for: Turning videos into blog posts, notes and clips. Install: npx skills add michalparkola/tapestry-skills --skill youtube-transcript
 
-### SEO and AEO skills
-Skills that audit a site for Google and for AI answer engines such as ChatGPT, Perplexity and Google AI Overviews.
-- Claude SEO (https://github.com/AgriciDaniel/claude-seo, MIT): A large SEO toolkit: 30 sub-skills and 20 sub-agents for technical SEO, E-E-A-T, schema, Core Web Vitals, local SEO, sitemaps and GEO for AI search. Best for: A deep, whole-site SEO audit with a prioritised plan. Install: /plugin marketplace add AgriciDaniel/claude-seo
-- seo-audit (https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit, MIT): Diagnoses SEO problems: indexing, canonicals, redirects, titles, Core Web Vitals and why traffic dropped or a page will not rank. Best for: When someone says “our SEO is bad” and you need to know where to start. Install: npx skills add coreyhaines31/marketingskills --skill seo-audit
-- ai-seo (https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo, MIT): Works on getting cited in AI answers: which content gets cited, why AI picks a competitor, llms.txt and agent-readable pages. Best for: Answer engine optimisation (AEO) and GEO work. Install: npx skills add coreyhaines31/marketingskills --skill ai-seo
+### Marketing
+Plan, launch and grow: strategy, campaigns, email sequences and the psychology behind what makes people buy.
+- marketing-plan (https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-plan, MIT): Builds a full marketing or go-to-market plan and puts the work in a sensible order. Best for: Starting marketing for a new product or client. Install: npx skills add coreyhaines31/marketingskills --skill marketing-plan
+- content-strategy (https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy, MIT): Plans what to write and in what order, with topic clusters tied to what customers actually search for. Best for: Blogs that bring in customers, not just visits. Install: npx skills add coreyhaines31/marketingskills --skill content-strategy
+- campaign-plan (https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/campaign-plan, Apache-2.0): Creates a campaign brief with objectives, audience, messaging, channels, a content calendar and success metrics. Best for: Launch and seasonal campaigns. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install marketing@knowledge-work-plugins
+- email-sequence (https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/email-sequence, Apache-2.0): Designs and drafts multi-email sequences with copy, timing, branching and exit rules. Best for: Welcome, nurture and re-engagement emails. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install marketing@knowledge-work-plugins
+- launch (https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch, MIT): Plans a product or feature launch: readiness, timing, Product Hunt, betas and announcements. Best for: Getting noticed on launch day. Install: npx skills add coreyhaines31/marketingskills --skill launch
+- lead-magnets (https://github.com/coreyhaines31/marketingskills/tree/main/skills/lead-magnets, MIT): Plans lead magnets such as checklists and templates and decides how much to ask for in return. Best for: Growing an email list. Install: npx skills add coreyhaines31/marketingskills --skill lead-magnets
+- marketing-psychology (https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology, MIT): Applies buyer psychology to marketing and checks whether a persuasion tactic is honest. Best for: Pricing pages, offers and persuasive copy. Install: npx skills add coreyhaines31/marketingskills --skill marketing-psychology
+- cro (https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro, MIT): Conversion rate optimisation: finds why a page or form is not converting and what to change first. Best for: Pages with traffic but few leads. Install: npx skills add coreyhaines31/marketingskills --skill cro
+
+### Writing
+Skills for writing and editing: copy, documents, blog posts and interface text.
+- copywriting (https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting, MIT): Writes or rewrites homepage, landing and pricing copy and refuses claims you cannot support. Best for: Headlines, service pages and calls to action. Install: npx skills add coreyhaines31/marketingskills --skill copywriting
+- copy-editing (https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing, MIT): Edits, tightens and proofreads existing copy without rewriting it from scratch. Best for: Polishing drafts before they go live. Install: npx skills add coreyhaines31/marketingskills --skill copy-editing
+- doc-coauthoring (https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring, Anthropic (see repo)): A structured workflow for co-writing documents, proposals, specs and decision docs with Claude. Best for: Long documents that need a clear structure. Install: /plugin marketplace add anthropics/skills
+- draft-content (https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content, Apache-2.0): Drafts blog posts, social posts, newsletters, landing pages, press releases and case studies in the right format for each channel. Best for: First drafts across many channels. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install marketing@knowledge-work-plugins
+- content-research-writer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/content-research-writer, See repo): Researches a topic, adds citations, improves hooks and gives section-by-section feedback while you write. Best for: Well-sourced articles and guides. Install: npx skills add ComposioHQ/awesome-claude-skills --skill content-research-writer
+- ux-copy (https://github.com/anthropics/knowledge-work-plugins/tree/main/design/skills/ux-copy, Apache-2.0): Writes and reviews microcopy: buttons, error messages, empty states and calls to action. Best for: Clear interface text in apps and forms. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install design@knowledge-work-plugins
+
+### Coding
+Skills that make Claude plan, write, test and review code like a careful senior developer.
+- Superpowers (https://github.com/obra/superpowers/tree/main/skills, MIT): A full development method as skills: brainstorming, written plans, test-driven development, debugging and review before completion. Best for: Larger features where Claude should plan and test, not just type code. Install: /plugin install superpowers@claude-plugins-official
+- systematic-debugging (https://github.com/obra/superpowers/tree/main/skills/systematic-debugging, MIT): Makes Claude find the root cause of a bug before proposing a fix, instead of guessing. Best for: Stubborn bugs and failing tests. Install: /plugin install superpowers@claude-plugins-official
+- Matt Pocock's skills (https://github.com/mattpocock/skills/tree/main/skills, MIT): Engineering skills from TypeScript educator Matt Pocock's own setup: domain modelling, planning and productivity workflows. Best for: TypeScript projects and a tested personal workflow. Install: npx skills@latest add mattpocock/skills
+- react-best-practices (https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices, See repo): Vercel Engineering's React and Next.js performance rules: data fetching, bundle size, rendering and re-renders. Best for: Fast React and Next.js code. Install: npx skills add vercel-labs/agent-skills
+- web-artifacts-builder (https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder, Anthropic (see repo)): Builds multi-component web apps with React, Tailwind CSS and shadcn/ui, bundled into one HTML file. Best for: Interactive prototypes, calculators and internal tools. Install: /plugin marketplace add anthropics/skills
+- webapp-testing (https://github.com/anthropics/skills/tree/main/skills/webapp-testing, Anthropic (see repo)): Drives a local web app with Playwright: clicks through flows, takes screenshots and reads browser logs. Best for: Testing forms, checkouts and booking flows. Install: /plugin marketplace add anthropics/skills
+- Playwright skill (https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill, MIT): General-purpose browser automation: Claude writes and runs Playwright scripts to test and check web pages. Best for: End-to-end checks on any website. Install: npx skills add lackeyjb/playwright-skill --skill playwright-skill
+- code-review (https://github.com/anthropics/knowledge-work-plugins/tree/main/engineering/skills/code-review, Apache-2.0): Reviews a diff or pull request for security, performance and correctness problems. Best for: A second pair of eyes before merging. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install engineering@knowledge-work-plugins
+- system-design (https://github.com/anthropics/knowledge-work-plugins/tree/main/engineering/skills/system-design, Apache-2.0): Designs services and architectures, with trade-offs, data flow and scaling choices explained. Best for: Planning a new app or SaaS back end. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install engineering@knowledge-work-plugins
+
+### Graphics
+Posters, banners, infographics, images and brand visuals.
+- canvas-design (https://github.com/anthropics/skills/tree/main/skills/canvas-design, Anthropic (see repo)): Creates original posters, banners and static visuals as PNG or PDF from a written design philosophy. Best for: Hero images, social graphics and one-off pieces. Install: /plugin marketplace add anthropics/skills
+- image (marketing) (https://github.com/coreyhaines31/marketingskills/tree/main/skills/image, MIT): Plans, generates or edits marketing images and chooses whether to generate, design or photograph them. Best for: Blog headers, ads and social images. Install: npx skills add coreyhaines31/marketingskills --skill image
+- infographics (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/infographics, MIT): Creates and reviews infographics for statistics, timelines, comparisons and processes. Best for: Turning data and reports into visuals. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill infographics
+- imagen (https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen, Apache-2.0): Generates images with Google Gemini's image model: mockups, icons and illustrations. Best for: Quick visual assets and UI mockups. Install: npx skills add sanjay3290/ai-skills --skill imagen
+- image-enhancer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/image-enhancer, See repo): Improves screenshots and images: sharper, clearer and higher resolution for presentations and docs. Best for: Clean screenshots for documentation and slides. Install: npx skills add ComposioHQ/awesome-claude-skills --skill image-enhancer
+- canva-creator (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/canva-creator, Apache-2.0): Turns an approved content brief into a posting calendar and Canva designs for social channels. Best for: Small businesses running social media in Canva. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- brand-guidelines (https://github.com/anthropics/skills/tree/main/skills/brand-guidelines, Anthropic (see repo)): An example brand skill that applies fixed brand colours and typography to everything Claude makes. Copy its pattern for your brand. Best for: Keeping every page and document on-brand. Install: /plugin marketplace add anthropics/skills
+
+### Animation
+Motion for the web and video: animated GIFs, generative art, page transitions and 3D.
+- algorithmic-art (https://github.com/anthropics/skills/tree/main/skills/algorithmic-art, Anthropic (see repo)): Creates generative art with p5.js, seeded randomness and adjustable parameters. Best for: Animated backgrounds and creative coding. Install: /plugin marketplace add anthropics/skills
+- slack-gif-creator (https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator, Anthropic (see repo)): Creates animated GIFs sized and validated for Slack, with simple animation building blocks. Best for: Fun team GIFs and reaction animations. Install: /plugin marketplace add anthropics/skills
+- react-view-transitions (https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions, See repo): Implements smooth page and element animations with React's View Transition API. Best for: Polished, app-like navigation on websites. Install: npx skills add vercel-labs/agent-skills
+- remotion-create (https://github.com/remotion-dev/skills/tree/main/skills/remotion-create, Remotion licence (see repo)): Starts a new Remotion project so you can animate text, charts and scenes in React. Best for: Animated explainers and motion graphics. Install: npx skills add remotion-dev/skills
+- blender (https://github.com/digitalsamba/agent-video-toolkit/tree/main/.claude/skills/blender, MIT): Builds 3D scenes, product shots and character animation from a shot list and renders them in Blender. Best for: 3D product visuals and short films. Install: git clone https://github.com/digitalsamba/agent-video-toolkit.git
+
+### Social Media
+What to post, where and how often, plus communities and creators.
+- social (https://github.com/coreyhaines31/marketingskills/tree/main/skills/social, MIT): Plans organic content for LinkedIn, X, Instagram, TikTok and Facebook and picks the right format for each. Best for: Deciding what to post this week. Install: npx skills add coreyhaines31/marketingskills --skill social
+- social-content-engine (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/social-content-engine, Apache-2.0): Runs an ongoing content operation: a rolling posting calendar that learns from what performs. Best for: Owners who want social media on autopilot. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- twitter-algorithm-optimizer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/twitter-algorithm-optimizer, See repo): Rewrites posts for reach using insights from X's open-source ranking algorithm. Best for: Posts on X that get seen. Install: npx skills add ComposioHQ/awesome-claude-skills --skill twitter-algorithm-optimizer
+- community-marketing (https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing, MIT): Builds and grows an online community and decides where to host it and how to keep members active. Best for: Discord, Slack and Facebook groups. Install: npx skills add coreyhaines31/marketingskills --skill community-marketing
+- influencer-marketing (https://github.com/coreyhaines31/marketingskills/tree/main/skills/influencer-marketing, MIT): Plans creator and influencer partnerships: who fits, what to pay and which rights to buy. Best for: Working with creators on a budget. Install: npx skills add coreyhaines31/marketingskills --skill influencer-marketing
+
+### Research
+Find, read and combine information from the web, documents and customers.
+- knowledge-synthesis (https://github.com/anthropics/knowledge-work-plugins/tree/main/enterprise-search/skills/knowledge-synthesis, Apache-2.0): Combines results from many sources into one clear answer with sources and conflicts noted. Best for: Answering questions across documents and tools. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install enterprise-search@knowledge-work-plugins
+- search-strategy (https://github.com/anthropics/knowledge-work-plugins/tree/main/enterprise-search/skills/search-strategy, Apache-2.0): Breaks a question into targeted searches across each source, then runs them in order. Best for: Research that needs more than one search. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install enterprise-search@knowledge-work-plugins
+- customer-research (https://github.com/coreyhaines31/marketingskills/tree/main/skills/customer-research, MIT): Runs and analyses customer research and says what you can safely conclude from quotes and reviews. Best for: Understanding what customers really want. Install: npx skills add coreyhaines31/marketingskills --skill customer-research
+- competitor-profiling (https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling, MIT): Builds dated competitor profiles: pricing, claims and what they are doing now. Best for: Keeping track of competitors. Install: npx skills add coreyhaines31/marketingskills --skill competitor-profiling
+- deep-research (https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research, Apache-2.0): Runs multi-step research with Google's Gemini Deep Research agent for market and literature reviews. Best for: Long research reports. Install: npx skills add sanjay3290/ai-skills --skill deep-research
+- article-extractor (https://github.com/michalparkola/tapestry-skills/tree/main/article-extractor, MIT): Pulls clean article text from a web page and saves it for reading or analysis. Best for: Collecting sources without clutter. Install: npx skills add michalparkola/tapestry-skills --skill article-extractor
+- market-research-reports (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/market-research-reports, MIT): Builds market research reports and market sizing with every number traced to its source. Best for: Business plans and investor decks. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill market-research-reports
+
+### Productivity
+Tasks, memory, files, inbox and meetings, handled with less effort.
+- task-management (https://github.com/anthropics/knowledge-work-plugins/tree/main/productivity/skills/task-management, Apache-2.0): Keeps a simple shared TASKS.md so Claude can add, complete and report on your tasks. Best for: A lightweight to-do list inside Claude. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install productivity@knowledge-work-plugins
+- memory-management (https://github.com/anthropics/knowledge-work-plugins/tree/main/productivity/skills/memory-management, Apache-2.0): Gives Claude a two-level memory of your people, projects and shorthand so you explain less. Best for: Using Claude daily at work. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install productivity@knowledge-work-plugins
+- inbox-manager (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/inbox-manager, Apache-2.0): Turns a full inbox into a short ranked list of what needs you, with drafts for the rest. Best for: Owners drowning in email. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- file-organizer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/file-organizer, See repo): Organises files and folders, finds duplicates and suggests a cleaner structure. Best for: Cleaning up downloads and shared drives. Install: npx skills add ComposioHQ/awesome-claude-skills --skill file-organizer
+- invoice-organizer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/invoice-organizer, See repo): Reads messy invoices and receipts, extracts the key details and renames and files them for tax time. Best for: Freelancers and small businesses. Install: npx skills add ComposioHQ/awesome-claude-skills --skill invoice-organizer
+- meeting-insights-analyzer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/meeting-insights-analyzer, See repo): Analyses meeting transcripts for speaking time, filler words, conflict avoidance and clear next steps. Best for: Improving how you run and speak in meetings. Install: npx skills add ComposioHQ/awesome-claude-skills --skill meeting-insights-analyzer
+
+### Documents, PowerPoint & Excel
+Create and edit Word files, PDFs, slide decks and spreadsheets.
+- pptx (PowerPoint) (https://github.com/anthropics/skills/tree/main/skills/pptx, Anthropic (see repo)): Creates, reads and edits PowerPoint decks: layouts, templates, notes and charts. Best for: Pitch decks and client presentations. Install: /plugin install document-skills@anthropic-agent-skills
+- xlsx (Excel) (https://github.com/anthropics/skills/tree/main/skills/xlsx, Anthropic (see repo)): Creates and edits spreadsheets with formulas, formatting, charts and data clean-up. Best for: Reports, budgets and trackers. Install: /plugin install document-skills@anthropic-agent-skills
+- docx (Word) (https://github.com/anthropics/skills/tree/main/skills/docx, Anthropic (see repo)): Creates and edits Word documents, including tracked changes, comments and templates. Best for: Proposals, contracts and reports. Install: /plugin install document-skills@anthropic-agent-skills
+- pdf (https://github.com/anthropics/skills/tree/main/skills/pdf, Anthropic (see repo)): Reads, extracts tables from, merges, splits and fills PDF files. Best for: Working with forms, invoices and scanned documents. Install: /plugin install document-skills@anthropic-agent-skills
+- ppt-template-creator (https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/ppt-template-creator, Apache-2.0): Turns your company's PowerPoint template into a reusable skill so every new deck matches it. Best for: Teams with a house slide style. Install: /plugin marketplace add anthropics/financial-services
+/plugin install financial-analysis@claude-for-financial-services
+- clean-data-xls (https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/clean-data-xls, Apache-2.0): Cleans messy spreadsheet data: whitespace, casing, numbers stored as text and duplicates. Best for: Preparing exported data for analysis. Install: /plugin marketplace add anthropics/financial-services
+/plugin install financial-analysis@claude-for-financial-services
+
+### Data
+SQL, dashboards, charts and statistics.
+- sql-queries (https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/sql-queries, Apache-2.0): Writes correct, fast SQL for PostgreSQL, BigQuery, Snowflake and other databases. Best for: Reports and analysis straight from your database. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install data@knowledge-work-plugins
+- build-dashboard (https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/build-dashboard, Apache-2.0): Builds an interactive HTML dashboard with KPI cards, charts, filters and tables. Best for: Sharing numbers with a team or client. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install data@knowledge-work-plugins
+- data-visualization (https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/data-visualization, Apache-2.0): Creates charts with matplotlib, seaborn or plotly and picks the right chart type for the data. Best for: Clear charts for reports. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install data@knowledge-work-plugins
+- statistical-analysis (https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/statistical-analysis, Apache-2.0): Applies descriptive statistics, trends, outlier detection and hypothesis tests. Best for: Knowing whether a change is real. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install data@knowledge-work-plugins
+- explore-data (https://github.com/anthropics/knowledge-work-plugins/tree/main/data/skills/explore-data, Apache-2.0): Profiles a new dataset: shape, quality, missing values and patterns. Best for: The first look at any new table or file. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install data@knowledge-work-plugins
+- CSV Data Summarizer (https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill, No licence stated): Analyses a CSV file with pandas and returns summary statistics and quick charts. Best for: Fast insight from exported data. Install: npx skills add coffeefuelbump/csv-data-summarizer-claude-skill
+- D3.js visualisation (https://github.com/chrisvoncsefalvay/claude-d3js-skill, No licence stated): Builds custom interactive charts, network diagrams and maps with d3.js. Best for: Bespoke charts on websites. Install: npx skills add chrisvoncsefalvay/claude-d3js-skill
+- analytics (https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics, MIT): Sets up and audits analytics tracking: what to track, event names and whether numbers are right. Best for: GA4 and product analytics set-up. Install: npx skills add coreyhaines31/marketingskills --skill analytics
+
+### SEO & AEO
+Audit a site for Google and for AI answer engines such as ChatGPT, Perplexity and Google AI Overviews.
+- Claude SEO (https://github.com/AgriciDaniel/claude-seo, MIT): A large SEO toolkit: 30 sub-skills and 20 sub-agents for technical SEO, E-E-A-T, schema, Core Web Vitals, local SEO and GEO. Best for: A deep, whole-site SEO audit with a prioritised plan. Install: /plugin marketplace add AgriciDaniel/claude-seo
+- seo-audit (https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit, MIT): Diagnoses SEO problems: indexing, canonicals, redirects, titles, Core Web Vitals and traffic drops. Best for: Finding where to start when SEO is not working. Install: npx skills add coreyhaines31/marketingskills --skill seo-audit
+- ai-seo (https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo, MIT): Works on getting cited in AI answers: which content gets cited, why AI picks a competitor and llms.txt. Best for: Answer engine optimisation (AEO) and GEO. Install: npx skills add coreyhaines31/marketingskills --skill ai-seo
+- seo-ai-visibility (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/seo-ai-visibility, Apache-2.0): Audits and fixes both classic search rankings and visibility in AI answers for a small business. Best for: Local businesses that want to be found everywhere. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
 - schema (https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema, MIT): Adds, fixes and validates JSON-LD structured data and explains which types still earn rich results. Best for: Product, article, local business and FAQ markup. Install: npx skills add coreyhaines31/marketingskills --skill schema
-- site-architecture (https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture, MIT): Plans which pages a site needs, its URL structure, navigation and internal linking, including migrations. Best for: Planning a new site or restructuring an old one before a rebuild. Install: npx skills add coreyhaines31/marketingskills --skill site-architecture
+- site-architecture (https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture, MIT): Plans pages, URL structure, navigation and internal linking, including migrations. Best for: Planning a new site or a rebuild. Install: npx skills add coreyhaines31/marketingskills --skill site-architecture
+- programmatic-seo (https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo, MIT): Builds SEO pages at scale from templates and data and checks they will not be thin. Best for: Location, comparison and integration pages. Install: npx skills add coreyhaines31/marketingskills --skill programmatic-seo
+- link-building (https://github.com/coreyhaines31/marketingskills/tree/main/skills/link-building, MIT): Finds safe ways to earn backlinks and mentions that lift rankings and AI citations. Best for: Building authority without spam. Install: npx skills add coreyhaines31/marketingskills --skill link-building
 
-### Copywriting and conversion skills
-Design gets attention; words and page structure get the enquiry. These skills work on both.
-- copywriting (https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting, MIT): Writes or rewrites homepage, landing and pricing copy, and refuses claims you cannot support. Best for: Hero headlines, service pages and calls to action. Install: npx skills add coreyhaines31/marketingskills --skill copywriting
-- cro (https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro, MIT): Conversion rate optimisation: finds why a page or form is not converting and what to change first. Best for: Contact forms, booking pages and landing pages with traffic but few leads. Install: npx skills add coreyhaines31/marketingskills --skill cro
-- brand-guidelines (https://github.com/anthropics/skills/tree/main/skills/brand-guidelines, Anthropic (see repo)): An example of a brand skill: it applies a fixed set of brand colours and typography to everything Claude makes. Copy its pattern for your own brand. Best for: Keeping every page, deck and document on-brand. Install: /plugin marketplace add anthropics/skills
+### Advertising
+Paid ads on Google, Meta, LinkedIn and TikTok: planning, creative and testing.
+- ads (https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads, MIT): Plans, runs and fixes paid ads on Google, Meta and LinkedIn, including whether ads are worth it at all. Best for: Setting up or rescuing ad accounts. Install: npx skills add coreyhaines31/marketingskills --skill ads
+- ad-creative (https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative, MIT): Writes and judges ad headlines, text and variations, and decides which to run or stop. Best for: Fresh ad copy that converts. Install: npx skills add coreyhaines31/marketingskills --skill ad-creative
+- ab-testing (https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing, MIT): Plans and reads A/B tests and tells you whether a result is real. Best for: Testing ads and landing pages properly. Install: npx skills add coreyhaines31/marketingskills --skill ab-testing
+- competitive-ads-extractor (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/competitive-ads-extractor, See repo): Pulls and analyses competitors' ads from ad libraries to see which messages and angles they use. Best for: Learning from competitors' ads. Install: npx skills add ComposioHQ/awesome-claude-skills --skill competitive-ads-extractor
+- ad-manager (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/ad-manager, Apache-2.0): Reads ad performance and acts as an ads consultant, then an ads agent, for a small business. Best for: Owners managing their own ads. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
 
-### Make your own skills
-The best skill is often one written for your own business. These help you build and test it.
-- skill-creator (https://github.com/anthropics/skills/tree/main/skills/skill-creator, Anthropic (see repo)): Creates new skills, improves existing ones and runs evals to check that a skill triggers and works as intended. Best for: Turning your own checklists and processes into reusable skills. Install: /plugin marketplace add anthropics/skills
-- mcp-builder (https://github.com/anthropics/skills/tree/main/skills/mcp-builder, Anthropic (see repo)): A guide for building MCP servers in Python or TypeScript so Claude can use your own APIs and data. Best for: Connecting Claude to a booking system, CRM or internal database. Install: /plugin marketplace add anthropics/skills
-- docx, pdf, pptx and xlsx (https://github.com/anthropics/skills/tree/main/skills, Anthropic (see repo)): Anthropic's document skills: create and edit Word files, PDFs, slide decks and spreadsheets. Best for: Proposals, reports and client handover documents. Install: /plugin install document-skills@anthropic-agent-skills
+### Sales
+Prospecting, outreach, call prep and pipeline reviews.
+- account-research (https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/account-research, Apache-2.0): Researches a target company and contact: news, priorities and fit with your ideal customer. Best for: Preparing before you reach out. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install sales@knowledge-work-plugins
+- draft-outreach (https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/draft-outreach, Apache-2.0): Drafts personalised outreach emails and multi-touch sequences for review. Best for: Outbound that does not sound templated. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install sales@knowledge-work-plugins
+- call-prep (https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-prep, Apache-2.0): Builds a pre-call brief with attendees, account history and suggested questions. Best for: Walking into every call prepared. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install sales@knowledge-work-plugins
+- handle-objection (https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/handle-objection, Apache-2.0): Works through a live objection: what is really being said and the responses that have worked before. Best for: Price and competitor objections. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install sales@knowledge-work-plugins
+- pipeline-review (https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/pipeline-review, Apache-2.0): Checks pipeline health stage by stage: coverage, ageing, conversion and at-risk deals. Best for: Weekly sales meetings. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install sales@knowledge-work-plugins
+- cold-email (https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email, MIT): Writes and fixes B2B cold emails and explains why nobody is replying. Best for: Outbound campaigns. Install: npx skills add coreyhaines31/marketingskills --skill cold-email
+- lead-research-assistant (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/lead-research-assistant, See repo): Finds and qualifies leads for your product and suggests how to approach them. Best for: Building a prospect list. Install: npx skills add ComposioHQ/awesome-claude-skills --skill lead-research-assistant
+
+### Product
+Specs, roadmaps, research, pricing and onboarding.
+- write-spec (https://github.com/anthropics/knowledge-work-plugins/tree/main/product-management/skills/write-spec, Apache-2.0): Turns a feature idea or problem into a structured spec or PRD. Best for: Briefing developers clearly. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install product-management@knowledge-work-plugins
+- roadmap-update (https://github.com/anthropics/knowledge-work-plugins/tree/main/product-management/skills/roadmap-update, Apache-2.0): Updates and reprioritises a product roadmap when new work arrives. Best for: Deciding what moves when plans change. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install product-management@knowledge-work-plugins
+- synthesize-research (https://github.com/anthropics/knowledge-work-plugins/tree/main/product-management/skills/synthesize-research, Apache-2.0): Turns interviews, surveys and feedback into structured insights. Best for: Making sense of user feedback. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install product-management@knowledge-work-plugins
+- sprint-planning (https://github.com/anthropics/knowledge-work-plugins/tree/main/product-management/skills/sprint-planning, Apache-2.0): Scopes a sprint, estimates capacity, sets goals and drafts the plan. Best for: Agile teams and solo founders. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install product-management@knowledge-work-plugins
+- pricing (https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing, MIT): Sets pricing and packaging: tiers, value metrics and moving existing customers. Best for: SaaS and service pricing. Install: npx skills add coreyhaines31/marketingskills --skill pricing
+- onboarding (https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding, MIT): Improves onboarding and activation so new users reach the “aha” moment sooner. Best for: Apps where sign-ups do not stick. Install: npx skills add coreyhaines31/marketingskills --skill onboarding
+
+### Business
+Proposals, operations, reports and the paperwork that keeps a business running.
+- proposal-builder (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/proposal-builder, Apache-2.0): Turns a discovery call, notes or an RFP into a ready-to-send proposal. Best for: Agencies, freelancers and contractors. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- business-pulse (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/business-pulse, Apache-2.0): Produces a one-page snapshot of cash, sales and operations from your business tools. Best for: A weekly owner's overview. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- process-doc (https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/process-doc, Apache-2.0): Documents a process as a flowchart, RACI and step-by-step SOP. Best for: Getting knowledge out of people's heads. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install operations@knowledge-work-plugins
+- status-report (https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/status-report, Apache-2.0): Writes a status report with KPIs, risks and action items. Best for: Weekly and monthly updates to leadership or clients. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install operations@knowledge-work-plugins
+- risk-assessment (https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/risk-assessment, Apache-2.0): Identifies and rates operational risks and suggests how to reduce them. Best for: Planning a launch or big change. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install operations@knowledge-work-plugins
+- grant-rfp-writer (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/grant-rfp-writer, Apache-2.0): Finds grants and tenders you qualify for, runs a go/no-go, then helps write the application. Best for: Non-profits and small firms chasing funding. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- domain-name-brainstormer (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/domain-name-brainstormer, See repo): Suggests domain names and checks availability across .com, .io, .ai and more. Best for: Naming a new business or product. Install: npx skills add ComposioHQ/awesome-claude-skills --skill domain-name-brainstormer
+
+### E-commerce
+Online stores: offers, product SEO, stock and reviews.
+- seo-ecommerce (https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-ecommerce, MIT): Analyses store SEO across product pages, product schema, Shopping visibility and keyword gaps. Best for: Ranking product and category pages. Install: /plugin marketplace add AgriciDaniel/claude-seo
+- seo-shopify (https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-shopify, MIT): Crawls a Shopify store completely and feeds the results into an SEO audit. Best for: Shopify store owners. Install: /plugin marketplace add AgriciDaniel/claude-seo
+- offers (https://github.com/coreyhaines31/marketingskills/tree/main/skills/offers, MIT): Designs and improves the offer itself: bundles, bonuses, guarantees and honest urgency. Best for: Products that get traffic but do not sell. Install: npx skills add coreyhaines31/marketingskills --skill offers
+- popups (https://github.com/coreyhaines31/marketingskills/tree/main/skills/popups, MIT): Plans popups, slide-ins and banners, including when they help and when they annoy. Best for: Email capture and discounts. Install: npx skills add coreyhaines31/marketingskills --skill popups
+- inventory-planner (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/inventory-planner, Apache-2.0): Works out what to reorder and when from real sales and stock levels in Shopify or Square. Best for: Avoiding stock-outs and overstock. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- review-reputation (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/review-reputation, Apache-2.0): Collects Google, Yelp and Facebook reviews and drafts replies and fixes. Best for: Managing your online reputation. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+
+### n8n & Automation
+Build reliable n8n workflows with Claude.
+- n8n-workflow-patterns (https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns, MIT): Proven architecture patterns from real n8n workflows for webhooks, APIs, schedules and AI agents. Best for: Designing a new automation. Install: /plugin marketplace add czlonkowski/n8n-skills
+- n8n-node-configuration (https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-node-configuration, MIT): Explains how to configure each node correctly, including required fields and dependencies. Best for: Getting nodes working first time. Install: /plugin marketplace add czlonkowski/n8n-skills
+- n8n-expression-syntax (https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-expression-syntax, MIT): Writes and fixes n8n expressions using {{ }}, $json and $node variables. Best for: Debugging expression errors. Install: /plugin marketplace add czlonkowski/n8n-skills
+- n8n-code-javascript (https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript, MIT): Writes, reviews and debugs JavaScript inside n8n Code nodes. Best for: Custom logic in workflows. Install: /plugin marketplace add czlonkowski/n8n-skills
+- n8n-error-handling (https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-error-handling, MIT): Adds error handling so failures are loud, logged and recoverable. Best for: Production workflows that must not fail silently. Install: /plugin marketplace add czlonkowski/n8n-skills
+- n8n-mcp-tools-expert (https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert, MIT): Guides Claude in using the n8n MCP tools to search nodes, validate and manage workflows. Best for: Letting Claude build workflows directly. Install: /plugin marketplace add czlonkowski/n8n-skills
+
+### Careers & Hiring
+Job posts, screening, interviews and offers, plus tailored CVs for job seekers.
+- tailored-resume-generator (https://github.com/ComposioHQ/awesome-claude-skills/tree/main/tailored-resume-generator, See repo): Reads a job description and tailors your CV to highlight the most relevant experience. Best for: Job seekers applying to many roles. Install: npx skills add ComposioHQ/awesome-claude-skills --skill tailored-resume-generator
+- job-post-builder (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/job-post-builder, Apache-2.0): Builds a hiring packet: job post, structured interview guide with scoring and an offer template. Best for: Small businesses hiring their first staff. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- hiring-screener (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/hiring-screener, Apache-2.0): Turns a pile of applications into a ranked shortlist scored only against the job's rubric. Best for: Fair, fast screening. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- interview-prep (https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/interview-prep, Apache-2.0): Creates structured interview plans with competency questions and scorecards. Best for: Consistent interviews. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install human-resources@knowledge-work-plugins
+- draft-offer (https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/draft-offer, Apache-2.0): Drafts an offer letter with compensation details and terms. Best for: Making an offer quickly. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install human-resources@knowledge-work-plugins
+- onboarding (HR) (https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/onboarding, Apache-2.0): Creates an onboarding checklist and first-week plan for a new hire. Best for: A smooth first week. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install human-resources@knowledge-work-plugins
+- recruiting-pipeline (https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources/skills/recruiting-pipeline, Apache-2.0): Tracks candidates through each hiring stage and reports on the pipeline. Best for: Teams hiring several roles. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install human-resources@knowledge-work-plugins
+
+### Learning
+Learn faster from videos, articles and your own notes.
+- learn-this (https://github.com/michalparkola/tapestry-skills/tree/main/learn-this, MIT): Extracts content from a link and turns it into an action plan so you use what you learn. Best for: Learning from articles and videos. Install: npx skills add michalparkola/tapestry-skills --skill learn-this
+- ship-learn-next (https://github.com/michalparkola/tapestry-skills/tree/main/ship-learn-next, MIT): Turns tutorials and transcripts into small projects using a ship, learn, next loop. Best for: Learning by building. Install: npx skills add michalparkola/tapestry-skills --skill ship-learn-next
+- NotebookLM skill (https://github.com/PleasePrompto/notebooklm-skill, MIT): Lets Claude Code ask your Google NotebookLM notebooks for answers grounded in your own sources. Best for: Studying from your own documents. Install: git clone https://github.com/PleasePrompto/notebooklm-skill ~/.claude/skills/notebooklm
+- academy-guide (https://github.com/anthropics/skills/tree/main/skills/academy-guide, Anthropic (see repo)): Recommends matching Anthropic Academy courses and tutorials when you ask how to use Claude. Best for: Learning Claude itself. Install: /plugin marketplace add anthropics/skills
+- discernment-nudge (https://github.com/anthropics/skills/tree/main/skills/discernment-nudge, Anthropic (see repo)): After a substantive answer, nudges you to check the key claims before acting on them. Best for: Building good habits with AI advice. Install: /plugin marketplace add anthropics/skills
+
+### Finance
+Accounting, reporting and financial models.
+- financial-statements (https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/financial-statements, Apache-2.0): Generates income statement, balance sheet and cash flow with period comparisons. Best for: Monthly and yearly reporting. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install finance@knowledge-work-plugins
+- reconciliation (https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/reconciliation, Apache-2.0): Reconciles accounts against bank statements and subledgers and explains differences. Best for: Month-end close. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install finance@knowledge-work-plugins
+- variance-analysis (https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/variance-analysis, Apache-2.0): Breaks budget-versus-actual differences into drivers with a written explanation. Best for: Explaining why numbers moved. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install finance@knowledge-work-plugins
+- cash-flow-snapshot (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/cash-flow-snapshot, Apache-2.0): Forecasts near-term cash from receivables, payables and fixed costs in your accounting software. Best for: Small businesses watching cash. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- tax-prep (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/tax-prep, Apache-2.0): Checks the books are closed and reconciled, then organises everything for tax season. Best for: Getting ready for your accountant. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- dcf-model (https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/dcf-model, Apache-2.0): Builds a discounted cash flow valuation model from company filings. Best for: Valuing a business. Install: /plugin marketplace add anthropics/financial-services
+/plugin install financial-analysis@claude-for-financial-services
+- 3-statement-model (https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/3-statement-model, Apache-2.0): Fills in a linked three-statement financial model template. Best for: Forecasts for investors and lenders. Install: /plugin marketplace add anthropics/financial-services
+/plugin install financial-analysis@claude-for-financial-services
+- comps-analysis (https://github.com/anthropics/financial-services/tree/main/plugins/vertical-plugins/financial-analysis/skills/comps-analysis, Apache-2.0): Builds a comparable company analysis with operating metrics and valuation multiples. Best for: Benchmarking against peers. Install: /plugin marketplace add anthropics/financial-services
+/plugin install financial-analysis@claude-for-financial-services
+
+### Legal & Compliance
+Contract review, NDAs, risk and compliance checks. Always have a qualified lawyer make final calls.
+- review-contract (https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract, Apache-2.0): Reviews a contract against your negotiation playbook, flags deviations and suggests redlines. Best for: First-pass contract review. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install legal@knowledge-work-plugins
+- triage-nda (https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda, Apache-2.0): Sorts incoming NDAs into green (standard), yellow (review) or red (full legal review). Best for: High NDA volume. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install legal@knowledge-work-plugins
+- compliance-check (https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/compliance-check, Apache-2.0): Checks a planned action or feature for applicable regulations and approvals. Best for: Launching in a regulated area. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install legal@knowledge-work-plugins
+- legal-risk-assessment (https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment, Apache-2.0): Rates legal risks by severity and likelihood with clear escalation rules. Best for: Prioritising legal issues. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install legal@knowledge-work-plugins
+- vendor-check (https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check, Apache-2.0): Checks existing agreements with a vendor across your systems and lists gaps. Best for: Vendor renewals and audits. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install legal@knowledge-work-plugins
+- compliance-tracking (https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/compliance-tracking, Apache-2.0): Tracks compliance requirements and audit readiness for SOC 2, ISO 27001 and GDPR. Best for: Preparing for an audit. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install operations@knowledge-work-plugins
+- sox-testing (https://github.com/anthropics/knowledge-work-plugins/tree/main/finance/skills/sox-testing, Apache-2.0): Generates SOX sample selections, testing workpapers and control assessments. Best for: Public-company finance teams. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install finance@knowledge-work-plugins
+
+### Customer Support
+Triage, replies, help articles and keeping customers.
+- ticket-triage (https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support/skills/ticket-triage, Apache-2.0): Categorises and prioritises support tickets and routes them to the right place. Best for: Busy support inboxes. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install customer-support@knowledge-work-plugins
+- draft-response (https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support/skills/draft-response, Apache-2.0): Drafts a professional reply that fits the situation and the customer relationship. Best for: Consistent, friendly answers. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install customer-support@knowledge-work-plugins
+- kb-article (https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support/skills/kb-article, Apache-2.0): Turns a solved ticket or common question into a help centre article. Best for: Fewer repeat questions. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install customer-support@knowledge-work-plugins
+- customer-escalation (https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support/skills/customer-escalation, Apache-2.0): Packages an escalation for engineering or leadership with full context. Best for: Bugs and urgent accounts. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install customer-support@knowledge-work-plugins
+- ticket-deflector (https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/ticket-deflector, Apache-2.0): Reads a customer email, checks order and refund status in Stripe, PayPal or Square and drafts the answer. Best for: Online shops answering “where is my order?” Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install small-business@knowledge-work-plugins
+- churn-prevention (https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention, MIT): Reduces cancellations with better cancel flows, exit surveys and save offers. Best for: Subscription businesses. Install: npx skills add coreyhaines31/marketingskills --skill churn-prevention
+
+### Academic
+Literature reviews, scientific writing, citations and grants.
+- literature-review (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/literature-review, MIT): Runs systematic and narrative literature reviews across PubMed, arXiv, Semantic Scholar and more. Best for: Theses and research papers. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill literature-review
+- scientific-writing (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-writing, MIT): Drafts and revises manuscripts with evidence tracking and reporting-guideline checks. Best for: Journal articles and reports. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill scientific-writing
+- citation-management (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/citation-management, MIT): Finds papers, extracts accurate metadata and checks citations. Best for: Clean, correct references. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill citation-management
+- peer-review (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/peer-review, MIT): Prepares constructive, evidence-based peer-review drafts. Best for: Reviewing manuscripts. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill peer-review
+- research-grants (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/research-grants, MIT): Helps prepare research proposals for funders such as NSF, NIH and DOE. Best for: Grant applications. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill research-grants
+- statistical-analysis (research) (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statistical-analysis, MIT): Guides test selection, assumption checks, effect sizes and power analysis. Best for: Analysing study data correctly. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill statistical-analysis
+- hypothesis-generation (https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/hypothesis-generation, MIT): Formulates research questions, candidate hypotheses and rival explanations. Best for: Early-stage research design. Install: npx skills add K-Dense-AI/scientific-agent-skills --skill hypothesis-generation
+
+### PR & Communications
+Press, partnerships, events and internal updates.
+- public-relations (https://github.com/coreyhaines31/marketingskills/tree/main/skills/public-relations, MIT): Plans press coverage: pitches, press releases and what to say in a crisis. Best for: Getting into the news. Install: npx skills add coreyhaines31/marketingskills --skill public-relations
+- co-marketing (https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing, MIT): Finds co-marketing partners and plans joint campaigns fairly. Best for: Partnerships that bring leads. Install: npx skills add coreyhaines31/marketingskills --skill co-marketing
+- events (https://github.com/coreyhaines31/marketingskills/tree/main/skills/events, MIT): Plans webinars, conferences and booths and decides whether an event is worth it. Best for: Event marketing on a budget. Install: npx skills add coreyhaines31/marketingskills --skill events
+- directory-submissions (https://github.com/coreyhaines31/marketingskills/tree/main/skills/directory-submissions, MIT): Lists a product in startup, SaaS and AI directories and picks the ones worth the effort. Best for: Launch visibility and backlinks. Install: npx skills add coreyhaines31/marketingskills --skill directory-submissions
+- internal-comms (https://github.com/anthropics/skills/tree/main/skills/internal-comms, Anthropic (see repo)): Writes internal updates, newsletters, FAQs and status reports in your company's format. Best for: Team announcements and updates. Install: /plugin marketplace add anthropics/skills
+
+### Claude Setup
+Make, customise and get more out of skills and Claude itself.
+- skill-creator (https://github.com/anthropics/skills/tree/main/skills/skill-creator, Anthropic (see repo)): Creates new skills, improves existing ones and runs evals to check they trigger and work. Best for: Turning your own processes into skills. Install: /plugin marketplace add anthropics/skills
+- writing-skills (https://github.com/obra/superpowers/tree/main/skills/writing-skills, MIT): A test-first method for writing and checking skills before you rely on them. Best for: Skill authors who want reliable skills. Install: /plugin install superpowers@claude-plugins-official
+- mcp-builder (https://github.com/anthropics/skills/tree/main/skills/mcp-builder, Anthropic (see repo)): A guide for building MCP servers in Python or TypeScript so Claude can use your APIs and data. Best for: Connecting Claude to a booking system, CRM or database. Install: /plugin marketplace add anthropics/skills
+- create-cowork-plugin (https://github.com/anthropics/knowledge-work-plugins/tree/main/cowork-plugin-management/skills/create-cowork-plugin, Apache-2.0): Walks you through creating a new Claude plugin from scratch. Best for: Packaging skills for your team. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install cowork-plugin-management@knowledge-work-plugins
+- cowork-plugin-customizer (https://github.com/anthropics/knowledge-work-plugins/tree/main/cowork-plugin-management/skills/cowork-plugin-customizer, Apache-2.0): Customises an existing plugin for your organisation's tools and workflows. Best for: Adapting public plugins to your company. Install: /plugin marketplace add anthropics/knowledge-work-plugins
+/plugin install cowork-plugin-management@knowledge-work-plugins
+- claude-api (https://github.com/anthropics/skills/tree/main/skills/claude-api, Anthropic (see repo)): A reference for building with the Claude API: models, pricing, tool use, caching and migrations. Best for: Developers building apps on Claude. Install: /plugin marketplace add anthropics/skills
 
 ## Guide: The SEO & AEO Guide: Rank on Google and Get Cited by AI
 URL: https://shamsullahbaig.valour.ai/guides/seo-aeo/

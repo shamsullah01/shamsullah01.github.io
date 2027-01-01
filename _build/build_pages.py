@@ -1410,15 +1410,61 @@ def about_page():
 # Claude skills directory
 # --------------------------------------------------------------------------------------
 SKILLS_CSS = """<style>
+.sk-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 18px}
+.sk-tabs{display:flex;gap:6px}
+.sk-tabs button{font:600 12px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c3cdd9;background:rgba(11,22,38,.6);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+.sk-tabs button[aria-selected=true]{background:#cfe6ff;color:#03070d;border-color:#cfe6ff}
+.sk-search{flex:1;min-width:200px;font:14px Montserrat,sans-serif;color:#e8eef5;background:rgba(11,22,38,.75);border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+.vols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:0 0 26px}
+.vol{display:flex;flex-direction:column;gap:4px;text-decoration:none;background:rgba(11,22,38,.6);border-radius:10px;padding:14px;box-shadow:inset 0 0 0 1px var(--line);color:inherit}
+.vol:hover,.vol.on{box-shadow:inset 0 0 0 1px #9fc9f5}
+.vol small{font:600 10.5px Montserrat,sans-serif;letter-spacing:.14em;color:var(--glow)}
+.vol strong{font-family:Oswald,sans-serif;font-weight:500;font-size:17px;letter-spacing:.03em}
+.vol span{font-size:12px;color:var(--muted)}
+.sk-col{scroll-margin-top:80px}
+.sk-col h2 small{display:block;font:600 11px Montserrat,sans-serif;letter-spacing:.16em;color:var(--glow);margin-bottom:4px}
 .skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0 26px}
 .skill{background:rgba(11,22,38,.6);border-radius:10px;padding:16px;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:8px}
 .skill h3{font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.03em;font-size:17px;margin:0}
 .skill h3 a{color:inherit;text-decoration:none}
 .skill small{font-size:12px;color:var(--muted)}
 .skill p{font-size:14px;color:#c3cdd9;margin:0}
-.skill code,.content code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:rgba(159,201,245,.08);border:1px solid rgba(159,201,245,.18);border-radius:6px;padding:6px 8px;display:block;white-space:normal;overflow-wrap:anywhere;color:#d7e7fa}
-.content p code,.content li code{display:inline;padding:1px 5px;white-space:normal}
+.skill code,.content code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:rgba(159,201,245,.08);border:1px solid rgba(159,201,245,.18);border-radius:6px;padding:6px 8px;display:block;white-space:pre-line;overflow-wrap:anywhere;color:#d7e7fa}
+.content p code,.content li code,.step code{display:inline;padding:1px 5px;white-space:normal}
+.sk-empty{display:none;color:var(--muted)}
+[hidden]{display:none!important}
 </style>"""
+
+SKILLS_JS = """<script>
+(function(){
+  var cols=[].slice.call(document.querySelectorAll('.sk-col')), vols=[].slice.call(document.querySelectorAll('.vol')),
+      tabs=[].slice.call(document.querySelectorAll('.sk-tabs button')), q=document.getElementById('sk-q'),
+      grid=document.getElementById('sk-vols'), empty=document.getElementById('sk-empty'), topic='';
+  function apply(){
+    var term=(q.value||'').trim().toLowerCase(), shown=0;
+    cols.forEach(function(c){
+      var on=!topic||c.id===topic, n=0;
+      [].forEach.call(c.querySelectorAll('.skill'),function(s){
+        var m=!term||s.textContent.toLowerCase().indexOf(term)>-1; s.hidden=!m; if(m)n++;});
+      c.hidden=!(on&&n); if(!c.hidden)shown+=n;});
+    vols.forEach(function(v){v.classList.toggle('on',v.dataset.topic===topic);});
+    empty.style.display=shown?'none':'block';
+  }
+  function setTopic(t,scroll){
+    topic=t; apply();
+    var u=new URL(location.href); if(t)u.searchParams.set('topic',t); else u.searchParams.delete('topic');
+    history.replaceState(null,'',u.pathname+u.search+'#browse');
+    if(scroll)document.getElementById(t||'browse').scrollIntoView({behavior:'smooth'});
+  }
+  vols.forEach(function(v){v.addEventListener('click',function(e){e.preventDefault();setTopic(v.dataset.topic,true);});});
+  tabs.forEach(function(b){b.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected',x===b);});
+    var all=b.dataset.tab==='all'; grid.hidden=all; if(all)setTopic('',false); else apply();});});
+  q.addEventListener('input',apply);
+  var t=new URLSearchParams(location.search).get('topic');
+  if(t&&document.getElementById(t))setTopic(t,false);
+})();
+</script>"""
 
 
 def skill_card(x):
@@ -1433,6 +1479,7 @@ def skills_page():
     path = "/claude-skills/"
     trail = [("Home", "/"), ("Claude Skills", path)]
     skills = CS.all_skills()
+    cols = CS.COLLECTIONS
     ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -1440,32 +1487,26 @@ def skills_page():
                 "@type": "CollectionPage",
                 "@id": f"{SITE}{path}#page",
                 "url": f"{SITE}{path}",
-                "name": "Claude Skills Directory: Web Design, SEO and Coding",
-                "description": "A curated, tested list of Claude skills for website design, building and testing web apps, SEO and AEO, copywriting and making your own skills.",
+                "name": "Claude Skills Collections",
+                "description": f"{len(skills)} tested Claude skills in {len(cols)} collections: web design, video editing, marketing, writing, coding, SEO, sales, finance and more.",
                 "inLanguage": "en",
                 "dateModified": NOW,
                 "author": {"@id": PERSON_ID},
                 "isPartOf": {"@id": f"{SITE}/#website"},
-                "mainEntity": {"@id": f"{SITE}{path}#list"},
-            },
-            {
-                "@type": "ItemList",
-                "@id": f"{SITE}{path}#list",
-                "name": "Recommended Claude skills",
-                "numberOfItems": len(skills),
-                "itemListElement": [
-                    {"@type": "ListItem", "position": i + 1,
-                     "item": {"@type": "SoftwareSourceCode", "name": x["name"], "codeRepository": x["url"],
-                              "description": x["what"], "programmingLanguage": "Markdown"}}
-                    for i, x in enumerate(skills)
-                ],
+                "hasPart": [{"@type": "ItemList", "@id": f"{SITE}{path}#{cid}", "name": f"{name} Claude skills",
+                             "numberOfItems": len(items),
+                             "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                                  "item": {"@type": "SoftwareSourceCode", "name": x["name"],
+                                                           "codeRepository": x["url"], "description": x["what"]}}
+                                                 for i, x in enumerate(items)]}
+                            for cid, name, _, items in cols],
             },
             {
                 "@type": "HowTo",
                 "name": "How to install a Claude skill",
                 "step": [
                     {"@type": "HowToStep", "position": 1, "name": "Check the source", "text": "Open the skill's GitHub repository and read SKILL.md and any scripts before installing."},
-                    {"@type": "HowToStep", "position": 2, "name": "Install it", "text": "In Claude Code run the /plugin or npx skills command, or copy the folder into ~/.claude/skills/. In the Claude app upload the ZIP under Customize, Skills."},
+                    {"@type": "HowToStep", "position": 2, "name": "Install it", "text": "In Claude Code run the /plugin, npx skills or git clone command, or copy the folder into ~/.claude/skills/. In the Claude app upload the ZIP under Customize, Skills."},
                     {"@type": "HowToStep", "position": 3, "name": "Test it", "text": "Start a new chat and give Claude a small task the skill is meant for."},
                 ],
             },
@@ -1479,10 +1520,14 @@ def skills_page():
             breadcrumb_ld(trail),
         ],
     }
-    jump = "".join(f'<a href="#{cid}"><span>{escape(h)}</span></a>' for cid, h, _, _ in CS.CATEGORIES)
+    vols = "".join(
+        f'<a class="vol" href="?topic={cid}#{cid}" data-topic="{cid}"><small>VOL. {i + 1:02d}</small>'
+        f'<strong>{escape(name)}</strong><span>{len(items)} skills</span></a>'
+        for i, (cid, name, _, items) in enumerate(cols))
     sections = "".join(
-        f'<h2 id="{cid}">{escape(h)}</h2><p>{escape(intro)}</p><div class="skill-grid">{"".join(skill_card(x) for x in items)}</div>'
-        for cid, h, intro, items in CS.CATEGORIES)
+        f'<section class="sk-col" id="{cid}"><h2><small>VOL. {i + 1:02d} · {len(items)} skills</small>{escape(name)} Claude skills</h2>'
+        f'<p>{escape(intro)}</p><div class="skill-grid">{"".join(skill_card(x) for x in items)}</div></section>'
+        for i, (cid, name, intro, items) in enumerate(cols))
     picks = "".join(f"<tr><td>{escape(a)}</td><td>{escape(b)}</td></tr>" for a, b in CS.PICKS)
     faqs = "".join(
         f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>'
@@ -1491,12 +1536,12 @@ def skills_page():
 <main>
   {crumbs(trail)}
   <section class="hero">
-    <span class="eyebrow">Free resource · {len(skills)} tested skills</span>
-    <h1 class="title-font metal">Claude Skills for Web Design, SEO and Coding</h1>
-    <p class="lead"><strong>Claude skills are folders of instructions and scripts that teach Claude a repeatable way to do one job.</strong> These are the {len(skills)} skills I actually recommend for building websites: design direction, React and Next.js code, browser testing, SEO and AEO audits and conversion copy. Each links to its GitHub source with its licence and install command, checked on {CS.CHECKED}.</p>
+    <span class="eyebrow">Free resource · {len(skills)} skills · {len(cols)} collections</span>
+    <h1 class="title-font metal">Claude Skills Collections</h1>
+    <p class="lead"><strong>Claude skills are folders of instructions and scripts that teach Claude a repeatable way to do one job.</strong> Here are {len(skills)} hand-picked skills in {len(cols)} collections, from web design and video editing to marketing, writing, coding, SEO, sales, finance and legal. Each one links to its GitHub source with its licence and install command, checked on {CS.CHECKED}. No sign-up, no unlock.</p>
     <div class="cta-row">
-      <a class="btn primary" href="#web-design">Browse skills</a>
-      <a class="btn ghost" href="/blog/best-claude-skills-for-website-design/">Read the guide</a>
+      <a class="btn primary" href="#browse">Browse collections</a>
+      <a class="btn ghost" href="#install">How to install</a>
       <a class="btn ghost" href="/#contact">Hire me</a>
     </div>
   </section>
@@ -1504,13 +1549,23 @@ def skills_page():
   <div class="grid">
     <article class="content">
       {SKILLS_CSS}
-      <div class="chips">{jump}</div>
+      <h2 id="browse">Browse the collections</h2>
+      <div class="sk-tools">
+        <div class="sk-tabs" role="tablist">
+          <button type="button" role="tab" data-tab="cols" aria-selected="true">Collections {len(cols)}</button>
+          <button type="button" role="tab" data-tab="all" aria-selected="false">All skills {len(skills)}</button>
+        </div>
+        <input id="sk-q" class="sk-search" type="search" placeholder="Search skills, e.g. captions, SEO, invoices" aria-label="Search Claude skills">
+      </div>
+      <div class="vols" id="sk-vols">{vols}</div>
+      {sections}
+      <p class="sk-empty" id="sk-empty">No skills match that search. Try a shorter word.</p>
 
       <h2 id="install">How do you install a Claude skill?</h2>
       <div class="steps">
-        <div class="step"><strong>Check the source</strong><span>Open the GitHub repository and read <code style="display:inline">SKILL.md</code> and any scripts. Skills can run code on your machine.</span></div>
-        <div class="step"><strong>Install it</strong><span>In Claude Code, run the command on the card, or copy the skill folder into <code style="display:inline">~/.claude/skills/</code>. In the Claude app, upload the ZIP under Customize → Skills.</span></div>
-        <div class="step"><strong>Test it on a small task</strong><span>Start a new chat and ask for something the skill is meant for, such as “design a hero section for a tour company”.</span></div>
+        <div class="step"><strong>Check the source</strong><span>Open the GitHub repository and read <code>SKILL.md</code> and any scripts. Skills can run code on your machine.</span></div>
+        <div class="step"><strong>Install it</strong><span>In Claude Code, run the command on the card, or copy the skill folder into <code>~/.claude/skills/</code>. In the Claude app, upload the ZIP under Customize → Skills.</span></div>
+        <div class="step"><strong>Test it on a small task</strong><span>Start a new chat and ask for something the skill is meant for, such as “caption this video” or “audit my homepage SEO”.</span></div>
       </div>
 
       <h2 id="quick-pick">Which Claude skill should I use?</h2>
@@ -1519,12 +1574,10 @@ def skills_page():
         <tbody>{picks}</tbody>
       </table>
 
-      {sections}
-
       <h2 id="safety">How do you check a skill is safe?</h2>
       <ul>
-        <li>Prefer well-known publishers: Anthropic, Vercel, and maintainers with long public histories.</li>
-        <li>Read every script and look for network calls, credential reads and <code style="display:inline">curl | sh</code> installs.</li>
+        <li>Prefer well-known publishers: Anthropic, Vercel, Remotion and maintainers with long public histories.</li>
+        <li>Read every script and look for network calls, credential reads and <code>curl | sh</code> installs.</li>
         <li>Install only the skills you need, not whole collections of hundreds.</li>
         <li>Pin a version or commit so an update cannot change the skill silently.</li>
       </ul>
@@ -1533,28 +1586,29 @@ def skills_page():
       <h2 id="faq">Questions about Claude skills</h2>
       {faqs}
       <p class="byline">Curated by <a href="/about/" rel="author">Shams Ullah Baig</a>. Skills belong to their authors and keep their own licences; this page only links to them. Not affiliated with Anthropic.</p>
+      {SKILLS_JS}
     </article>
     <aside class="side">
       <div class="box">
-        <h2>On this page</h2>
-        <p><a href="#install">How to install</a><br><a href="#quick-pick">Which skill to use</a><br>{"<br>".join(f'<a href="#{cid}">{escape(h)}</a>' for cid, h, _, _ in CS.CATEGORIES)}<br><a href="#safety">Safety checks</a></p>
+        <h2>Jump to a collection</h2>
+        <p>{"<br>".join(f'<a href="?topic={cid}#{cid}">{escape(name)}</a> ({len(items)})' for cid, name, _, items in cols)}</p>
       </div>
       <div class="box">
-        <h2>Want a site built this way?</h2>
-        <p>I design, build and audit websites with Claude and these skills, then check every line myself.</p>
-        <p><a href="/hire-react-nextjs-developer/">React &amp; Next.js development</a><br><a href="/seo-aeo-services/">SEO &amp; AEO services</a><br><a href="/ai-agent-development/">AI agents &amp; chatbots</a></p>
+        <h2>Want this done for you?</h2>
+        <p>I design, build and audit websites and automations with Claude and these skills, then check every line myself.</p>
+        <p><a href="/hire-react-nextjs-developer/">React &amp; Next.js development</a><br><a href="/ai-agent-development/">AI agents &amp; automation</a><br><a href="/seo-aeo-services/">SEO &amp; AEO services</a></p>
       </div>
       <div class="box">
         <h2>Read next</h2>
-        <p><a href="/blog/best-claude-skills-for-website-design/">Best Claude skills for website design</a><br><a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6 for coding</a><br><a href="/blog/what-is-llms-txt/">What is llms.txt?</a></p>
+        <p><a href="/blog/best-claude-skills-for-website-design/">Best Claude skills for website design</a><br><a href="/blog/malicious-ai-agent-skills-mcp-security/">Fake AI agent skills: stay safe</a><br><a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6 for coding</a></p>
       </div>
     </aside>
   </div>
 </main>
 """
-    title = "Claude Skills Directory: Web Design, SEO & Coding"
-    desc = (f"{len(skills)} tested Claude skills for website design, React and Next.js, browser testing, SEO and AEO, "
-            "with GitHub links, licences and install commands.")
+    title = f"Claude Skills Collections: {len(skills)} Free Tested Skills"
+    desc = (f"{len(skills)} free Claude skills in {len(cols)} collections: web design, video editing, marketing, "
+            "writing, coding, SEO, sales, finance and more, with install commands.")
     return write(path, head(title, desc, path, f"{SITE}/assets/og.jpg", ld) + body + footer())
 
 
@@ -2070,7 +2124,7 @@ def llms_full():
         parts += ["What he built:"] + [f"- {x}" for x in p["built"]]
         parts += ["Key features:"] + [f"- {x}" for x in p["features"]]
         parts += ["Results:"] + [f"- {x}" for x in p["results"]] + [""]
-    parts += ["## Claude skills directory", f"URL: {SITE}/claude-skills/", f"Checked: {CS.CHECKED}", ""]
+    parts += ["## Claude skills collections", f"URL: {SITE}/claude-skills/", f"Checked: {CS.CHECKED}", ""]
     for cid, h, intro, items in CS.CATEGORIES:
         parts += [f"### {h}", intro] + [f"- {x['name']} ({x['url']}, {x['license']}): {x['what']} Best for: {x['best']} Install: {x['install']}" for x in items] + [""]
     for g in GUIDES:

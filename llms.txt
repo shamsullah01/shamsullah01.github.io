@@ -81,7 +81,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
 - [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
-- [Claude Skills Directory](https://shamsullahbaig.valour.ai/claude-skills/): tested Claude skills for website design, React/Next.js, testing, SEO/AEO and copywriting, with GitHub links, licences and install commands
+- [Claude Skills Collections](https://shamsullahbaig.valour.ai/claude-skills/): 179 tested Claude skills in 27 collections (web design, video editing, marketing, writing, coding, graphics, animation, social media, research, productivity, documents, data, SEO/AEO, advertising, sales, product, business, e-commerce, n8n, careers, learning, finance, legal, support, academic, PR, Claude setup) with GitHub links, licences and install commands
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
