@@ -23,6 +23,7 @@ import blog_diagrams  # noqa: E402
 from service_extra import EXTRA  # noqa: E402
 from guides import GUIDES  # noqa: E402
 import claude_skills as CS  # noqa: E402
+import skill_covers  # noqa: E402
 EMAIL = "shamsullahbaig999@gmail.com"
 WHATSAPP = "https://wa.me/923179292371"
 LINKEDIN = "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/"
@@ -1423,7 +1424,13 @@ SKILLS_CSS = """<style>
 .vol:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 16px 30px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.2)}
 .vol.on{box-shadow:0 0 0 2px #cfe6ff,0 16px 30px rgba(0,0,0,.55)}
 .vol small{font:600 10px Montserrat,sans-serif;letter-spacing:.2em;opacity:.85}
-.vol .no{font-family:Anton,sans-serif;font-size:46px;line-height:1;margin:6px 0 auto;opacity:.9;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.vol .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .35s}
+.vol:hover .art{transform:scale(1.04)}
+.vol .shade{position:absolute;inset:0;z-index:0;background:linear-gradient(to top,rgba(3,7,13,.92) 0,rgba(3,7,13,.55) 30%,transparent 55%),linear-gradient(to bottom,rgba(3,7,13,.45),transparent 22%)}
+.vol>small,.vol>strong,.vol>em,.vol>b{position:relative;z-index:1}
+.vol>strong{margin-top:auto}
+.vol>strong.long{font-size:14px}
+.vol::before,.vol::after{z-index:2}
 .vol strong{font-family:Oswald,sans-serif;font-weight:500;font-size:18px;line-height:1.15;letter-spacing:.03em;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.4)}
 .vol em{font-style:normal;font-size:12px;opacity:.85;margin-top:4px}
 .vol b{font:600 8.5px Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;opacity:.7;margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.25)}
@@ -1541,8 +1548,9 @@ def skills_page():
         return f"--c1:hsl({h} 55% 38%);--c2:hsl({(h + 35) % 360} 60% 14%);--pat:{pat}"
     vols = "".join(
         f'<a class="vol" href="?topic={cid}#{cid}" data-topic="{cid}" style="{escape(cover_style(i))}" aria-label="{escape(name)}: {len(items)} Claude skills">'
-        f'<small>VOL. {i + 1:02d}</small><span class="no" aria-hidden="true">{i + 1:02d}</span>'
-        f'<strong>{escape(name)}</strong><em>{len(items)} skills</em><b>Claude Skills · Shams Ullah Baig</b></a>'
+        f'<img class="art" src="/assets/skills/covers/{cid}.svg" alt="" width="300" height="400" loading="lazy" decoding="async"><i class="shade"></i>'
+        f'<small>VOL. {i + 1:02d}</small>'
+        f'<strong{" class=long" if len(name) > 20 else ""}>{escape(name)}</strong><em>{len(items)} skills</em><b>Claude Skills · Shams Ullah Baig</b></a>'
         for i, (cid, name, _, items) in enumerate(cols))
     sections = "".join(
         f'<section class="sk-col" id="{cid}"><h2><small>VOL. {i + 1:02d} · {len(items)} skills</small>{escape(name)} Claude skills</h2>'
@@ -2186,6 +2194,7 @@ def sitemap(paths):
 
 if __name__ == "__main__":
     blog_diagrams.write_all()
+    skill_covers.write_all()
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
                + [skills_page(), blog_index()] + [guide_page(g) for g in GUIDES] + [post_page(x) for x in POSTS])
     sync_home_posts()

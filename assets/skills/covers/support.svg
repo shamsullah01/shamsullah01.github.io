@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="hsl(147 55% 40%)"/><stop offset="1" stop-color="hsl(182 60% 12%)"/></linearGradient>
+<radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="hsl(327 95% 72%)" stop-opacity=".35"/><stop offset="1" stop-color="hsl(327 95% 72%)" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 .5H26M.5 0V26" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="300" height="400" fill="url(#g)"/><rect width="300" height="400" fill="url(#p)"/>
+<circle cx="150" cy="150" r="125" fill="url(#l)"/>
+<g transform="translate(62 62) scale(.88)"><path d="M32 104V84a58 58 0 0 1 116 0v20" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="18" y="96" width="30" height="50" rx="12" fill="hsl(327 95% 72%)" fill-opacity="1"/><rect x="132" y="96" width="30" height="50" rx="12" fill="hsl(327 95% 72%)" fill-opacity="1"/>
+<path d="M147 146c0 24-20 34-46 34" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="84" y="172" width="22" height="14" rx="7" fill="#fff"/>
+<path d="M132 10h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-34l-14 12V56h-8a10 10 0 0 1-10-10V20a10 10 0 0 1 10-10z" fill="#fff" fill-opacity=".92"/>
+<circle cx="146" cy="33" r="4" fill="hsl(327 95% 72%)"/><circle cx="160" cy="33" r="4" fill="hsl(327 95% 72%)"/><circle cx="174" cy="33" r="4" fill="hsl(327 95% 72%)"/></g>
+</svg>

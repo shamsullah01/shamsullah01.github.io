@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="hsl(293 55% 40%)"/><stop offset="1" stop-color="hsl(328 60% 12%)"/></linearGradient>
+<radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="hsl(113 95% 72%)" stop-opacity=".35"/><stop offset="1" stop-color="hsl(113 95% 72%)" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 .5H26M.5 0V26" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="300" height="400" fill="url(#g)"/><rect width="300" height="400" fill="url(#p)"/>
+<circle cx="150" cy="150" r="125" fill="url(#l)"/>
+<g transform="translate(62 62) scale(.88)"><rect x="58" y="5" width="84" height="170" rx="16" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 17h24" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="78" cy="38" r="8" fill="hsl(113 95% 72%)" fill-opacity="1"/><rect x="92" y="33" width="36" height="6" rx="2.5" fill="#fff" fill-opacity=".28"/>
+<rect x="70" y="52" width="60" height="50" rx="6" fill="#fff" fill-opacity=".28"/><path d="M74 98l16-18 12 12 8-6 16 12" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="70" y="112" width="60" height="6" rx="2.5" fill="#fff" fill-opacity=".28"/><rect x="70" y="124" width="44" height="6" rx="2.5" fill="#fff" fill-opacity=".28"/>
+<path d="M170 60c-8-12-28-6-22 10l22 22 22-22c6-16-14-22-22-10z" fill="hsl(113 95% 72%)" fill-opacity="1"/>
+<path d="M8 120h40a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8H26l-12 10v-10H8a8 8 0 0 1-8-8v-22a8 8 0 0 1 8-8z" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="18" cy="139" r="3" fill="#fff"/><circle cx="28" cy="139" r="3" fill="#fff"/><circle cx="38" cy="139" r="3" fill="#fff"/>
+<path d="M160 140l8 16 16 2-12 11 3 16-15-8-15 8 3-16-12-11 16-2z" fill="#fff" fill-opacity=".85"/></g>
+</svg>

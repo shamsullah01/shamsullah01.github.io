@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="hsl(133 55% 40%)"/><stop offset="1" stop-color="hsl(168 60% 12%)"/></linearGradient>
+<radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="hsl(313 95% 72%)" stop-opacity=".35"/><stop offset="1" stop-color="hsl(313 95% 72%)" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="10" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="300" height="400" fill="url(#g)"/><rect width="300" height="400" fill="url(#p)"/>
+<circle cx="150" cy="150" r="125" fill="url(#l)"/>
+<g transform="translate(62 62) scale(.88)"><path d="M100 20v150M60 184h80M100 170l-20 14M100 170l20 14" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M30 50h140" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="100" cy="20" r="8" fill="#fff"/>
+<path d="M30 50l-22 56M30 50l22 56M170 50l-22 56M170 50l22 56" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M6 106h48a24 18 0 0 1-48 0z" fill="hsl(313 95% 72%)" fill-opacity="1"/><path d="M146 106h48a24 18 0 0 1-48 0z" fill="hsl(313 95% 72%)" fill-opacity="1"/>
+<path d="M6 106h48M146 106h48" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</svg>

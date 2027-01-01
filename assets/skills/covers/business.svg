@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="hsl(53 55% 40%)"/><stop offset="1" stop-color="hsl(88 60% 12%)"/></linearGradient>
+<radialGradient id="l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="hsl(233 95% 72%)" stop-opacity=".35"/><stop offset="1" stop-color="hsl(233 95% 72%)" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#fff" fill-opacity=".14"/></pattern></defs>
+<rect width="300" height="400" fill="url(#g)"/><rect width="300" height="400" fill="url(#p)"/>
+<circle cx="150" cy="150" r="125" fill="url(#l)"/>
+<g transform="translate(62 62) scale(.88)"><rect x="20" y="10" width="40" height="90" fill="#fff" fill-opacity=".12"/><rect x="70" y="30" width="34" height="70" fill="#fff" fill-opacity=".12"/><rect x="140" y="0" width="44" height="100" fill="#fff" fill-opacity=".12"/>
+<path d="M28 22h8M44 22h8M28 38h8M44 38h8M148 14h8M164 14h8M148 30h8M164 30h8" stroke="#fff" stroke-opacity=".35" stroke-width="4"/>
+<rect x="25" y="80" width="150" height="105" rx="12" fill="hsl(233 95% 72%)" fill-opacity=".95"/><rect x="25" y="80" width="150" height="105" rx="12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M75 80V66a8 8 0 0 1 8-8h34a8 8 0 0 1 8 8v14" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M25 122h150" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="88" y="112" width="24" height="20" rx="4" fill="#fff"/></g>
+</svg>
