@@ -1,10 +1,10 @@
 POST = {
     'slug': 'what-is-an-seo-audit',
-    'title': 'What Is an SEO Audit? Free 25-Point Checklist (2026)',
+    'title': 'What Is an SEO Audit? Free 25-Point Checklist (2027)',
     'desc': "What an SEO audit is, what it checks, how long it takes and what drives the cost, plus a free 25-point SEO audit checklist you can run with free tools.",
     'h1': 'What Is an SEO Audit? A Practical Guide and Free 25-Point Checklist',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2027-01-01',
     'tags': ['SEO audit', 'Technical SEO', 'Search Console'],
     'service': 'seo-aeo-services',
     'answer': "An SEO audit is a structured review of a website that finds what stops it from being crawled, indexed, ranked and quoted by search engines and AI answer tools. It checks indexing, technical health and speed, on-page content, structured data, internal links, authority and local signals, then ends with a prioritized list of fixes, each tied to the affected URLs.",
@@ -18,7 +18,7 @@ POST = {
     "body": """
 <h2>What is an SEO audit, in plain terms?</h2>
 <p>An <strong>SEO audit</strong> is a health check for a website's visibility in search. It answers four questions: can search engines find your pages, can they index them, do the pages deserve to rank for what customers search, and is anything technical holding them back.</p>
-<p>A good audit is not a score out of 100 from an automated tool. It is a short list of real problems, the exact URLs affected, why each one matters and how to fix it. In 2026 it should also check whether AI answer engines such as Google's AI Overviews, ChatGPT search and Perplexity can read and quote your pages, which is the focus of <a href="/blog/what-is-aeo-answer-engine-optimization/">answer engine optimization (AEO)</a>.</p>
+<p>A good audit is not a score out of 100 from an automated tool. It is a short list of real problems, the exact URLs affected, why each one matters and how to fix it. In 2027 it should also check whether AI answer engines such as Google's AI Overviews, ChatGPT search and Perplexity can read and quote your pages, which is the focus of <a href="/blog/what-is-aeo-answer-engine-optimization/">answer engine optimization (AEO)</a>.</p>
 
 <h2>What does an SEO audit check?</h2>
 <p>A complete SEO audit covers seven areas, from basic indexing to AI readiness. The table shows what each area checks and the free tool I use for it.</p>
