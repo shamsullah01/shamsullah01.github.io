@@ -1,10 +1,10 @@
 POST = {
     'slug': 'change-domain-without-losing-seo',
-    'title': 'Change Domain Without Losing SEO: 2026 Migration Checklist',
+    'title': 'Change Domain Without Losing SEO: 2027 Migration Checklist',
     'desc': "How to change your domain without losing SEO: a step-by-step checklist for 301 redirects, canonicals, sitemaps and Google's Change of Address tool.",
     'h1': 'How to Change Domain Without Losing SEO: Step-by-Step Checklist',
     'date': '2026-12-09',
-    'updated': '2026-12-16',
+    'updated': '2027-01-01',
     'tags': ['Domain migration', 'Technical SEO', 'Search Console'],
     'service': 'seo-aeo-services',
     'answer': "To change your domain without losing SEO, keep the same URL paths, 301-redirect every old URL to its exact new equivalent, and update canonicals, internal links, sitemaps and structured data to the new domain. Verify both domains in Google Search Console, submit the move with the Change of Address tool, and keep the redirects for at least a year. Expect some ranking movement for a few weeks.",
