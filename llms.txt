@@ -81,6 +81,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
 - [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
+- [Claude Skills Directory](https://shamsullahbaig.valour.ai/claude-skills/): tested Claude skills for website design, React/Next.js, testing, SEO/AEO and copywriting, with GitHub links, licences and install commands
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
@@ -101,6 +102,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Blog (answers by Shams Ullah Baig)
 
+- [The Best Claude Skills for Website Design, and How I Use Them](https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/): The 8 best Claude skills for website design: what each does, how to install it and the skill stack I use to design, build and test business websites.
 - [Google Ask for Me: AI Is Calling Your Business. How to Be Ready](https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/): Google's AI now phones local businesses to ask prices and availability for searchers. What Ask for Me is, new call data and 7 steps to win these AI calls.
 - [AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules](https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/): How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.
 - [AI Shopping Agents: How to Get Your Products Found and Recommended by AI](https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/): AI shopping agents now pick products for buyers. What Amazon's Instinct deal means, plus 8 steps to get your store picked by ChatGPT and Gemini.

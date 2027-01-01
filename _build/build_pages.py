@@ -22,6 +22,7 @@ from blog_images import PHOTOS  # noqa: E402
 import blog_diagrams  # noqa: E402
 from service_extra import EXTRA  # noqa: E402
 from guides import GUIDES  # noqa: E402
+import claude_skills as CS  # noqa: E402
 EMAIL = "shamsullahbaig999@gmail.com"
 WHATSAPP = "https://wa.me/923179292371"
 LINKEDIN = "https://www.linkedin.com/in/shams-ullah-baig-8312a018b/"
@@ -1393,7 +1394,7 @@ def about_page():
       </div>
       <div class="box">
         <h2>Services</h2>
-        <p><a href="/hire-full-stack-developer/">Hire a full-stack developer</a><br><a href="/ai-agent-development/">AI agents &amp; chatbots</a></p>
+        <p><a href="/hire-full-stack-developer/">Hire a full-stack developer</a><br><a href="/ai-agent-development/">AI agents &amp; chatbots</a><br><a href="/claude-skills/">Claude skills I recommend</a></p>
       </div>
     </aside>
   </div>
@@ -1402,6 +1403,158 @@ def about_page():
     title = "About Shams Ullah Baig | Full-Stack Developer & AI Engineer"
     desc = ("Who is Shams Ullah Baig (Shams Ullah)? A Full-Stack Developer and AI Engineer in Islamabad, Pakistan "
             "building React and NestJS apps and AI agents.")
+    return write(path, head(title, desc, path, f"{SITE}/assets/og.jpg", ld) + body + footer())
+
+
+# --------------------------------------------------------------------------------------
+# Claude skills directory
+# --------------------------------------------------------------------------------------
+SKILLS_CSS = """<style>
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0 26px}
+.skill{background:rgba(11,22,38,.6);border-radius:10px;padding:16px;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:8px}
+.skill h3{font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.03em;font-size:17px;margin:0}
+.skill h3 a{color:inherit;text-decoration:none}
+.skill small{font-size:12px;color:var(--muted)}
+.skill p{font-size:14px;color:#c3cdd9;margin:0}
+.skill code,.content code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:rgba(159,201,245,.08);border:1px solid rgba(159,201,245,.18);border-radius:6px;padding:6px 8px;display:block;white-space:normal;overflow-wrap:anywhere;color:#d7e7fa}
+.content p code,.content li code{display:inline;padding:1px 5px;white-space:normal}
+</style>"""
+
+
+def skill_card(x):
+    return (f'<div class="skill"><h3><a href="{x["url"]}" target="_blank" rel="noopener">{escape(x["name"])}</a></h3>'
+            f'<small>{escape(x["repo"])} · {escape(x["license"])}</small>'
+            f'<p>{escape(x["what"])}</p>'
+            f'<p><strong>Best for:</strong> {escape(x["best"])}</p>'
+            f'<code>{escape(x["install"])}</code></div>')
+
+
+def skills_page():
+    path = "/claude-skills/"
+    trail = [("Home", "/"), ("Claude Skills", path)]
+    skills = CS.all_skills()
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": f"{SITE}{path}#page",
+                "url": f"{SITE}{path}",
+                "name": "Claude Skills Directory: Web Design, SEO and Coding",
+                "description": "A curated, tested list of Claude skills for website design, building and testing web apps, SEO and AEO, copywriting and making your own skills.",
+                "inLanguage": "en",
+                "dateModified": NOW,
+                "author": {"@id": PERSON_ID},
+                "isPartOf": {"@id": f"{SITE}/#website"},
+                "mainEntity": {"@id": f"{SITE}{path}#list"},
+            },
+            {
+                "@type": "ItemList",
+                "@id": f"{SITE}{path}#list",
+                "name": "Recommended Claude skills",
+                "numberOfItems": len(skills),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1,
+                     "item": {"@type": "SoftwareSourceCode", "name": x["name"], "codeRepository": x["url"],
+                              "description": x["what"], "programmingLanguage": "Markdown"}}
+                    for i, x in enumerate(skills)
+                ],
+            },
+            {
+                "@type": "HowTo",
+                "name": "How to install a Claude skill",
+                "step": [
+                    {"@type": "HowToStep", "position": 1, "name": "Check the source", "text": "Open the skill's GitHub repository and read SKILL.md and any scripts before installing."},
+                    {"@type": "HowToStep", "position": 2, "name": "Install it", "text": "In Claude Code run the /plugin or npx skills command, or copy the folder into ~/.claude/skills/. In the Claude app upload the ZIP under Customize, Skills."},
+                    {"@type": "HowToStep", "position": 3, "name": "Test it", "text": "Start a new chat and give Claude a small task the skill is meant for."},
+                ],
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}}
+                    for q, a in CS.FAQ
+                ],
+            },
+            breadcrumb_ld(trail),
+        ],
+    }
+    jump = "".join(f'<a href="#{cid}"><span>{escape(h)}</span></a>' for cid, h, _, _ in CS.CATEGORIES)
+    sections = "".join(
+        f'<h2 id="{cid}">{escape(h)}</h2><p>{escape(intro)}</p><div class="skill-grid">{"".join(skill_card(x) for x in items)}</div>'
+        for cid, h, intro, items in CS.CATEGORIES)
+    picks = "".join(f"<tr><td>{escape(a)}</td><td>{escape(b)}</td></tr>" for a, b in CS.PICKS)
+    faqs = "".join(
+        f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>'
+        for i, (q, a) in enumerate(CS.FAQ))
+    body = f"""{topbar()}
+<main>
+  {crumbs(trail)}
+  <section class="hero">
+    <span class="eyebrow">Free resource · {len(skills)} tested skills</span>
+    <h1 class="title-font metal">Claude Skills for Web Design, SEO and Coding</h1>
+    <p class="lead"><strong>Claude skills are folders of instructions and scripts that teach Claude a repeatable way to do one job.</strong> These are the {len(skills)} skills I actually recommend for building websites: design direction, React and Next.js code, browser testing, SEO and AEO audits and conversion copy. Each links to its GitHub source with its licence and install command, checked on {CS.CHECKED}.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#web-design">Browse skills</a>
+      <a class="btn ghost" href="/blog/best-claude-skills-for-website-design/">Read the guide</a>
+      <a class="btn ghost" href="/#contact">Hire me</a>
+    </div>
+  </section>
+
+  <div class="grid">
+    <article class="content">
+      {SKILLS_CSS}
+      <div class="chips">{jump}</div>
+
+      <h2 id="install">How do you install a Claude skill?</h2>
+      <div class="steps">
+        <div class="step"><strong>Check the source</strong><span>Open the GitHub repository and read <code style="display:inline">SKILL.md</code> and any scripts. Skills can run code on your machine.</span></div>
+        <div class="step"><strong>Install it</strong><span>In Claude Code, run the command on the card, or copy the skill folder into <code style="display:inline">~/.claude/skills/</code>. In the Claude app, upload the ZIP under Customize → Skills.</span></div>
+        <div class="step"><strong>Test it on a small task</strong><span>Start a new chat and ask for something the skill is meant for, such as “design a hero section for a tour company”.</span></div>
+      </div>
+
+      <h2 id="quick-pick">Which Claude skill should I use?</h2>
+      <table>
+        <thead><tr><th>Job</th><th>Skill to use</th></tr></thead>
+        <tbody>{picks}</tbody>
+      </table>
+
+      {sections}
+
+      <h2 id="safety">How do you check a skill is safe?</h2>
+      <ul>
+        <li>Prefer well-known publishers: Anthropic, Vercel, and maintainers with long public histories.</li>
+        <li>Read every script and look for network calls, credential reads and <code style="display:inline">curl | sh</code> installs.</li>
+        <li>Install only the skills you need, not whole collections of hundreds.</li>
+        <li>Pin a version or commit so an update cannot change the skill silently.</li>
+      </ul>
+      <p>Fake skills carrying malware have already been found. My <a href="/blog/malicious-ai-agent-skills-mcp-security/">guide to malicious AI agent skills and MCP servers</a> covers how those attacks work.</p>
+
+      <h2 id="faq">Questions about Claude skills</h2>
+      {faqs}
+      <p class="byline">Curated by <a href="/about/" rel="author">Shams Ullah Baig</a>. Skills belong to their authors and keep their own licences; this page only links to them. Not affiliated with Anthropic.</p>
+    </article>
+    <aside class="side">
+      <div class="box">
+        <h2>On this page</h2>
+        <p><a href="#install">How to install</a><br><a href="#quick-pick">Which skill to use</a><br>{"<br>".join(f'<a href="#{cid}">{escape(h)}</a>' for cid, h, _, _ in CS.CATEGORIES)}<br><a href="#safety">Safety checks</a></p>
+      </div>
+      <div class="box">
+        <h2>Want a site built this way?</h2>
+        <p>I design, build and audit websites with Claude and these skills, then check every line myself.</p>
+        <p><a href="/hire-react-nextjs-developer/">React &amp; Next.js development</a><br><a href="/seo-aeo-services/">SEO &amp; AEO services</a><br><a href="/ai-agent-development/">AI agents &amp; chatbots</a></p>
+      </div>
+      <div class="box">
+        <h2>Read next</h2>
+        <p><a href="/blog/best-claude-skills-for-website-design/">Best Claude skills for website design</a><br><a href="/blog/claude-opus-5-6-for-coding/">Claude Opus 5.6 for coding</a><br><a href="/blog/what-is-llms-txt/">What is llms.txt?</a></p>
+      </div>
+    </aside>
+  </div>
+</main>
+"""
+    title = "Claude Skills Directory: Web Design, SEO & Coding"
+    desc = (f"{len(skills)} tested Claude skills for website design, React and Next.js, browser testing, SEO and AEO, "
+            "with GitHub links, licences and install commands.")
     return write(path, head(title, desc, path, f"{SITE}/assets/og.jpg", ld) + body + footer())
 
 
@@ -1769,7 +1922,7 @@ def blog_index():
     <span class="eyebrow">Blog · Shams Ullah Baig</span>
     <h1 class="title-font metal">SEO, AEO, AI &amp; Web Development Answers</h1>
     <p class="lead">Straight answers to the questions businesses ask about ranking on Google and in AI answers, adding AI chatbots and agents, and building or hiring for web projects.</p>
-    <p class="byline">New posts by RSS: <a href="/feed.xml">subscribe to the feed</a></p>
+    <p class="byline">New posts by RSS: <a href="/feed.xml">subscribe to the feed</a> · Free resource: <a href="/claude-skills/">Claude skills directory</a></p>
   </section>
   <h2 class="guides-title">Start here: reading guides</h2>
   <div class="guides">{"".join(f'<a class="guide" href="/guides/{g["slug"]}/"><small>{escape(g["eyebrow"])}</small><strong>{escape(g["h1"])}</strong><span>{sum(len(s[2]) for s in g["steps"])} articles in order</span></a>' for g in GUIDES)}</div>
@@ -1917,6 +2070,9 @@ def llms_full():
         parts += ["What he built:"] + [f"- {x}" for x in p["built"]]
         parts += ["Key features:"] + [f"- {x}" for x in p["features"]]
         parts += ["Results:"] + [f"- {x}" for x in p["results"]] + [""]
+    parts += ["## Claude skills directory", f"URL: {SITE}/claude-skills/", f"Checked: {CS.CHECKED}", ""]
+    for cid, h, intro, items in CS.CATEGORIES:
+        parts += [f"### {h}", intro] + [f"- {x['name']} ({x['url']}, {x['license']}): {x['what']} Best for: {x['best']} Install: {x['install']}" for x in items] + [""]
     for g in GUIDES:
         parts += [f"## Guide: {g['h1']}", f"URL: {SITE}/guides/{g['slug']}/", "", t(g["intro"]).strip(), ""]
         for i, (h, intro, slugs) in enumerate(g["steps"]):
@@ -1957,7 +2113,7 @@ def sitemap(paths):
 if __name__ == "__main__":
     blog_diagrams.write_all()
     written = ([about_page()] + [project_page(p) for p in PROJECTS] + [service_page(s) for s in SERVICES]
-               + [blog_index()] + [guide_page(g) for g in GUIDES] + [post_page(x) for x in POSTS])
+               + [skills_page(), blog_index()] + [guide_page(g) for g in GUIDES] + [post_page(x) for x in POSTS])
     sync_home_posts()
     rss_feed()
     sitemap(written)
