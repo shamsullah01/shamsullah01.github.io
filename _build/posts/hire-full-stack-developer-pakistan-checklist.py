@@ -1,10 +1,10 @@
 POST = {
     'slug': 'hire-full-stack-developer-pakistan-checklist',
-    'title': 'Hire a Full-Stack Developer in Pakistan: 2026 Checklist',
+    'title': 'Hire a Full-Stack Developer in Pakistan: 2027 Checklist',
     'desc': 'How to hire a full-stack developer in Pakistan: a 10-point checklist, interview questions, red flags, rough cost ranges and how to keep ownership of code.',
     'h1': 'How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist',
     'date': '2026-12-09',
-    'updated': '2026-12-10',
+    'updated': '2027-01-01',
     'tags': ['Hiring', 'Full-stack', 'Pakistan', 'Remote developers'],
     'service': 'hire-full-stack-developer',
     'answer': 'To hire a good full-stack developer in Pakistan, review live projects they actually built and their exact role, confirm their stack matches yours, test back-end and security depth, agree scope, price and milestones in writing, keep the code repository and hosting accounts in your name from day one, and start with a small paid milestone before committing to a larger project.',
