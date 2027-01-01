@@ -1415,12 +1415,17 @@ SKILLS_CSS = """<style>
 .sk-tabs button{font:600 12px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c3cdd9;background:rgba(11,22,38,.6);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
 .sk-tabs button[aria-selected=true]{background:#cfe6ff;color:#03070d;border-color:#cfe6ff}
 .sk-search{flex:1;min-width:200px;font:14px Montserrat,sans-serif;color:#e8eef5;background:rgba(11,22,38,.75);border:1px solid var(--line);border-radius:999px;padding:9px 16px}
-.vols{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:0 0 26px}
-.vol{display:flex;flex-direction:column;gap:4px;text-decoration:none;background:rgba(11,22,38,.6);border-radius:10px;padding:14px;box-shadow:inset 0 0 0 1px var(--line);color:inherit}
-.vol:hover,.vol.on{box-shadow:inset 0 0 0 1px #9fc9f5}
-.vol small{font:600 10.5px Montserrat,sans-serif;letter-spacing:.14em;color:var(--glow)}
-.vol strong{font-family:Oswald,sans-serif;font-weight:500;font-size:17px;letter-spacing:.03em}
-.vol span{font-size:12px;color:var(--muted)}
+.vols{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:0 0 30px}
+.vol{position:relative;display:flex;flex-direction:column;aspect-ratio:3/4;text-decoration:none;color:#fff;border-radius:4px 10px 10px 4px;padding:16px 14px 14px 24px;overflow:hidden;background:var(--pat),linear-gradient(155deg,var(--c1),var(--c2));background-size:28px 28px,cover;box-shadow:0 10px 22px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08);transition:transform .2s,box-shadow .2s}
+.vol::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.12) 70%,rgba(0,0,0,.25))}
+.vol::after{content:"";position:absolute;left:10px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.18)}
+.vol:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 16px 30px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.2)}
+.vol.on{box-shadow:0 0 0 2px #cfe6ff,0 16px 30px rgba(0,0,0,.55)}
+.vol small{font:600 10px Montserrat,sans-serif;letter-spacing:.2em;opacity:.85}
+.vol .no{font-family:Anton,sans-serif;font-size:46px;line-height:1;margin:6px 0 auto;opacity:.9;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.vol strong{font-family:Oswald,sans-serif;font-weight:500;font-size:18px;line-height:1.15;letter-spacing:.03em;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.vol em{font-style:normal;font-size:12px;opacity:.85;margin-top:4px}
+.vol b{font:600 8.5px Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;opacity:.7;margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.25)}
 .sk-col{scroll-margin-top:80px}
 .sk-col h2 small{display:block;font:600 11px Montserrat,sans-serif;letter-spacing:.16em;color:var(--glow);margin-bottom:4px}
 .skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0 26px}
@@ -1520,9 +1525,23 @@ def skills_page():
             breadcrumb_ld(trail),
         ],
     }
+    pats = [
+        "<circle cx='14' cy='14' r='1.6' fill='%23fff' fill-opacity='.14'/>",
+        "<path d='M0 28L28 0' stroke='%23fff' stroke-opacity='.1' stroke-width='2'/>",
+        "<circle cx='14' cy='14' r='9' fill='none' stroke='%23fff' stroke-opacity='.09'/>",
+        "<path d='M0 .5H28M.5 0V28' stroke='%23fff' stroke-opacity='.08'/>",
+        "<path d='M0 20Q7 12 14 20T28 20' fill='none' stroke='%23fff' stroke-opacity='.1' stroke-width='1.5'/>",
+        "<path d='M14 6L22 20H6Z' fill='none' stroke='%23fff' stroke-opacity='.09'/>",
+    ]
+
+    def cover_style(i):
+        h = round(i * 360 / len(cols) + 200) % 360
+        pat = f'url("data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'28\' height=\'28\'>{pats[i % len(pats)]}</svg>")'
+        return f"--c1:hsl({h} 55% 38%);--c2:hsl({(h + 35) % 360} 60% 14%);--pat:{pat}"
     vols = "".join(
-        f'<a class="vol" href="?topic={cid}#{cid}" data-topic="{cid}"><small>VOL. {i + 1:02d}</small>'
-        f'<strong>{escape(name)}</strong><span>{len(items)} skills</span></a>'
+        f'<a class="vol" href="?topic={cid}#{cid}" data-topic="{cid}" style="{escape(cover_style(i))}" aria-label="{escape(name)}: {len(items)} Claude skills">'
+        f'<small>VOL. {i + 1:02d}</small><span class="no" aria-hidden="true">{i + 1:02d}</span>'
+        f'<strong>{escape(name)}</strong><em>{len(items)} skills</em><b>Claude Skills · Shams Ullah Baig</b></a>'
         for i, (cid, name, _, items) in enumerate(cols))
     sections = "".join(
         f'<section class="sk-col" id="{cid}"><h2><small>VOL. {i + 1:02d} · {len(items)} skills</small>{escape(name)} Claude skills</h2>'
