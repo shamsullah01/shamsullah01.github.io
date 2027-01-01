@@ -849,6 +849,7 @@ def topbar(active=""):
       {link("/hire-full-stack-developer/", "Full-Stack", "hire-full-stack-developer")}
       {link("/ai-agent-development/", "AI Agents", "ai-agent-development")}
       {link("/blog/", "Blog", "blog")}
+      {link("/claude-skills/", "Claude Skills", "claude-skills")}
       {link("/#contact", "Contact", "contact")}
     </ul>
 </nav>
@@ -1551,7 +1552,7 @@ def skills_page():
     faqs = "".join(
         f'<details class="faq"{" open" if i == 0 else ""}><summary><h3>{escape(q)}</h3></summary><p>{a}</p></details>'
         for i, (q, a) in enumerate(CS.FAQ))
-    body = f"""{topbar()}
+    body = f"""{topbar("claude-skills")}
 <main>
   {crumbs(trail)}
   <section class="hero">
