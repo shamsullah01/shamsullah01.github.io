@@ -6,8 +6,21 @@
     <atom:link href="https://shamsullahbaig.valour.ai/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Straight answers on ranking on Google and in AI answers, AI chatbots and agents, and building web and mobile apps, by Shams Ullah Baig, Full-Stack Developer and AI Engineer in Islamabad, Pakistan.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0500</lastBuildDate>
     <image><url>https://shamsullahbaig.valour.ai/assets/og.jpg</url><title>Shams Ullah Baig</title><link>https://shamsullahbaig.valour.ai/blog/</link></image>
+    <item>
+      <title>The Best Claude Skills for Website Design, and How I Use Them</title>
+      <link>https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/</link>
+      <guid isPermaLink="true">https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0500</pubDate>
+      <dc:creator>Shams Ullah Baig</dc:creator>
+      <category>Claude</category>
+      <category>Claude skills</category>
+      <category>Web design</category>
+      <category>AI coding</category>
+      <description>The best Claude skills for website design are Anthropic&#x27;s frontend-design for visual direction, UI UX Pro Max for palettes and fonts, Taste Skill for art direction, Impeccable for critique and polish, Vercel&#x27;s web-design-guidelines for accessibility review, react-best-practices for fast React and Next.js code, and webapp-testing for checking pages in a real browser. All are free on GitHub.</description>
+      <enclosure url="https://shamsullahbaig.valour.ai/assets/blog/best-claude-skills-for-website-design.jpg" type="image/jpeg" length="62620"/>
+    </item>
     <item>
       <title>AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules</title>
       <link>https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/</link>

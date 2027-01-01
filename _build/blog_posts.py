@@ -46,6 +46,7 @@ ORDER = [
     "amazon-ergo-open-weight-model",
     "google-ask-for-me-ai-calling-businesses",
     "ai-agent-guardrails-aws-greenlight",
+    "best-claude-skills-for-website-design",
 ]
 
 _DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "posts")

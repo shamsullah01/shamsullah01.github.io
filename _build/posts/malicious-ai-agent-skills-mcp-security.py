@@ -79,6 +79,7 @@ POST = {
 <h2>What does this mean for businesses using AI agents?</h2>
 <p>Skills and MCP servers are now a software supply chain, like npm packages or WordPress plugins, and need the same controls. For a business, that means a short approved list of skills and MCP servers, one person responsible for reviewing new ones, developers working with least-privilege credentials, and agents that touch customer data running in separate, monitored environments.</p>
 <p>The same thinking applies to customer-facing agents. When I build an <a href="/ai-agent-development/">AI agent</a> or <a href="/blog/add-ai-chatbot-trained-on-your-documents/">document chatbot</a>, it gets only the tools and data it needs, every action is logged, and anything hard to undo needs approval. For more on how agents choose and use tools, see <a href="/blog/types-of-ai-agents/">types of AI agents</a>, and for enforcing business rules outside the model, see <a href="/blog/ai-agent-guardrails-aws-greenlight/">AI agent guardrails</a>.</p>
+<p>Looking for skills that are worth installing? My <a href="/claude-skills/">Claude skills directory</a> lists well-known, openly licensed skills with their source repositories, so you can check each one before you install it.</p>
 """,
     'sources': [
         ('CSO Online: Your AI coding agent\'s next skill could be a malware delivery system (JFrog findings)', 'https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html'),

@@ -110,6 +110,7 @@ POST = {
 <li><strong>Review every diff.</strong> Read the change, run the app and check authentication, payments and user data by hand.</li>
 </ol>
 <p>If you call it through the API, note two changes from older Claude models: thinking cannot be switched off, and fixed thinking budgets are replaced by effort. Code that sends <code>budget_tokens</code> or disables thinking will return an error.</p>
+<p>For front-end work, Claude does noticeably better with design skills installed. My <a href="/blog/best-claude-skills-for-website-design/">guide to the best Claude skills for website design</a> covers the ones I use, and the <a href="/claude-skills/">Claude skills directory</a> lists them with install commands.</p>
 
 <h2>What are the limitations?</h2>
 <ul>

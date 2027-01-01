@@ -81,6 +81,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 - [Tourism Websites & AI Agents for Tour Operators](https://shamsullahbaig.valour.ai/tourism-website-development/): WordPress-to-custom rebuilds and AI travel agents for tour companies
 - [Android & iOS App Development](https://shamsullahbaig.valour.ai/mobile-app-development/): mobile apps with their back end, APIs and AI features, published to both stores
 - [SEO & AEO Services](https://shamsullahbaig.valour.ai/seo-aeo-services/): technical SEO and answer engine optimization to rank on Google and in AI answers
+- [Claude Skills Directory](https://shamsullahbaig.valour.ai/claude-skills/): tested Claude skills for website design, React/Next.js, testing, SEO/AEO and copywriting, with GitHub links, licences and install commands
 - [Web Developer in Islamabad & Rawalpindi](https://shamsullahbaig.valour.ai/web-developer-islamabad/): websites and web apps for local businesses
 - [Agentra case study](https://shamsullahbaig.valour.ai/projects/agentra-ai-agents/)
 - [DTS Gilgit-Baltistan case study](https://shamsullahbaig.valour.ai/projects/dts-gilgit-baltistan-tourism-portal/)
@@ -101,6 +102,7 @@ He combines both skill sets: he builds the full-stack product and the AI layer o
 
 ## Blog (answers by Shams Ullah Baig)
 
+- [The Best Claude Skills for Website Design, and How I Use Them](https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/): The 8 best Claude skills for website design: what each does, how to install it and the skill stack I use to design, build and test business websites.
 - [Google Ask for Me: AI Is Calling Your Business. How to Be Ready](https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/): Google's AI now phones local businesses to ask prices and availability for searchers. What Ask for Me is, new call data and 7 steps to win these AI calls.
 - [AI Agent Guardrails: What AWS Greenlight Does and How to Keep Agents Within Your Rules](https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/): How to stop AI agents breaking your business rules: what AWS Greenlight does, why prompt rules fail, and a 7-step guardrail checklist for any AI agent.
 - [AI Shopping Agents: How to Get Your Products Found and Recommended by AI](https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/): AI shopping agents now pick products for buyers. What Amazon's Instinct deal means, plus 8 steps to get your store picked by ChatGPT and Gemini.
@@ -1131,6 +1133,48 @@ Results:
 - Live at evraah.com
 - Covers 69 stations across 12 cities
 
+## Claude skills directory
+URL: https://shamsullahbaig.valour.ai/claude-skills/
+Checked: 1 January 2027
+
+### Website design and UI skills
+These skills change how Claude designs pages: layout, typography, colour and the details that stop a site looking like every other AI-generated template.
+- frontend-design (https://github.com/anthropics/skills/tree/main/skills/frontend-design, Anthropic (see repo)): Gives Claude a clear visual direction before it writes UI code: an aesthetic, a type pairing and layout choices that do not read as default templates. Best for: New landing pages, portfolios and redesigns where the site has to look distinctive. Install: /plugin marketplace add anthropics/skills
+- UI UX Pro Max (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill, MIT): A searchable design knowledge base inside Claude: UI styles, colour palettes, font pairings, chart types and UX rules for web and mobile stacks. Best for: Picking a style and palette for a new product, or when you are not a designer yourself. Install: /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
+- Taste Skill (design-taste-frontend) (https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill, MIT): Gives coding agents art direction: it chooses a design direction, works from reference images and checks the result in a browser instead of guessing. Best for: Front ends that need a strong, opinionated look rather than safe defaults. Install: npx skills add Leonxlnx/taste-skill --skill design-taste-frontend
+- Impeccable (https://github.com/pbakaus/impeccable, Apache-2.0): A design vocabulary for your agent: commands to polish, make bolder, critique and audit an interface, plus a detector that flags generic “AI slop” UI patterns. Best for: Reviewing and tightening a UI that already works but looks unfinished. Install: npx impeccable install
+- web-design-guidelines (https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines, See repo): Reviews UI code against Vercel's Web Interface Guidelines: accessibility, focus states, forms, motion and layout details. Best for: A final accessibility and UX check before launch. Install: npx skills add vercel-labs/agent-skills
+- theme-factory (https://github.com/anthropics/skills/tree/main/skills/theme-factory, Anthropic (see repo)): Applies one of 10 ready colour-and-font themes, or a new generated one, to HTML pages, slides and documents. Best for: Quick, consistent styling for landing pages, reports and pitch decks. Install: /plugin marketplace add anthropics/skills
+- canvas-design (https://github.com/anthropics/skills/tree/main/skills/canvas-design, Anthropic (see repo)): Creates original posters, banners and static visuals as PNG or PDF from a written design philosophy. Best for: Hero images, social graphics and one-off visual pieces. Install: /plugin marketplace add anthropics/skills
+
+### Building and testing web apps
+Skills that make Claude write faster, cleaner React and Next.js code and then prove it works in a real browser.
+- web-artifacts-builder (https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder, Anthropic (see repo)): Builds multi-component web apps with React, Tailwind CSS and shadcn/ui, with state and routing, bundled into a single HTML file. Best for: Interactive prototypes, calculators and internal tools. Install: /plugin marketplace add anthropics/skills
+- react-best-practices (https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices, See repo): Vercel Engineering's React and Next.js performance rules: data fetching, bundle size, rendering and re-render fixes. Best for: Writing or refactoring React and Next.js code that has to be fast. Install: npx skills add vercel-labs/agent-skills
+- webapp-testing (https://github.com/anthropics/skills/tree/main/skills/webapp-testing, Anthropic (see repo)): Lets Claude drive a local web app with Playwright: click through flows, take screenshots and read browser logs to find bugs. Best for: Checking forms, checkouts and booking flows before every release. Install: /plugin marketplace add anthropics/skills
+- Superpowers (https://github.com/obra/superpowers/tree/main/skills, MIT): A full development method as skills: brainstorming, written plans, test-driven development, systematic debugging and code review before completion. Best for: Larger features where you want Claude to plan and test, not just type code. Install: /plugin install superpowers@claude-plugins-official
+- Matt Pocock's skills (https://github.com/mattpocock/skills/tree/main/skills, MIT): Engineering skills from TypeScript educator Matt Pocock, taken from his own agent setup: domain modelling, planning and productivity workflows. Best for: TypeScript projects and developers who want a tested personal workflow. Install: npx skills@latest add mattpocock/skills
+
+### SEO and AEO skills
+Skills that audit a site for Google and for AI answer engines such as ChatGPT, Perplexity and Google AI Overviews.
+- Claude SEO (https://github.com/AgriciDaniel/claude-seo, MIT): A large SEO toolkit: 30 sub-skills and 20 sub-agents for technical SEO, E-E-A-T, schema, Core Web Vitals, local SEO, sitemaps and GEO for AI search. Best for: A deep, whole-site SEO audit with a prioritised plan. Install: /plugin marketplace add AgriciDaniel/claude-seo
+- seo-audit (https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit, MIT): Diagnoses SEO problems: indexing, canonicals, redirects, titles, Core Web Vitals and why traffic dropped or a page will not rank. Best for: When someone says “our SEO is bad” and you need to know where to start. Install: npx skills add coreyhaines31/marketingskills --skill seo-audit
+- ai-seo (https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo, MIT): Works on getting cited in AI answers: which content gets cited, why AI picks a competitor, llms.txt and agent-readable pages. Best for: Answer engine optimisation (AEO) and GEO work. Install: npx skills add coreyhaines31/marketingskills --skill ai-seo
+- schema (https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema, MIT): Adds, fixes and validates JSON-LD structured data and explains which types still earn rich results. Best for: Product, article, local business and FAQ markup. Install: npx skills add coreyhaines31/marketingskills --skill schema
+- site-architecture (https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture, MIT): Plans which pages a site needs, its URL structure, navigation and internal linking, including migrations. Best for: Planning a new site or restructuring an old one before a rebuild. Install: npx skills add coreyhaines31/marketingskills --skill site-architecture
+
+### Copywriting and conversion skills
+Design gets attention; words and page structure get the enquiry. These skills work on both.
+- copywriting (https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting, MIT): Writes or rewrites homepage, landing and pricing copy, and refuses claims you cannot support. Best for: Hero headlines, service pages and calls to action. Install: npx skills add coreyhaines31/marketingskills --skill copywriting
+- cro (https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro, MIT): Conversion rate optimisation: finds why a page or form is not converting and what to change first. Best for: Contact forms, booking pages and landing pages with traffic but few leads. Install: npx skills add coreyhaines31/marketingskills --skill cro
+- brand-guidelines (https://github.com/anthropics/skills/tree/main/skills/brand-guidelines, Anthropic (see repo)): An example of a brand skill: it applies a fixed set of brand colours and typography to everything Claude makes. Copy its pattern for your own brand. Best for: Keeping every page, deck and document on-brand. Install: /plugin marketplace add anthropics/skills
+
+### Make your own skills
+The best skill is often one written for your own business. These help you build and test it.
+- skill-creator (https://github.com/anthropics/skills/tree/main/skills/skill-creator, Anthropic (see repo)): Creates new skills, improves existing ones and runs evals to check that a skill triggers and works as intended. Best for: Turning your own checklists and processes into reusable skills. Install: /plugin marketplace add anthropics/skills
+- mcp-builder (https://github.com/anthropics/skills/tree/main/skills/mcp-builder, Anthropic (see repo)): A guide for building MCP servers in Python or TypeScript so Claude can use your own APIs and data. Best for: Connecting Claude to a booking system, CRM or internal database. Install: /plugin marketplace add anthropics/skills
+- docx, pdf, pptx and xlsx (https://github.com/anthropics/skills/tree/main/skills, Anthropic (see repo)): Anthropic's document skills: create and edit Word files, PDFs, slide decks and spreadsheets. Best for: Proposals, reports and client handover documents. Install: /plugin install document-skills@anthropic-agent-skills
+
 ## Guide: The SEO & AEO Guide: Rank on Google and Get Cited by AI
 URL: https://shamsullahbaig.valour.ai/guides/seo-aeo/
 
@@ -1188,11 +1232,152 @@ Step 1: Choose the right platform. WordPress, React or Next.js: what each is goo
 Step 2: Decide who builds it. Hiring, outsourcing or building with AI tools, and how to vet a developer before you pay.
 - SaaS Startup: Hire vs Outsource vs AI, Which Should You Choose?: https://shamsullahbaig.valour.ai/blog/saas-startup-hire-outsource-or-ai/
 - How to Hire a Full-Stack Developer in Pakistan: A Practical Checklist: https://shamsullahbaig.valour.ai/blog/hire-full-stack-developer-pakistan-checklist/
-Step 3: Build faster with AI coding models. What the newest AI coding models from OpenAI, Anthropic, Google and Amazon do well, what they cost, and how to keep their code reviewable.
+Step 3: Build faster with AI coding models. What the newest AI coding models from OpenAI, Anthropic, Google and Amazon do well, what they cost, which Claude skills improve their design work, and how to keep their code reviewable.
 - GPT-6.3 Astra (Astra 6) for Coding and Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/gpt-6-3-astra-for-coding/
 - Claude Opus 5.6 for Coding and Everyday Work: What Is New and How to Use It: https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/
 - What Is Gemini Helium? Google's Fast AI Model for Coding Agents and Business Work: https://shamsullahbaig.valour.ai/blog/gemini-helium-for-business/
 - What Is Amazon Ergo? Amazon's Open-Weight AI Model for Coding and Agents: https://shamsullahbaig.valour.ai/blog/amazon-ergo-open-weight-model/
+- The Best Claude Skills for Website Design, and How I Use Them: https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/
+
+## Article: The Best Claude Skills for Website Design, and How I Use Them
+URL: https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/
+By Shams Ullah Baig · 2027-01-01
+
+Short answer: The best Claude skills for website design are Anthropic's frontend-design for visual direction, UI UX Pro Max for palettes and fonts, Taste Skill for art direction, Impeccable for critique and polish, Vercel's web-design-guidelines for accessibility review, react-best-practices for fast React and Next.js code, and webapp-testing for checking pages in a real browser. All are free on GitHub.
+
+Key takeaways:
+- A Claude skill is a folder with a SKILL.md file of instructions (and optional scripts) that Claude loads only when a task needs it.
+- frontend-design, UI UX Pro Max and Taste Skill decide how a site looks; Impeccable and web-design-guidelines check the result.
+- react-best-practices and webapp-testing make the code fast and prove forms and flows work in a browser.
+- Install skills in Claude Code with a /plugin or npx skills command, or upload a ZIP in the Claude app.
+- Read every skill before installing it: skills can run scripts, and fake skills carrying malware exist.
+
+### What is a Claude skill?
+
+A Claude skill is a folder that teaches Claude a repeatable way to do one job. At its core is a SKILL.md file: a short name and description at the top, then instructions, and optionally scripts, templates and reference files. Anthropic introduced Agent Skills for Claude, and the format is now an open standard that other coding agents also read.
+The clever part is that Claude reads only each skill's one-line description until a task needs it. Anthropic calls this progressive disclosure: you can install many skills without filling Claude's context, and the full instructions load only when you ask for, say, a landing page.
+For website work this matters because plain AI-generated sites tend to look the same: the same gradients, the same card grids, the same fonts. Design skills give Claude a point of view and a checklist. I keep my full tested list on the Claude skills directory page; this post covers the ones that matter most for designing a website.
+
+### Which Claude skills are best for website design?
+
+Skill | What it does | Use it for | Licence
+
+frontend-design (Anthropic) | Sets a visual direction, type and layout before coding | New sites and redesigns | See repo
+
+UI UX Pro Max | Searchable styles, palettes, font pairings and UX rules | Choosing colours and fonts | MIT
+
+Taste Skill | Art direction from references, checked in a browser | Bold, distinctive front ends | MIT
+
+Impeccable | Critique, audit and polish commands plus a generic-UI detector | Finishing an existing UI | Apache-2.0
+
+web-design-guidelines (Vercel) | Reviews UI code against Vercel's interface guidelines | Accessibility and UX review | See repo
+
+react-best-practices (Vercel) | React and Next.js performance rules | Fast pages and good Core Web Vitals | See repo
+
+webapp-testing (Anthropic) | Drives the site with Playwright, takes screenshots, reads logs | Testing forms and flows | See repo
+
+theme-factory (Anthropic) | Applies one of 10 ready themes or generates a new one | Quick, consistent styling | See repo
+
+Licences were checked on 1 January 2027. Anthropic's and Vercel's repositories state their terms inside the repository rather than as a single licence file, so read them before commercial reuse.
+
+1. frontend-design: a visual direction before any code
+Anthropic's frontend-design skill makes Claude decide on an aesthetic first: a tone, a type pairing, a layout idea and what should make the page memorable. Only then does it write code. In my experience it is the single biggest improvement over plain prompting, because it stops Claude reaching for the same default template every time.
+
+2. UI UX Pro Max: palettes, fonts and UX rules on demand
+UI UX Pro Max puts a searchable design knowledge base inside Claude: UI styles, colour palettes by industry, font pairings, chart types and UX guidelines for React, Next.js, Vue, Flutter and more. It is the most-starred design skill on GitHub (about 177,000 stars on 1 January 2027) and is useful when you are not a designer and need a safe but specific starting point.
+
+3. Taste Skill: art direction with references
+Taste Skill describes itself as giving coding agents "taste": it picks a design direction, works from reference images and checks the rendered page in a browser instead of trusting the code. Use it when a site needs a strong look, such as a tourism or creative brand, rather than a neutral corporate one.
+
+4. Impeccable: critique and polish
+Impeccable gives Claude a design vocabulary with commands such as polish, bolder, critique and audit, and a detector that flags generic AI-looking UI patterns. It also installs a hook so Claude Code checks UI files it edits before calling the work done. I use it on pages that work but look unfinished.
+
+5. web-design-guidelines: accessibility and UX review
+Vercel's web-design-guidelines skill reviews UI code against the Web Interface Guidelines: focus states, keyboard access, form labels, motion and layout details. Run it before launch; it catches the small problems that cost you users and accessibility scores.
+
+6. react-best-practices: fast React and Next.js pages
+Design that loads slowly still loses visitors and rankings. Vercel's react-best-practices skill applies their engineering team's rules for data fetching, bundle size and re-renders whenever Claude writes or refactors React and Next.js code. It pairs well with my Next.js vs React guide.
+
+7. webapp-testing: prove it works in a browser
+Anthropic's webapp-testing skill lets Claude open your local site in Playwright, click through flows, take screenshots and read console errors. Ask it to test the contact form, the booking flow and the mobile menu on every change.
+
+8. theme-factory: consistent styling fast
+theme-factory applies one of 10 preset colour-and-font themes, or generates a new one, to HTML pages, slides and documents. It is handy for landing pages and for making proposals and reports match the website.
+
+### What skill stack do I use to design a business website?
+
+No single skill does everything. This is the order I use them in on client sites:
+
+- Plan the pages with the site-architecture skill: which pages, which URLs, how they link.
+- Set the direction with frontend-design, and choose palette and fonts with UI UX Pro Max.
+- Build in Next.js with react-best-practices active.
+- Review with Impeccable and web-design-guidelines, then fix what they flag.
+- Test every form and flow with webapp-testing.
+- Audit SEO and AEO with an SEO skill, then check titles, schema and llms.txt by hand. See what llms.txt is.
+
+I still read every line Claude writes. Skills raise the floor; they do not replace a developer who knows what good looks like. If you want this done for you, see my React and Next.js development service.
+
+### How do you install a Claude skill?
+
+- Claude Code, plugin marketplace: for example /plugin marketplace add anthropics/skills, then install the plugin it lists.
+- Claude Code or other agents, npx: for example npx skills add vercel-labs/agent-skills.
+- By hand: copy the skill folder into ~/.claude/skills/ (all projects) or .claude/skills/ (one project). See the Claude Code skills docs.
+- Claude app: upload the skill as a ZIP under Customize, Skills. See Using skills in Claude.
+
+Start a new chat after installing, then give Claude a small task the skill is meant for. The exact command for each skill is on its card in my Claude skills directory.
+
+### Are Claude skills safe to install?
+
+Only after you check them. A skill can include scripts that run on your computer, and attackers have already published fake skills and MCP servers that steal credentials. Before installing, read SKILL.md and every script, prefer well-known publishers, install single skills rather than huge bundles and pin a version. My post on malicious AI agent skills has the full checklist.
+
+### How are skills different from prompts and MCP servers?
+
+ | Prompt | Skill | MCP server
+
+What it is | Instructions typed in one chat | A reusable folder of instructions and scripts | A connection to an outside tool or data source
+
+Reused | Only if you paste it again | Automatically, when the task matches | Whenever Claude needs that tool
+
+Good for | One-off requests | How to do a job well | Access to systems such as a CRM or database
+
+In short: a skill teaches Claude how, an MCP server gives it access. Many real setups use both, as I describe in types of AI agents.
+
+### FAQ
+Q: What is the best Claude skill for website design?
+A: Anthropic's frontend-design is the best single starting point because it sets a visual direction before any code is written. Add UI UX Pro Max for palettes and fonts, and Impeccable or web-design-guidelines to review the result.
+
+Q: Are Claude skills free?
+A: Yes. The skills in this post are free on GitHub under their own licences. You need a Claude plan or API access to use them.
+
+Q: Do Claude skills work in the Claude app or only Claude Code?
+A: Both. In Claude Code you install them with a command or by copying the folder; in the Claude app you upload the skill as a ZIP under Customize, Skills.
+
+Q: Can Claude design a whole website with skills?
+A: It can produce a good first version quickly, but a developer should still review the code, test it on real devices and check SEO, accessibility and security before launch.
+
+Q: Do Claude skills work with other AI coding tools?
+A: Many do. Skills use the open Agent Skills format, and repositories such as Taste Skill, Impeccable and Vercel agent-skills also install into Cursor, Codex and other agents.
+
+Q: Are Claude skills safe?
+A: Most popular ones are, but always read SKILL.md and any scripts first. Fake skills carrying malware have been found, so install only from publishers you trust.
+
+Q: Where can I find more Claude skills?
+A: My Claude skills directory lists the tested skills I recommend for design, building, SEO, copywriting and making your own skills.
+
+Q: Can you build my website with Claude?
+A: Yes. I design, build and test sites with Claude and these skills and review every line myself. See React & Next.js development.
+
+Sources:
+- Anthropic: Introducing Agent Skills: https://www.anthropic.com/news/skills
+- Anthropic Engineering: Equipping agents for the real world with Agent Skills: https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills
+- Claude Code docs: Skills: https://code.claude.com/docs/en/skills
+- Claude Help Center: Using skills in Claude: https://support.claude.com/en/articles/12512180-using-skills-in-claude
+- Agent Skills open standard: https://agentskills.io
+- GitHub: anthropics/skills: https://github.com/anthropics/skills
+- GitHub: vercel-labs/agent-skills: https://github.com/vercel-labs/agent-skills
+- GitHub: nextlevelbuilder/ui-ux-pro-max-skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- GitHub: Leonxlnx/taste-skill: https://github.com/Leonxlnx/taste-skill
+- GitHub: pbakaus/impeccable: https://github.com/pbakaus/impeccable
 
 ## Article: Google Ask for Me: AI Is Calling Your Business. How to Be Ready
 URL: https://shamsullahbaig.valour.ai/blog/google-ask-for-me-ai-calling-businesses/
@@ -1940,6 +2125,7 @@ A strong model makes a good process faster; it does not replace the process. Thi
 - Review every diff. Read the change, run the app and check authentication, payments and user data by hand.
 
 If you call it through the API, note two changes from older Claude models: thinking cannot be switched off, and fixed thinking budgets are replaced by effort. Code that sends budget_tokens or disables thinking will return an error.
+For front-end work, Claude does noticeably better with design skills installed. My guide to the best Claude skills for website design covers the ones I use, and the Claude skills directory lists them with install commands.
 
 ### What are the limitations?
 
@@ -2375,6 +2561,7 @@ Removing a skill from a marketplace does not remove it from machines where it wa
 
 Skills and MCP servers are now a software supply chain, like npm packages or WordPress plugins, and need the same controls. For a business, that means a short approved list of skills and MCP servers, one person responsible for reviewing new ones, developers working with least-privilege credentials, and agents that touch customer data running in separate, monitored environments.
 The same thinking applies to customer-facing agents. When I build an AI agent or document chatbot, it gets only the tools and data it needs, every action is logged, and anything hard to undo needs approval. For more on how agents choose and use tools, see types of AI agents, and for enforcing business rules outside the model, see AI agent guardrails.
+Looking for skills that are worth installing? My Claude skills directory lists well-known, openly licensed skills with their source repositories, so you can check each one before you install it.
 
 ### FAQ
 Q: What is a malicious AI agent skill?

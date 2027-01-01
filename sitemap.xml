@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shamsullahbaig.valour.ai/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/about/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/projects/levelupskills-ai-learning-platform/</loc>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/hire-react-nextjs-developer/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/ai-agent-development/</loc>
@@ -83,6 +83,10 @@
   <url>
     <loc>https://shamsullahbaig.valour.ai/seo-aeo-services/</loc>
     <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://shamsullahbaig.valour.ai/claude-skills/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/</loc>
@@ -190,7 +194,7 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/claude-opus-5-6-for-coding/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/aeo-troubleshooting-not-cited-by-ai/</loc>
@@ -202,7 +206,7 @@
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/malicious-ai-agent-skills-mcp-security/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/ai-shopping-agents-agentic-commerce/</loc>
@@ -219,5 +223,9 @@
   <url>
     <loc>https://shamsullahbaig.valour.ai/blog/ai-agent-guardrails-aws-greenlight/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://shamsullahbaig.valour.ai/blog/best-claude-skills-for-website-design/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>

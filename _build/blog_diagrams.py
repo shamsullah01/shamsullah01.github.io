@@ -312,6 +312,11 @@ DIAGRAMS = {
         t="compare", title="Prompt rules vs enforced guardrails", rows=["Where the rule lives", "Can the agent skip it?", "Prompt injection", "Audit trail", "Best for"], cols=[
             ("Rules in the prompt", ["In the model's instructions", "Yes, sometimes", "Can override it", "Only if you add logs", "Tone and low-risk tasks"]),
             ("Enforced guardrails", ["Gateway or tool code", "No, the call is blocked", "Blocked at the tool", "Every call checked", "Money, data, legal steps"])]),
+    "best-claude-skills-for-website-design": dict(
+        t="flow", title="My Claude skill stack for a business website", items=[
+            ("Plan", "site-architecture"), ("Direction", "frontend-design"),
+            ("Build", "react-best-practices"), ("Review", "Impeccable + guidelines"),
+            ("Test", "webapp-testing")]),
     "malicious-ai-agent-skills-mcp-security": dict(
         t="grid", title="Install AI agent skills and MCP safely", cols=2, check=True, items=[
             ("Verify the publisher", "Original author, not a lookalike"), ("Read it first", "Scripts, downloads, executables"),
